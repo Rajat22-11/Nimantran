@@ -1,0 +1,46 @@
+# Render blueprint: two free static sites, each redeployed on every push to its branch.
+# Render dashboard > New > Blueprint > pick this repo (choose the main branch).
+services:
+  # Live site
+  - type: web
+    runtime: static
+    name: nimantran-studio
+    branch: main
+    autoDeployTrigger: commit
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: false
+    envVars:
+      - key: NODE_VERSION   
+        value: "22"
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://nimantran-studio.onrender.com
+    headers:
+      - path: /music/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+
+  # Test site
+  - type: web
+    runtime: static
+    name: nimantran-studio-develop
+    branch: develop
+    autoDeployTrigger: commit
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./out
+    pullRequestPreviewsEnabled: false
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_PUBLIC_SITE_URL
+        value: https://nimantran-studio-develop.onrender.com
+    headers:
+      - path: /music/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /_next/static/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

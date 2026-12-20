@@ -1,0 +1,56 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "vihaan-weds-kavya",
+  "sample": true,
+  "order": 1,
+  "kind": "wedding",
+  "template": "royal-cinematic",
+  "palette": "rajputana",
+  "title": "Vihaan & Kavya · Wedding invite",
+  "description": "Carved doors open, diyas light up and the story unfolds scene by scene. A sample invite with made-up names.",
+  "tagline": "Jaipur · 11 to 14 Feb 2027",
+  "music": "/music/royal-jaipur.mp3",
+  "scenes": [
+    { "type": "gate", "monogram": "V|K" },
+    {
+      "type": "blessing",
+      "invocation": "॥ श्री गणेशाय नमः ॥",
+      "lines": ["With the blessings of our elders", "and the love of both families"],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Vihaan",
+      "second": "Kavya",
+      "line": "are getting married in the Pink City",
+      "backdrop": "palace"
+    },
+    { "type": "story", "year": "2019", "title": "Chapter one", "art": "chai",
+      "text": "The last two cups of cutting chai at the college canteen. Neither of them gave up their cup. Both of them stayed." },
+    { "type": "story", "year": "2022", "title": "Chapter two", "art": "mountains",
+      "text": "A road trip to the hills, one flat tyre, a sunrise neither of them planned. That is when they knew." },
+    { "type": "story", "year": "2026", "title": "Chapter three", "art": "ring", "fx": "sparkle",
+      "text": "On a rooftop in Jaipur, under a sky full of kites, a question. And a very happy yes." },
+    { "type": "date", "at": "2027-02-14T19:00:00+05:30", "line": "Four days of celebration, 11 to 14 February" },
+    { "type": "event", "art": "marigold", "eyebrow": "The first colour", "name": "Haldi",
+      "when": "Thursday, 11 February · 10 AM", "where": "Courtyard, Haveli Sukh Niwas" },
+    { "type": "event", "art": "henna", "eyebrow": "Stories in henna", "name": "Mehendi",
+      "when": "Thursday, 11 February · 5 PM", "where": "Garden Lawns, Haveli Sukh Niwas" },
+    { "type": "event", "art": "equalizer", "eyebrow": "Dance like the families are watching", "name": "Sangeet",
+      "when": "Friday, 12 February · 8 PM", "where": "Sheesh Mahal Ballroom" },
+    { "type": "event", "art": "mandap", "eyebrow": "Seven promises around the fire", "name": "The Pheras", "dur": 7500,
+      "when": "Sunday, 14 February · 7 PM", "where": "Mandap, Rambagh Gardens" },
+    { "type": "event", "art": "chandelier", "eyebrow": "One more toast", "name": "Reception",
+      "when": "Sunday, 14 February · 9:30 PM", "where": "Durbar Hall, Rambagh Gardens" },
+    { "type": "venue", "place": "Jaipur", "mapUrl": "https://maps.google.com/?q=Jaipur",
+      "text": "Haveli Sukh Niwas and Rambagh Gardens. Stay details and cabs from the airport are on us." },
+    {
+      "type": "rsvp",
+      "heading": "Will you be there?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Vihaan and Kavya's wedding in Jaipur.",
+      "noMessage": "Namaste! {guest} sends blessings to Vihaan and Kavya."
+    }
+  ]
+}

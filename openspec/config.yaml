@@ -1,0 +1,29 @@
+schema: spec-driven
+skillsScope: project
+
+context: |
+  Nimantran Studio sells full-screen, animated wedding and event invites. One Next.js static site
+  holds every invite at /<slug>/. Invites are data (content/invites/<slug>.json) played by a shared
+  scene player; templates are visual designs (fonts, palettes, art).
+  Change naming:
+    - add-invite-<slug>      one new invite (a couple, a baby shower, any event). Adds the capability invites/<slug>.
+    - add-template-<id>      one new visual design. Adds the capability templates/<id>.
+    - update-invite-<slug>   changes asked for by the client after a preview.
+    - anything else          platform work on invite-player, invite-content, studio-site or site-hosting.
+  Sample invites must use made-up names, dates and families and set "sample": true.
+  Real client invites set "sample": false and "listed": false unless the client agrees to be shown.
+  Never put a client's phone number, address or family details in a spec beyond what the invite itself shows.
+
+rules:
+  proposal:
+    - For add-invite changes, state the occasion, the template and palette, the city and dates, and who approved the content.
+  specs:
+    - For an invite, write one requirement per scene group (opening, names, story, dates and events, venue, reply) with the exact text guests must see.
+    - For a template, write requirements for its palettes, fonts and any new art it adds.
+  tasks:
+    - Every add-invite change ends with npm run validate, npm run build, npm run capture, and a phone-size check of every scene.
+
+operations:
+  archive:
+    guidance:
+      - After archiving, replace any "TBD - created by archiving" Purpose line in openspec/specs with one sentence on what the capability covers.

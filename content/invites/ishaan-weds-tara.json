@@ -1,0 +1,53 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "ishaan-weds-tara",
+  "sample": true,
+  "order": 2,
+  "kind": "wedding",
+  "template": "royal-cinematic",
+  "palette": "lake",
+  "title": "Ishaan & Tara · Wedding invite",
+  "description": "A lake palace at night, a love story across two cities and three days in Udaipur. A sample invite with made-up names.",
+  "tagline": "Udaipur · 25 to 27 Nov 2027",
+  "music": "/music/lake-udaipur.mp3",
+  "scenes": [
+    { "type": "gate", "monogram": "I|T", "eyebrow": "A celebration awaits" },
+    {
+      "type": "blessing",
+      "invocation": "॥ ॐ श्री गणेशाय नमः ॥",
+      "lines": ["With the blessings of the Mehta and Iyer families"],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Two cities, one story",
+      "first": "Ishaan",
+      "second": "Tara",
+      "line": "are getting married by the lakes of Udaipur",
+      "backdrop": "lake-palace",
+      "fx": "lanterns"
+    },
+    { "type": "story", "year": "2020", "title": "Two cities", "art": "plane",
+      "text": "Pune to Bengaluru, every other Friday. Four hundred flights of airport chai and boarding passes kept in a shoebox." },
+    { "type": "story", "year": "2025", "title": "The boat ride", "art": "boat",
+      "text": "A sunset boat on Lake Pichola, one very nervous oarsman and one very calm question." },
+    { "type": "date", "at": "2027-11-27T18:30:00+05:30", "line": "Three days of celebration, 25 to 27 November" },
+    { "type": "event", "art": "henna", "eyebrow": "Hands full of stories", "name": "Mehendi",
+      "when": "Thursday, 25 November · 4 PM", "where": "Lakeside Lawns, Jal Vilas" },
+    { "type": "event", "art": "equalizer", "eyebrow": "Both families, one dance floor", "name": "Sangeet",
+      "when": "Friday, 26 November · 8 PM", "where": "The Moonlight Terrace" },
+    { "type": "event", "art": "mandap", "eyebrow": "Seven steps by the water", "name": "The Wedding", "dur": 7500,
+      "when": "Saturday, 27 November · 6:30 PM", "where": "Ghat Mandap, Jal Vilas" },
+    { "type": "event", "art": "chandelier", "eyebrow": "Dinner under the stars", "name": "Reception",
+      "when": "Saturday, 27 November · 9 PM", "where": "Darbar Courtyard, Jal Vilas" },
+    { "type": "venue", "place": "Udaipur", "mapUrl": "https://maps.google.com/?q=Udaipur",
+      "text": "Jal Vilas, on the western shore of the lake. Boats to the venue leave every half hour from the city jetty." },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "The lakes, the lights and the two of us are waiting for you.",
+      "yesMessage": "Hello! {guest} will be at Ishaan and Tara's wedding in Udaipur.",
+      "noMessage": "Hello! {guest} sends love and blessings to Ishaan and Tara."
+    }
+  ]
+}

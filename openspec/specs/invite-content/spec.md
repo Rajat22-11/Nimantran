@@ -1,0 +1,49 @@
+# invite-content Specification
+
+## Purpose
+
+The data model for invites (one JSON file per invite), its validation rules and the link format.
+
+## Requirements
+
+### Requirement: One file per invite
+Each invite SHALL be one JSON file at `content/invites/<slug>.json` whose `slug` matches the file name, and SHALL be published at `/<slug>/`.
+
+#### Scenario: New file becomes a page
+- **WHEN** `content/invites/ishaan-weds-tara.json` is added and the site is built
+- **THEN** `/ishaan-weds-tara/` exists in the build output
+
+### Requirement: Slug rules
+A slug SHALL be lowercase letters and digits in words joined by single hyphens, at most 60 characters, unique, and not one of the reserved site words (such as `api`, `samples`, `studio`, `about`, `pricing`, `contact`, `admin`, `music`, `og`, `fonts`).
+
+#### Scenario: Reserved slug
+- **WHEN** an invite uses the slug `pricing`
+- **THEN** validation fails with "slug is reserved for a site page"
+
+### Requirement: Scene list
+An invite SHALL list its scenes in play order, using only the types gate, blessing, names, story, date, event, venue and rsvp. The first scene SHALL be the only gate and the last SHALL be an rsvp. Each scene MAY override its duration, transition, particle effect, background and ink.
+
+#### Scenario: Missing reply
+- **WHEN** an invite's last scene is a venue
+- **THEN** validation fails with "the last scene must be an rsvp"
+
+### Requirement: Template and palette must exist
+An invite SHALL name a registered template and one of that template's palettes, and any music file it names SHALL exist under `public/music/`.
+
+#### Scenario: Unknown palette
+- **WHEN** an invite asks for template royal-cinematic with palette "neon"
+- **THEN** validation fails and names the palettes that exist
+
+### Requirement: Validation before every build
+`npm run validate` SHALL check every invite and SHALL run before every build; an invalid invite SHALL stop the build with the file name and the problem.
+
+#### Scenario: Typo in a date
+- **WHEN** a date scene has `"at": "14-02-2027"`
+- **THEN** the build stops and names the file and the field
+
+### Requirement: Samples and client invites
+Every invite SHALL say whether it is a sample. Sample invites SHALL use made-up people and SHALL show "Sample invite with made-up names" on the reply scene. Client invites SHALL NOT be indexed by search engines.
+
+#### Scenario: Client invite
+- **WHEN** an invite has `"sample": false`
+- **THEN** its page carries a noindex robots tag and no sample line

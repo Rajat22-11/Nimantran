@@ -1,0 +1,44 @@
+/* Template: royal-cinematic. Palettes: rajputana (maroon and gold), lake (emerald and gold). */
+.invite[data-template=royal-cinematic]{
+  --f-script:var(--f-script-royal);--f-display:var(--f-display-royal);--f-body:var(--f-body-royal);
+  --gold:#f3cf7a;--gold2:#b8862f;--cream:#fff4dc;--ink-dark:#3a0a14;--accent:#ff6b7a;
+  --names-grad:linear-gradient(100deg,#b8862f 10%,#fff3c4 30%,#e8b75a 45%,#b8862f 60%,#ffe9a8 80%);
+  --btn-solid:linear-gradient(#f3cf7a,#c9953b);--btn-solid-ink:#3a0a14;
+  --door-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23c9953b' stroke-opacity='.35'%3E%3Cpath d='M60 6 L114 60 L60 114 L6 60Z'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Cpath d='M60 42 Q72 60 60 78 Q48 60 60 42'/%3E%3C/g%3E%3C/svg%3E");
+  --door-line:#c9953b;--seal-ink:#ffd9a0;
+  --seal:radial-gradient(circle at 35% 30%,#d94a4a,#8e1a1a 60%,#5c0f12);
+  --rays:#f3cf7a14;
+  --moon:radial-gradient(circle at 40% 40%,#fff9e0,#f3d58a);--moon-glow:#f3d58a88;
+  --skyline:#150a24;--windows:#ffcf6b;--water:#0b1a33;
+  --cal-paper:#fff4dc;--cal-ink:#5c0f1f;--cal-head:#a3192f;--cal-head-ink:#fff3d6;
+  --venue-ink:#3a0a14;--venue-cap:#8a2a1a;--venue-head:#a3192f;--map:#ead7ae;--map-road:#fff6e2;--pin:#a3192f;
+}
+.invite[data-template=royal-cinematic][data-palette=rajputana]{
+  --bg-page:#12040a;
+  --bg-gate:radial-gradient(circle at 50% 45%,#7a1428,#2a0610 70%);--door:#4a0c18;
+  --bg-blessing:radial-gradient(circle at 50% 70%,#3d0a14,#0e0206 75%);
+  --bg-names:linear-gradient(#0b0f2e,#2a1240 55%,#5a1a3a);
+  --bg-date:radial-gradient(circle at 50% 40%,#7a1428,#2a0610 75%);
+  --bg-venue:#f4e6c8;
+  --bg-rsvp:radial-gradient(circle at 50% 40%,#5c0f1f,#1a0309 80%);
+}
+.invite[data-template=royal-cinematic][data-palette=lake]{
+  --bg-page:#03120f;
+  --gold:#f1d38a;--cream:#f3fff9;--ink-dark:#0b2e2a;
+  --names-grad:linear-gradient(100deg,#b8902f 10%,#fff6cf 30%,#e6c46a 45%,#a8842c 60%,#fff0b8 80%);
+  --btn-solid:linear-gradient(#f1d38a,#c9a24a);--btn-solid-ink:#0b2e2a;
+  --door-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cg fill='none' stroke='%23d8b45a' stroke-opacity='.35'%3E%3Ccircle cx='60' cy='60' r='40'/%3E%3Ccircle cx='60' cy='60' r='18'/%3E%3Cpath d='M60 20 Q80 60 60 100 Q40 60 60 20 M20 60 Q60 80 100 60 Q60 40 20 60'/%3E%3C/g%3E%3C/svg%3E");
+  --door:#0d3b35;--door-line:#d8b45a;
+  --seal:radial-gradient(circle at 35% 30%,#3fb39b,#12695b 60%,#0a3f37);--seal-ink:#fff0c2;
+  --rays:#f1d38a12;
+  --bg-gate:radial-gradient(circle at 50% 45%,#16564d,#04201c 70%);
+  --bg-blessing:radial-gradient(circle at 50% 70%,#0f3d37,#020d0b 75%);
+  --bg-names:linear-gradient(#071a2e,#123a4a 50%,#1f5a5a);
+  --skyline:#08141f;--windows:#ffd98a;--water:#0b3340;
+  --bg-date:radial-gradient(circle at 50% 40%,#16564d,#04201c 75%);
+  --cal-ink:#0b2e2a;--cal-head:#12695b;--cal-paper:#f6fff9;
+  --bg-mandap:radial-gradient(circle at 50% 40%,#1b7a6b,#06302a 75%);
+  --bg-chandelier:linear-gradient(#071a2e,#0f3550);
+  --bg-venue:#e9f4ee;--venue-ink:#0b2e2a;--venue-cap:#1b6b5e;--venue-head:#12695b;--map:#d2e8dc;--map-road:#f6fff9;--pin:#12695b;
+  --bg-rsvp:radial-gradient(circle at 50% 40%,#12695b,#03120f 80%);
+}

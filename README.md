@@ -1,0 +1,97 @@
+# Nimantran Studio · invite website
+
+Full-screen, animated wedding and event invites that play like a short film. One site holds every invite at its own link:
+
+```
+https://<your-site>/                                      studio home with the sample gallery
+https://<your-site>/vihaan-weds-kavya/                    one invite
+https://<your-site>/vihaan-weds-kavya/?g=Sharma+family    the same invite, greeting the Sharma family
+```
+
+Built with Next.js 16 as a fully static site (no server), so it runs free on Render. Developed spec-first with [OpenSpec](https://github.com/Fission-AI/OpenSpec): every new invite and every new template is its own OpenSpec change.
+
+## Local setup on Windows
+
+1. Install **Node.js 22 LTS** from https://nodejs.org (tick "Add to PATH"). Check in PowerShell:
+   ```powershell
+   node -v   # v22.x (20.9 or newer works)
+   npm -v
+   ```
+2. Install **Git** from https://git-scm.com for version history (recommended).
+3. Unzip the project, for example to `D:\Projects\nimantran-invites`, then in PowerShell:
+   ```powershell
+   cd D:\Projects\nimantran-invites
+   npm ci
+   npm run dev
+   ```
+4. Open http://localhost:3000 and tap a sample. Phone view: press F12 in Chrome, then Ctrl+Shift+M and pick a phone.
+
+To try it on your phone on the same Wi-Fi: `npm run dev -- -H 0.0.0.0`, then open `http://<your-PC-IP>:3000` on the phone (find the IP with `ipconfig`).
+
+Production build, the same files that get deployed:
+```powershell
+npm run build   # checks every invite, then writes the site to out\
+npm start       # serves out\ at http://localhost:3000
+```
+
+## Using Claude Code with OpenSpec
+
+The OpenSpec skills for Claude Code are in `.claude/skills` (and `.agents/skills`), plus a project skill `new-invite`. In Claude Code, from the project folder:
+
+- "Add a new invite for <names>, <occasion>, <city>, <dates> ..." uses the `new-invite` skill: it creates the change `add-invite-<slug>`, writes the spec, makes the JSON, builds and checks it.
+- `/openspec-propose`, `/openspec-apply-change`, `/openspec-archive-change` for any other change.
+- `npx openspec list` shows open changes; `npx openspec list --specs` shows the specs.
+
+Naming: `add-invite-<slug>` (new couple or event), `add-template-<id>` (new look), `update-invite-<slug>` (client edits after a preview).
+
+## Adding an invite by hand
+
+```powershell
+npx openspec new change add-invite-riya-weds-arjun
+npm run new:invite -- riya-weds-arjun --from vihaan-weds-kavya
+# edit content\invites\riya-weds-arjun.json (VS Code autocompletes fields from content\invite.schema.json)
+npm run validate
+npm run dev       # check http://localhost:3000/riya-weds-arjun/ , add ?preview=3 to hold scene 3
+npm run capture   # after npm run build: share images for WhatsApp previews (needs Chrome or Edge)
+npm run build
+npx openspec archive add-invite-riya-weds-arjun -y   # once the client approves
+```
+
+Client invites: set `"sample": false` and `"listed": false` so they stay off the home page and out of search engines. Each guest gets the link with their name: `/riya-weds-arjun/?g=Mehta+family`.
+
+Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rsvp` (fields in `src/lib/schema.ts`). Templates: `royal-cinematic` (palettes `rajputana`, `lake`) and `pastel-lullaby` (palettes `blush`, `mint`).
+
+## Deploying (free)
+
+The address used in share previews comes from `NEXT_PUBLIC_SITE_URL`. Set it to the final address on the host and redeploy.
+
+**Render:** push `main` and `develop` to GitHub, then render.com > New > Blueprint > pick the repo and the `main` branch. Render reads `render.yaml` and creates two free static sites (build `npm ci && npm run build`, publish `out`):
+
+| Site | Branch | Address |
+|---|---|---|
+| `nimantran-studio` | `main` | https://nimantran-studio.onrender.com |
+| `nimantran-studio-develop` | `develop` | https://nimantran-studio-develop.onrender.com |
+
+Every push to either branch redeploys its site. If Render gives a site a different address, update its `NEXT_PUBLIC_SITE_URL` in `render.yaml`.
+
+## Project map
+
+```
+content/invites/*.json       one file per invite
+content/invite.schema.json   editor autocomplete (npm run schema)
+openspec/specs/              the specs (player, content, site, hosting, templates, invites)
+openspec/changes/            open changes waiting for review
+src/engine/                  player, particle effects, defaults
+src/scenes/  src/art/        scene components and SVG art
+src/templates/               template themes (CSS variables per palette)
+src/fonts/  src/fonts.ts     fonts, shipped locally
+public/music/                original generated music
+public/og/                   share images (npm run capture)
+scripts/                     validate, schema, new-invite, capture
+```
+
+## Notes
+
+- Music in `public/music` is original, generated for Nimantran Studio. Use only music you own or have a licence for.
+- Fonts are Google Fonts under the SIL Open Font License: Great Vibes, Cinzel Decorative, Cormorant Garamond, Tiro Devanagari Hindi, Allura, Playfair Display, Poppins.
+- All sample invites use made-up names, families and dates.

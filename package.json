@@ -1,0 +1,38 @@
+{
+  "name": "nimantran-invites",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "prebuild": "npm run validate",
+    "start": "serve out -l 3000",
+    "lint": "eslint",
+    "validate": "tsx scripts/validate.ts",
+    "schema": "tsx scripts/schema.ts",
+    "new:invite": "tsx scripts/new-invite.ts",
+    "capture": "node scripts/capture.mjs",
+    "spec": "openspec"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@fission-ai/openspec": "^2.4.1",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^10",
+    "eslint-config-next": "16.5.3",
+    "puppeteer-core": "^26.3.0",
+    "serve": "^14.2.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5",
+    "zod": "^4.6.7"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

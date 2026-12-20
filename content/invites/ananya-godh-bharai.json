@@ -1,0 +1,54 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "ananya-godh-bharai",
+  "sample": true,
+  "order": 3,
+  "kind": "baby-shower",
+  "template": "pastel-lullaby",
+  "palette": "blush",
+  "title": "Ananya's Godh Bharai · Baby shower invite",
+  "description": "Soft clouds, a rocking cradle and floating stars for a baby shower. A sample invite with made-up names.",
+  "tagline": "Pune · 14 March 2027",
+  "music": "/music/lullaby.mp3",
+  "scenes": [
+    { "type": "gate", "monogram": "A|R", "eyebrow": "A little invitation for", "cta": "Tap to open", "note": "Sound on for a lullaby" },
+    {
+      "type": "blessing",
+      "lines": ["A tiny miracle is on the way", "and we would love you to bless it"],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Celebrating",
+      "first": "Ananya",
+      "joiner": "and",
+      "second": "Rohan",
+      "line": "as they wait for their little one",
+      "backdrop": "clouds"
+    },
+    { "type": "story", "title": "A heartbeat", "art": "heartbeat",
+      "text": "The first sound we ever heard of you. We played it forty times that night." },
+    { "type": "story", "title": "Tiny shoes", "art": "booties",
+      "text": "Two pairs already, one pink and one blue, because nobody in this family can wait." },
+    { "type": "story", "title": "The cradle is ready", "art": "cradle",
+      "text": "Nani's old cradle, freshly painted and waiting by the window." },
+    { "type": "date", "eyebrow": "Join us on", "at": "2027-03-14T11:00:00+05:30", "line": "A morning of blessings, songs and lunch" },
+    { "type": "event", "art": "bangles", "eyebrow": "Green glass and blessings", "name": "Godh Bharai",
+      "when": "Sunday, 14 March · 11 AM", "where": "The Garden Room, Koregaon Park" },
+    { "type": "event", "art": "thali", "eyebrow": "Stay for a meal", "name": "Lunch",
+      "when": "Sunday, 14 March · 1 PM", "where": "The Garden Room, Koregaon Park" },
+    { "type": "venue", "eyebrow": "Where we will be", "place": "Pune", "mapUrl": "https://maps.google.com/?q=Koregaon+Park+Pune",
+      "text": "The Garden Room, Koregaon Park. Parking is inside the gate." },
+    {
+      "type": "rsvp",
+      "heading": "Will you come?",
+      "text": "Your blessings mean the world to the three of us.",
+      "yes": "Yes, I'll be there",
+      "no": "Sending love",
+      "thanksYes": "We can't wait to see you there.",
+      "thanksNo": "We will miss you, and we feel your love.",
+      "yesMessage": "Hi Ananya! {guest} will be at your Godh Bharai on 14 March.",
+      "noMessage": "Hi Ananya! {guest} sends love and blessings for you and the little one."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+/* Template: pastel-lullaby. Palettes: blush (pink and lavender), mint (mint and sky). */
+.invite[data-template=pastel-lullaby]{
+  color-scheme:light;
+  --f-script:var(--f-script-pastel);--f-display:var(--f-display-pastel);--f-body:var(--f-body-pastel);
+  --cream:#4a3550;--ink-dark:#4a3550;
+  --door-pattern:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='%23ffffff' fill-opacity='.45'%3E%3Cpath d='M45 20l4 9 10 1-8 7 2 10-8-5-8 5 2-10-8-7 10-1z'/%3E%3Ccircle cx='12' cy='70' r='3'/%3E%3Ccircle cx='76' cy='76' r='2'/%3E%3C/g%3E%3C/svg%3E");
+  --seal-ink:#ffffff;--gate-ink:#4a3550;
+  --moon-solid:#fff6d8;--moon-glow:#fff1b8;
+  --cloud1:#ffffff;--cloud2:#ffffffb0;
+  --cal-paper:#ffffff;--cal-head-ink:#ffffff;
+  --map-road:#ffffff;
+}
+.invite[data-template=pastel-lullaby] .names{font-size:clamp(62px,18vw,112px)}
+.invite[data-template=pastel-lullaby] .cap:not(.dear){letter-spacing:.2em;text-transform:uppercase;font-family:var(--f-body);font-weight:600;font-size:clamp(12px,3.2vw,14px)}
+.invite[data-template=pastel-lullaby] .big{font-style:italic;font-weight:400}
+.invite[data-template=pastel-lullaby] .txt{font-weight:300;font-size:clamp(16px,4.4vw,20px)}
+.invite[data-template=pastel-lullaby] .btn{font-weight:600;font-size:16px}
+.invite[data-template=pastel-lullaby] .btn:not(.solid){background:#ffffff80}
+.invite[data-template=pastel-lullaby] .count div{background:#ffffff70}
+.invite[data-template=pastel-lullaby] .year{-webkit-text-stroke-width:1.2px}
+.invite[data-template=pastel-lullaby][data-palette=blush]{
+  --bg-page:#fde8ef;
+  --gold:#b0567e;--accent:#ff8fb1;--soft1:#ffd6e5;--soft2:#d9c8ff;--line:#9a5f8a;
+  --names-grad:linear-gradient(100deg,#b0567e 10%,#e88db0 30%,#8f6bc7 50%,#b0567e 70%,#e88db0 90%);
+  --btn-solid:linear-gradient(#f7a8c4,#d77ea6);--btn-solid-ink:#ffffff;
+  --door:#f6c6d8;--door-line:#e8a0bf;
+  --seal:radial-gradient(circle at 35% 30%,#f7a8c4,#d77ea6 60%,#b0567e);
+  --rays:#ffffff40;
+  --bg-gate:radial-gradient(circle at 50% 45%,#ffe3ee,#f6c6d8 70%);
+  --bg-blessing:radial-gradient(circle at 50% 70%,#fff0f6,#f3d4ff 80%);
+  --bg-names:linear-gradient(#c9b6f2,#f4c6dc 60%,#ffe2ec);
+  --bg-story-soft:linear-gradient(160deg,#fff0f6,#e8dcff);
+  --bg-date:radial-gradient(circle at 50% 40%,#fff4f8,#f6cde0 80%);
+  --cal-ink:#7a3d63;--cal-head:#d77ea6;
+  --bg-event-soft:radial-gradient(circle at 50% 35%,#fff4f8,#f3d4ff 85%);
+  --bg-venue:#fff7fa;--venue-ink:#4a3550;--venue-cap:#b0567e;--venue-head:#8f4b73;--map:#fbe3ec;--pin:#d77ea6;
+  --bg-rsvp:radial-gradient(circle at 50% 40%,#ffeaf2,#e6d6ff 85%);
+}
+.invite[data-template=pastel-lullaby][data-palette=mint]{
+  --bg-page:#e6f7f1;
+  --gold:#2f7f72;--accent:#7fc8f8;--soft1:#c8f0e0;--soft2:#cfe6ff;--line:#3f7f86;
+  --names-grad:linear-gradient(100deg,#2f7f72 10%,#6cc3b0 30%,#4d8fd6 50%,#2f7f72 70%,#6cc3b0 90%);
+  --btn-solid:linear-gradient(#8fd9c4,#4fae99);--btn-solid-ink:#ffffff;
+  --door:#bfe9da;--door-line:#8fd0bd;
+  --seal:radial-gradient(circle at 35% 30%,#8fd9c4,#4fae99 60%,#2f7f72);
+  --rays:#ffffff40;
+  --bg-gate:radial-gradient(circle at 50% 45%,#e9fbf4,#bfe9da 70%);
+  --bg-blessing:radial-gradient(circle at 50% 70%,#f2fffa,#d4ecff 80%);
+  --bg-names:linear-gradient(#a9d3f5,#c8f0e0 60%,#ecfff7);
+  --bg-story-soft:linear-gradient(160deg,#f2fffa,#dbeeff);
+  --bg-date:radial-gradient(circle at 50% 40%,#f4fffb,#c8eedf 80%);
+  --cal-ink:#2f6f66;--cal-head:#4fae99;
+  --bg-event-soft:radial-gradient(circle at 50% 35%,#f4fffb,#d4ecff 85%);
+  --bg-venue:#f5fffb;--venue-ink:#1f4a47;--venue-cap:#2f7f72;--venue-head:#2f6f66;--map:#dff5ec;--pin:#4fae99;
+  --bg-rsvp:radial-gradient(circle at 50% 40%,#eafff7,#d4ecff 85%);
+}

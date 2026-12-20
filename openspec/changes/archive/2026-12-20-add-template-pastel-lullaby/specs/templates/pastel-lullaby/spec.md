@@ -1,0 +1,36 @@
+## ADDED Requirements
+
+### Requirement: Soft look
+The pastel-lullaby template SHALL use light backgrounds with dark text, uppercase spaced captions, a script for names and an italic serif for story titles. Buttons SHALL keep readable contrast.
+
+#### Scenario: Reply buttons
+- **WHEN** the reply scene shows
+- **THEN** the solid button has white text on a deep pink (blush) or teal (mint) fill and the other button has dark text on white
+
+### Requirement: Palettes
+The template SHALL offer `blush` and `mint` palettes. An invite SHALL pick one.
+
+#### Scenario: Mint palette
+- **WHEN** an invite uses palette `mint`
+- **THEN** the gate, seal, calendar, venue and reply use mint and sky colours
+
+### Requirement: Night sky with clouds
+The names backdrop `clouds` SHALL show a glowing crescent moon and two rows of drifting clouds, with twinkling stars.
+
+#### Scenario: Names
+- **WHEN** the names scene plays
+- **THEN** the clouds rise and drift and stars twinkle
+
+### Requirement: Baby art
+The template SHALL offer story art heartbeat (a line drawn into a heart), booties (two booties sliding together under a heart) and cradle (a rocking cradle), and event art bangles (Godh Bharai), thali (lunch) and rattle.
+
+#### Scenario: Cradle chapter
+- **WHEN** a story scene uses art `cradle`
+- **THEN** the cradle rocks gently with sparkles
+
+### Requirement: Gentle effects
+Default effects SHALL be stars on the blessing and names, bubbles on story and reply, and pastel petals on the date.
+
+#### Scenario: Reply
+- **WHEN** the reply scene shows
+- **THEN** bubbles float up slowly
