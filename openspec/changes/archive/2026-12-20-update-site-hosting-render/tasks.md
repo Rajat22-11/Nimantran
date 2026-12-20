@@ -7,4 +7,4 @@
 ## 2. Check
 
 - [x] 2.1 npm run validate, npm run lint, npm run build
-- [ ] 2.2 Push main and develop, connect the Render blueprint, confirm a push to each branch deploys its site
+- [x] 2.2 Push main and develop, connect the Render blueprint, confirm a push to each branch deploys its site
