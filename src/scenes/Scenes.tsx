@@ -29,7 +29,7 @@ function Gate({ s, ctx }: { s: SceneOf<"gate">; ctx: SceneCtx }) {
         <div className="door r" />
       </div>
       {ctx.names && (
-        <div className="gatenames">
+        <div className="gatenames" style={v({ len: ctx.names.first.length + (ctx.names.second ? ctx.names.second.length + 3 : 0) })}>
           {ctx.names.first}
           {ctx.names.second && (
             <>
@@ -73,11 +73,11 @@ function Names({ s }: { s: SceneOf<"names"> }) {
       <Backdrop kind={s.backdrop} />
       <div className={s.backdrop === "none" ? "inner" : "inner lifted"}>
         <div className="cap a" style={v({ d: ".8s" })}>{s.eyebrow}</div>
-        <div className="names a blur" style={v({ d: "1.4s" })}>{s.first}</div>
+        <div className="names a blur" style={v({ d: "1.4s", len: s.first.length })}>{s.first}</div>
         {s.second && (
           <>
             <div className="cap a pop joiner" style={v({ d: "2.4s" })}>{s.joiner}</div>
-            <div className="names a blur" style={v({ d: "2.8s" })}>{s.second}</div>
+            <div className="names a blur" style={v({ d: "2.8s", len: s.second.length })}>{s.second}</div>
           </>
         )}
         <div className="txt a" style={v({ d: "3.8s" })}>{s.line}</div>
@@ -159,7 +159,7 @@ function EventScene({ s }: { s: SceneOf<"event"> }) {
     <div className="inner">
       <EventArt kind={s.art} />
       <div className="cap a" style={v({ d: ".4s" })}>{s.eyebrow}</div>
-      <h1 className="a blur" style={v({ d: ".8s" })}>{s.name}</h1>
+      <h1 className="a blur" style={v({ d: ".8s", len: s.name.length })}>{s.name}</h1>
       <div className="evbox a" style={v({ d: "1.6s" })}>
         <div className="when">{s.when}</div>
         <div className="where">{s.where}</div>

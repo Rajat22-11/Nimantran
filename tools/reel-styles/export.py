@@ -83,6 +83,8 @@ def main():
             fam, w, it = st.fonts[role]
             f[role] = {"family": fam, "weight": w, "style": "italic" if it else "normal", "var": f"--rf-{slug(fam)}"}
             fonts.setdefault(fam, set()).add((w, it))
+        # display faces whose "&" does not read as an ampersand: use the names font for the joiner
+        f["amp"] = f["names"] if st.fonts["script"][0] in ("Monoton", "Limelight") else f["script"]
         body = st.fonts["body"]
         fonts[body[0]].add((700, False))  # buttons and bold lines
         col = st.col
@@ -118,6 +120,7 @@ def main():
             "names": names,
             "namesSolid": max(names["stops"], key=lambda c: contrast(c, bg)),
             "namesUpper": bool(st.names_upper),
+            "charWidth": .82 if st.names_upper else .58,  # average letter width in em, for fitting long names
             "bokeh": (bok[0] if bok else ("#ffffff" if light else col["accent"][:7])),
             "box": [round(y0 / 1920, 3), round(1 - y1 / 1920, 3)],
             "fonts": f,

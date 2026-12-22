@@ -95,3 +95,18 @@
   /* where the artwork fills the lower screen, short phones get the text card too */
   .invite[data-template=reel-styles][data-art-low] .scene:not(.sc-gate)>.inner:before{inset:-10px -12px;border-radius:22px;background:color-mix(in srgb,var(--rs-fill) 84%,transparent)}
 }
+
+/* long names and function names shrink to fit the width (--len: letters, --cw: average letter width in em) */
+.invite[data-template=reel-styles] .names[style*="--len"]{font-size:min(clamp(42px,12.5vw,96px),calc(86vw / (var(--len) * var(--cw))))}
+.invite[data-template=reel-styles][data-palette] .sc-event h1[style*="--len"]{font-size:min(clamp(40px,11vw,76px),calc(86vw / (var(--len) * var(--cw))))}
+.invite[data-template=reel-styles] .gatenames[style*="--len"]{font-size:min(clamp(34px,10vw,64px),calc(84vw / (var(--len) * var(--cw))))}
+@media (orientation:portrait) and (max-height:700px){.invite[data-template=reel-styles] .gatenames[style*="--len"]{font-size:min(clamp(26px,8.6vw,40px),calc(84vw / (var(--len) * var(--cw))))}}
+@media (orientation:landscape) and (max-height:500px){.invite[data-template=reel-styles] .gatenames[style*="--len"]{font-size:clamp(24px,9.5vh,40px)}}
+/* phones held sideways: keep the owner's compact sizes (fit-small-screens) over the reel-styles sizes above */
+@media (orientation:landscape) and (max-height:500px){
+  .invite[data-template=reel-styles] .sc-names .names[style*="--len"]{font-size:min(clamp(30px,12vh,56px),calc(86vw / (var(--len) * var(--cw))))}
+  .invite[data-template=reel-styles] .sc-names .cap.joiner{font-size:clamp(22px,8vh,32px);line-height:.8}
+  .invite[data-template=reel-styles][data-palette] .sc-event h1[style*="--len"]{font-size:min(clamp(30px,13vh,56px),calc(86vw / (var(--len) * var(--cw))))}
+  .invite[data-template=reel-styles] .big{font-size:clamp(22px,8.5vh,36px)}
+  .invite[data-template=reel-styles] .year{font-size:clamp(32px,14vh,60px)}
+}
