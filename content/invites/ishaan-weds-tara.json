@@ -36,7 +36,7 @@
       "when": "Thursday, 25 November · 4 PM", "where": "Lakeside Lawns, Jal Vilas" },
     { "type": "event", "art": "equalizer", "eyebrow": "Both families, one dance floor", "name": "Sangeet",
       "when": "Friday, 26 November · 8 PM", "where": "The Moonlight Terrace" },
-    { "type": "event", "art": "mandap", "eyebrow": "Seven steps by the water", "name": "The Wedding", "dur": 7500,
+    { "type": "event", "art": "mandap", "eyebrow": "Seven steps by the water", "name": "The Wedding", "dur": 10500,
       "when": "Saturday, 27 November · 6:30 PM", "where": "Ghat Mandap, Jal Vilas" },
     { "type": "event", "art": "chandelier", "eyebrow": "Dinner under the stars", "name": "Reception",
       "when": "Saturday, 27 November · 9 PM", "where": "Darbar Courtyard, Jal Vilas" },

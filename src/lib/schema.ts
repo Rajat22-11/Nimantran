@@ -10,7 +10,7 @@ export const RESERVED_SLUGS = [
   "api", "samples", "studio", "about", "pricing", "contact", "admin", "_next", "music", "og", "fonts", "index", "404",
 ];
 
-const transition = z.enum(["zoom", "iris", "rise", "wipe", "diamond"]);
+const transition = z.enum(["zoom", "iris", "rise", "wipe", "diamond", "fade"]);
 const fx = z.enum(["none", "sparkle", "fireworks", "petals", "petals-rose", "petals-pastel", "confetti", "lanterns", "stars", "bubbles"]);
 
 /** Fields every scene may set. dur is in milliseconds; 0 means the scene waits for a tap. */
@@ -142,6 +142,8 @@ export const invite = z
     /** Short label for the home page card, e.g. "Jaipur · Feb 2027". */
     tagline: z.string().max(60),
     music: z.string().regex(/^\/music\/[a-z0-9-]+\.mp3$/).optional(),
+    /** true plays the names scene straight after the gate, before the blessing. */
+    namesFirst: z.boolean().default(false),
     scenes: z.array(scene).min(3),
   })
   .superRefine((inv, ctx) => {

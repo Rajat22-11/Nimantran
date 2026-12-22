@@ -39,7 +39,7 @@
       "when": "Thursday, 11 February · 5 PM", "where": "Garden Lawns, Haveli Sukh Niwas" },
     { "type": "event", "art": "equalizer", "eyebrow": "Dance like the families are watching", "name": "Sangeet",
       "when": "Friday, 12 February · 8 PM", "where": "Sheesh Mahal Ballroom" },
-    { "type": "event", "art": "mandap", "eyebrow": "Seven promises around the fire", "name": "The Pheras", "dur": 7500,
+    { "type": "event", "art": "mandap", "eyebrow": "Seven promises around the fire", "name": "The Pheras", "dur": 10500,
       "when": "Sunday, 14 February · 7 PM", "where": "Mandap, Rambagh Gardens" },
     { "type": "event", "art": "chandelier", "eyebrow": "One more toast", "name": "Reception",
       "when": "Sunday, 14 February · 9:30 PM", "where": "Durbar Hall, Rambagh Gardens" },

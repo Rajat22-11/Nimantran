@@ -4,7 +4,16 @@ import { useEffect, useState } from "react";
 import type { Scene, SceneOf } from "@/lib/schema";
 import { Backdrop, BlessingArt, EventArt, MapArt, StoryArt, v } from "@/art/Art";
 
-export type SceneCtx = { guest: string | null; onAnswer: (yes: boolean) => void; onReplay: () => void; sample: boolean; answered: "yes" | "no" | null; waHref: string };
+export type SceneCtx = {
+  guest: string | null;
+  onAnswer: (yes: boolean) => void;
+  onReplay: () => void;
+  sample: boolean;
+  answered: "yes" | "no" | null;
+  waHref: string;
+  /** names from the names scene, shown on the gate so the first screen is never empty */
+  names: { first: string; joiner: string; second?: string } | null;
+};
 
 const sub = (s: string, guest: string) => s.replaceAll("{guest}", guest);
 
@@ -19,6 +28,17 @@ function Gate({ s, ctx }: { s: SceneOf<"gate">; ctx: SceneCtx }) {
         <div className="door l" />
         <div className="door r" />
       </div>
+      {ctx.names && (
+        <div className="gatenames">
+          {ctx.names.first}
+          {ctx.names.second && (
+            <>
+              {" "}
+              <span className="amp">{ctx.names.joiner}</span> {ctx.names.second}
+            </>
+          )}
+        </div>
+      )}
       <button className="seal" data-open aria-label="Open the invitation">
         {s.monogram}
       </button>

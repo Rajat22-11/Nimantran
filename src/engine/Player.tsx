@@ -37,41 +37,56 @@ export default function Player({ invite }: { invite: Invite }) {
 
   const scenes = useMemo(
     () =>
-      invite.scenes.map((s, i) => {
-        const d = sceneDefaults(invite.template, s, i, invite.scenes);
+      invite.scenes.map((s) => {
+        const d = sceneDefaults(invite.template, s);
         return { s, dur: s.dur ?? d.dur, tr: s.transition ?? d.transition, fx: s.fx ?? d.fx };
       }),
     [invite],
   );
+  /* Play order: file order, or with namesFirst the names scene straight after the gate. Indexes are file positions. */
+  const seq = useMemo(() => {
+    const all = invite.scenes.map((_, i) => i);
+    const n = invite.scenes.findIndex((s) => s.type === "names");
+    return invite.namesFirst && n > 1 ? [0, n, ...all.filter((i) => i !== 0 && i !== n)] : all;
+  }, [invite]);
   const timedCount = scenes.length - 1;
-
+  const names = invite.scenes.find((s) => s.type === "names");
+  const gateNames = names && names.type === "names" ? { first: names.first, joiner: names.joiner, second: names.second } : null;
 
   useEffect(() => {
     const stage = stageRef.current!, music = audioRef.current, cv = canvasRef.current!;
     const els = [...stage.querySelectorAll<HTMLElement>(":scope > .scene")];
     const fills = [...document.querySelectorAll<HTMLElement>("#bars b")];
     const bars = document.getElementById("bars")!, hint = document.getElementById("hint")!, muteBtn = document.getElementById("mute")!;
+    const bokeh = document.getElementById("bokeh")!;
     const fx = new Fx(cv);
-    let cur = 0, t = 0, last = 0, held = false, started = false, raf = 0;
+    /* cur: file index of the scene on screen; pos: its place in the play order */
+    let cur = 0, pos = 0, t = 0, last = 0, held = false, started = false, raf = 0;
     const timers: number[] = [];
 
     function show(i: number, back = false) {
-      if (i < 0 || i >= els.length || i === cur) return;
+      const p = seq.indexOf(i);
+      if (p < 0 || i === cur) return;
       const prev = els[cur], next = els[i];
       prev.classList.remove("on");
       prev.classList.add("out");
-      timers.push(window.setTimeout(() => prev.classList.remove("out"), 1200));
+      timers.push(window.setTimeout(() => prev.classList.remove("out"), 1800));
       next.classList.forEach((c) => c.startsWith("tr-") && next.classList.remove(c));
       void next.offsetWidth;
-      next.classList.add("on", "tr-" + (back ? "zoom" : scenes[i].tr));
+      next.classList.add("on", "tr-" + (back ? "fade" : scenes[i].tr));
       cur = i;
+      pos = p;
       t = 0;
       stage.dataset.cur = String(i);
       fx.set(scenes[i].fx as FxKind);
-      fills.forEach((f, k) => (f.style.width = k < i - 1 ? "100%" : "0"));
-      if (i === els.length - 1) hint.classList.remove("show");
+      fills.forEach((f, k) => (f.style.width = k < p - 1 ? "100%" : "0"));
+      if (p === seq.length - 1) hint.classList.remove("show");
     }
-    api.current = { show, setFx: (k) => fx.set(k) };
+    const step = (d: number) => {
+      const p = pos + d;
+      if (p >= 1 && p < seq.length) show(seq[p], d < 0);
+    };
+    api.current = { show: (p: number) => show(seq[p]), setFx: (k) => fx.set(k) };
 
     function loop(now: number) {
       const dt = Math.min(64, now - (last || now));
@@ -80,8 +95,8 @@ export default function Player({ invite }: { invite: Invite }) {
         const dur = scenes[cur].dur;
         if (dur) {
           t += dt;
-          if (cur > 0 && fills[cur - 1]) fills[cur - 1].style.width = Math.min(100, (t / dur) * 100) + "%";
-          if (t >= dur) show(cur + 1);
+          if (pos > 0 && fills[pos - 1]) fills[pos - 1].style.width = Math.min(100, (t / dur) * 100) + "%";
+          if (t >= dur) step(1);
         }
       }
       fx.draw(dt, started);
@@ -103,10 +118,11 @@ export default function Player({ invite }: { invite: Invite }) {
       }
       els[0].classList.add("open");
       muteBtn.style.display = music ? "block" : "none";
+      bokeh.classList.add("show");
       fx.set("sparkle");
       timers.push(
         window.setTimeout(() => {
-          show(1);
+          step(1);
           bars.classList.add("show");
           hint.classList.add("show");
           timers.push(window.setTimeout(() => hint.classList.remove("show"), 5000));
@@ -134,11 +150,9 @@ export default function Player({ invite }: { invite: Invite }) {
       if (skip(e) || !downAt) return;
       const long = performance.now() - downAt > 350, dx = e.clientX - sx;
       downAt = 0;
-      if (Math.abs(dx) > 50) return dx < 0 ? show(cur + 1) : cur > 1 && show(cur - 1, true);
+      if (Math.abs(dx) > 50) return step(dx < 0 ? 1 : -1);
       if (long) return;
-      if (e.clientX < innerWidth * 0.3) {
-        if (cur > 1) show(cur - 1, true);
-      } else show(cur + 1);
+      step(e.clientX < innerWidth * 0.3 ? -1 : 1);
     };
     const onCancel = () => {
       held = false;
@@ -146,8 +160,8 @@ export default function Player({ invite }: { invite: Invite }) {
     };
     const onKey = (e: KeyboardEvent) => {
       if (!started && (e.key === "Enter" || e.key === " ")) return open();
-      if (e.key === "ArrowRight") show(cur + 1);
-      if (e.key === "ArrowLeft" && cur > 1) show(cur - 1, true);
+      if (e.key === "ArrowRight") step(1);
+      if (e.key === "ArrowLeft") step(-1);
     };
     const onResize = () => fx.size();
     const onEnded = () => {
@@ -171,12 +185,14 @@ export default function Player({ invite }: { invite: Invite }) {
     music?.addEventListener("ended", onEnded);
     raf = requestAnimationFrame(loop);
 
-    /* ?preview=N opens straight on scene N and holds it there (for reviews, screenshots and share images). */
+    /* ?preview=N opens straight on scene N of the file and holds it there, settled (for reviews, screenshots and share images). */
     const pv = Number(new URLSearchParams(location.search).get("preview"));
     if (Number.isInteger(pv) && pv > 0 && pv < els.length) {
       started = true;
       held = true;
+      stage.classList.add("pv");
       els[0].classList.add("open");
+      bokeh.classList.add("show");
       show(pv);
       bars.classList.add("show");
       const hold = () => (held = true);
@@ -195,7 +211,7 @@ export default function Player({ invite }: { invite: Invite }) {
       document.removeEventListener("visibilitychange", onVis);
       music?.removeEventListener("ended", onEnded);
     };
-  }, [scenes]);
+  }, [scenes, seq]);
 
   const rsvp = invite.scenes[invite.scenes.length - 1] as Extract<Scene, { type: "rsvp" }>;
   const who = guest || "Our family";
@@ -216,12 +232,12 @@ export default function Player({ invite }: { invite: Invite }) {
     }
   }, []);
 
-  const ctx: SceneCtx = { guest, onAnswer, onReplay, sample: invite.sample, answered, waHref };
+  const ctx: SceneCtx = { guest, onAnswer, onReplay, sample: invite.sample, answered, waHref, names: gateNames };
 
   return (
     <>
       <div id="stage" ref={stageRef}>
-        {scenes.map(({ s }, i) => (
+        {scenes.map(({ s, dur }, i) => (
           <section
             key={i}
             id={s.id ?? `s${i}`}
@@ -229,11 +245,20 @@ export default function Player({ invite }: { invite: Invite }) {
             data-art={"art" in s ? s.art : "backdrop" in s ? s.backdrop : undefined}
             data-ink={s.ink}
             data-said={s.type === "rsvp" && answered ? "" : undefined}
-            style={s.bg ? { background: s.bg } : undefined}
-            aria-hidden={undefined}
+            style={{ ...(s.bg ? { background: s.bg } : {}), ["--sd" as string]: `${(dur || 14000) / 1000}s` }}
           >
+            {/* depth layers: drifting background, floating ornament; the light sweep sits above the content */}
+            <div className="bgl" aria-hidden="true" />
+            <div className="orn" aria-hidden="true" />
             <SceneBody s={s} ctx={ctx} />
+            <div className="sweep" aria-hidden="true" />
           </section>
+        ))}
+      </div>
+      <div id="vig" aria-hidden="true" />
+      <div id="bokeh" aria-hidden="true">
+        {Array.from({ length: 8 }, (_, i) => (
+          <i key={i} />
         ))}
       </div>
       <canvas id="fx" ref={canvasRef} aria-hidden="true" />

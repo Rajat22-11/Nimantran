@@ -1,10 +1,9 @@
 import type { Scene } from "@/lib/schema";
 
-type D = { dur: number; transition: "zoom" | "iris" | "rise" | "wipe" | "diamond"; fx: string };
+type D = { dur: number; transition: "zoom" | "iris" | "rise" | "wipe" | "diamond" | "fade"; fx: string };
 
-const DUR: Record<Scene["type"], number> = { gate: 0, blessing: 6000, names: 7500, story: 6500, date: 7000, event: 6500, venue: 6500, rsvp: 0 };
-const STORY_TR = ["rise", "wipe", "diamond"] as const;
-const EVENT_TR = ["iris", "wipe", "diamond", "iris", "rise"] as const;
+/* Calm pacing (Reel v2): entrances are 1.5x slower and every scene holds still for a beat before it leaves. */
+const DUR: Record<Scene["type"], number> = { gate: 0, blessing: 9000, names: 11000, story: 9500, date: 10000, event: 9000, venue: 9500, rsvp: 0 };
 
 /** Per-template default particle effect for each scene type. A scene's own "fx" wins. */
 type FxDefaults = { byType: Partial<Record<Scene["type"], string>>; event: Record<string, string> };
@@ -13,10 +12,9 @@ const FX: Record<string, FxDefaults> = {
   "pastel-lullaby": { byType: { blessing: "stars", names: "stars", story: "bubbles", date: "petals-pastel", venue: "none", rsvp: "bubbles" }, event: { bangles: "petals-pastel", thali: "sparkle", rattle: "bubbles" } },
 };
 
-export function sceneDefaults(template: string, s: Scene, i: number, all: Scene[]): D {
-  const before = all.slice(0, i).filter((x) => x.type === s.type).length;
-  const transition =
-    s.type === "story" ? STORY_TR[before % 3] : s.type === "event" ? EVENT_TR[before % 5] : s.type === "names" ? "iris" : s.type === "venue" ? "wipe" : "zoom";
+export function sceneDefaults(template: string, s: Scene): D {
+  /* every scene cross-fades in; a scene's own "transition" can still pick zoom, iris, rise, wipe or diamond */
+  const transition = "fade" as const;
   const t = FX[template];
   let fx = t?.byType[s.type] ?? "none";
   if (s.type === "event") fx = t?.event[s.art] ?? "sparkle";
