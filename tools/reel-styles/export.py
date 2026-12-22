@@ -5,7 +5,7 @@
 For every style used by the Reel designs (designs/NN-*.json) this writes, from the repo root:
   public/styles/<key>/bg-p.webp, orn-p.webp   portrait 1080x1920 background and ornament layers
   public/styles/<key>/bg-l.webp, orn-l.webp   landscape 1920x1080 versions for laptops and phones held sideways
-  src/fonts/reel/*.woff2                       the fonts the styles use (converted from the engine's TTFs)
+  src/fonts/reel/*.woff2                       the fonts the styles use (subset woff2 from the engine's TTFs)
   src/fonts-reel.ts                            next/font/local declarations for those fonts (generated)
   src/templates/reel-styles/palettes.json      colours, gold gradient, fonts and contrast-checked text colours
 
@@ -20,6 +20,8 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(REPO / "tools" / "fonts"))
+from subset import subset_font  # noqa: E402
 SIZES = {"p": (1080, 1920), "l": (1920, 1080)}
 ROLES = ("names", "script", "body", "label", "native")
 
@@ -48,6 +50,30 @@ def contrast(a, b):
 def mix(a, b, t):
     ra, rb = hexrgb(a), hexrgb(b)
     return "#" + "".join(f"{round((x + (y - x) * t) * 255):02x}" for x, y in zip(ra, rb))
+
+
+def mix_until(c, toward, other, need):
+    """Move colour c toward black or white in small steps until `other` reads on it at `need`:1."""
+    for t in [i / 20 for i in range(21)]:
+        m = mix(c, toward, t)
+        if contrast(m, other) >= need:
+            return m
+    return toward
+
+
+def char_width(path, upper):
+    """Average advance of a letter in em for the font at path (names, events and the gate use it to fit one line)."""
+    from fontTools.ttLib import TTFont
+    t = TTFont(str(path))
+    cmap, hm, upm = t.getBestCmap(), t["hmtx"], t["head"].unitsPerEm
+    sample = "Mehendi night Sangeet Haldi Reception Aarav and Meera Kavya Vihaan"
+    sample = sample.upper() if upper else sample
+    adv = [hm[cmap[ord(ch)]][0] for ch in sample if ord(ch) in cmap]
+    return round(sum(adv) / len(adv) / upm * 1.1, 3)
+
+
+# the website draws its own text: words baked into a Reel style's artwork (e.g. the poster's "NOW SHOWING") are left out
+TEXT = re.compile(r"<text\b[^>]*>.*?</text>", re.S)
 
 
 def pick(bg, cands, need):
@@ -106,6 +132,8 @@ def main():
         if contrast(btn, bg) < 1.8:
             btn = heading
         btn_ink = max([bg, ink, "#ffffff", "#1a1a1a"], key=lambda c: contrast(c, btn))
+        if contrast(btn_ink, btn) < 4.6:  # button text is body-size: shade the fill until its text reads at 4.5:1
+            btn = mix_until(btn, "#ffffff" if lum(btn_ink) < .2 else "#000000", btn_ink, 4.6)
         bok = getattr(st, "bokeh", None)
         x0, y0, x1, y1 = st.box(1080, 1920, "reel")  # where the Reel puts its text, clear of the artwork
         palettes[key] = {
@@ -120,7 +148,7 @@ def main():
             "names": names,
             "namesSolid": max(names["stops"], key=lambda c: contrast(c, bg)),
             "namesUpper": bool(st.names_upper),
-            "charWidth": .82 if st.names_upper else .58,  # average letter width in em, for fitting long names
+            "charWidth": char_width(font_file(*st.fonts["names"]), st.names_upper),  # average letter width in em
             "bokeh": (bok[0] if bok else ("#ffffff" if light else col["accent"][:7])),
             "box": [round(y0 / 1920, 3), round(1 - y1 / 1920, 3)],
             "fonts": f,
@@ -132,7 +160,7 @@ def main():
         ff = st.font_files()
         for tag, (w, h) in SIZES.items():
             for layer, fn in (("bg", st.bg), ("orn", st.deco)):
-                im = render(svg_doc(w, h, fn(w, h, "reel"), st.defs(.1)), ff)
+                im = render(svg_doc(w, h, TEXT.sub("", fn(w, h, "reel")), st.defs(.1)), ff)
                 if layer == "bg":
                     im.convert("RGB").save(out / f"bg-{tag}.webp", quality=a.quality, method=6)
                 else:
@@ -142,8 +170,7 @@ def main():
     pal_path.parent.mkdir(parents=True, exist_ok=True)
     pal_path.write_text(json.dumps(dict(sorted(palettes.items())), indent=1, ensure_ascii=False) + "\n")
 
-    # fonts: woff2 copies plus a generated next/font/local module
-    from fontTools.ttLib import TTFont  # noqa: E402
+    # fonts: subset woff2 copies plus a generated next/font/local module
     fdir = REPO / "src/fonts/reel"
     fdir.mkdir(parents=True, exist_ok=True)
     lines = [
@@ -164,10 +191,7 @@ def main():
             if (real_w, real_it) != (w, it) and any(s[1:] == (str(real_w), "italic" if real_it else "normal") for s in srcs):
                 continue
             dst = fdir / (ttf.stem + ".woff2")
-            if not dst.exists():
-                t = TTFont(str(ttf))
-                t.flavor = "woff2"
-                t.save(str(dst))
+            subset_font(ttf, dst)  # Latin and Indian scripts only, so a slow phone gets the fonts in time
             entry = (f"./fonts/reel/{dst.name}", str(real_w), "italic" if real_it else "normal")
             if entry not in srcs:
                 srcs.append(entry)
