@@ -23,7 +23,7 @@
       "lines": [
         "A temple town wedding"
       ],
-      "art": "bells"
+      "art": "lotus"
     },
     {
       "type": "names",
@@ -44,9 +44,9 @@
     {
       "type": "story",
       "year": "2019",
-      "title": "Filter coffee",
-      "text": "Every Sunday, two tumblers at the corner mess.",
-      "icon": "coffee"
+      "title": "Silk market",
+      "text": "She chose the saree. He carried the bags.",
+      "icon": "flower"
     },
     {
       "type": "story",
@@ -70,8 +70,8 @@
     },
     {
       "type": "event",
-      "art": "lamp",
-      "eyebrow": "The sacred moment",
+      "art": "garland",
+      "eyebrow": "Garlands at the auspicious hour",
       "name": "Muhurtham",
       "when": "Wednesday, 24 February · 7:30 AM",
       "where": "Sri Meenakshi Kalyana Mandapam"

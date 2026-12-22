@@ -50,7 +50,7 @@
     {
       "type": "story",
       "year": "2026",
-      "title": "Yes",
+      "title": "Sunrise at Hampi",
       "text": "She asked among the boulders.",
       "icon": "ring"
     },
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The sacred moment",
+      "eyebrow": "Vows among the ruins",
       "name": "Wedding",
       "when": "Friday, 5 March · 5 PM",
       "where": "Stone Pavilion"

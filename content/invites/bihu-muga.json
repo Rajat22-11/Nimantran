@@ -50,8 +50,8 @@
     {
       "type": "story",
       "year": "2026",
-      "title": "Yes",
-      "text": "He asked by the Brahmaputra.",
+      "title": "By the Brahmaputra",
+      "text": "He asked on the riverbank at dusk.",
       "icon": "ring"
     },
     {
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The sacred moment",
+      "eyebrow": "Two families, one home",
       "name": "Biya",
       "when": "Sunday, 21 February · 6 PM",
       "where": "Riverside Pavilion"

@@ -21,7 +21,7 @@ The names scene SHALL read "We are getting engaged", "Nikhil", "&", "Prarthana" 
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2020 "Same office" (laptop): "Desk 14 and desk 15, two years of shared lunches."; 2023 "Weekend treks" (mountain): "Every long weekend, a new hill near the city."; 2026 "Yes" (ring): "On top of the hill, with filter coffee in a flask.".
+3 chapters SHALL follow in this order: 2020 "Same office" (laptop): "Desk 14 and desk 15, two years of shared lunches."; 2023 "Weekend treks" (mountain): "Every long weekend, a new hill near the city."; 2026 "Hilltop" (ring): "On top of the hill, with filter coffee in a flask.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

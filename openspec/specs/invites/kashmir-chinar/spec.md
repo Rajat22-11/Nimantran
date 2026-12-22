@@ -7,7 +7,7 @@ Sample winter wedding invite for Omar & Zoya (made-up), Srinagar, in the chinar 
 ## Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with "Omar & Zoya" above the O|Z seal, then play the names scene first, followed by the blessing, the line "A winter wedding by the lake" and the toran art.
+The invite SHALL open on the gate with "Omar & Zoya" above the O|Z seal, then play the names scene first, followed by the blessing, the line "A winter wedding by the lake" and the crescent art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the O|Z seal
@@ -28,15 +28,15 @@ The names scene SHALL read "Together with their families", "Omar", "&", "Zoya" a
 - **THEN** each chapter shows its icon badge above its title
 
 ### Requirement: Date and functions
-The date scene SHALL show Sunday 14 November 2027 with "Three days of celebration, 12 to 14 November" and a countdown to 11:00 IST. Functions SHALL be: Mehendi night ("Henna and songs", henna art; Friday, 12 November · 7 PM, Lakeside House, Nishat); Wedding ("The sacred moment", mandap art; Sunday, 14 November · 11 AM, Chinar Bagh, Srinagar); Reception ("A night by the lake", chandelier art; Sunday, 14 November · 7 PM, The Boulevard Hall, Dal Lake).
+The date scene SHALL show Sunday 14 November 2027 with "Three days of celebration, 12 to 14 November" and a countdown to 11:00 IST. Functions SHALL be: Mehendi night ("Wanwun songs and henna", henna art; Friday, 12 November · 7 PM, Lakeside House, Nishat); Nikah ("Under the chinar arch", arch art; Sunday, 14 November · 11 AM, Chinar Bagh, Srinagar); Walima ("A wazwan by the lake", lantern art; Sunday, 14 November · 7 PM, The Boulevard Hall, Dal Lake).
 
 #### Scenario: Calendar
 - **WHEN** the date scene plays
 - **THEN** the calendar reads November 2027, 14, Sunday
 
 ### Requirement: Venue and reply
-The venue scene SHALL show "Srinagar" with "Lakeside House in Nishat, Chinar Bagh and The Boulevard Hall by Dal Lake. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Omar and Zoya's winter wedding in Srinagar." for yes or "Namaste! {guest} sends love and blessings to Omar and Zoya." for no.
+The venue scene SHALL show "Srinagar" with "Lakeside House in Nishat, Chinar Bagh and The Boulevard Hall by Dal Lake. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Assalamu alaikum! {guest} will be at Omar and Zoya's winter wedding in Srinagar." for yes or "Assalamu alaikum! {guest} sends love and blessings to Omar and Zoya." for no.
 
 #### Scenario: Reply
 - **WHEN** a guest taps "Sending blessings"
-- **THEN** the WhatsApp message reads "Namaste! {guest} sends love and blessings to Omar and Zoya."
+- **THEN** the WhatsApp message reads "Assalamu alaikum! {guest} sends love and blessings to Omar and Zoya."

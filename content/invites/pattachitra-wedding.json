@@ -50,7 +50,7 @@
     {
       "type": "story",
       "year": "2026",
-      "title": "Yes",
+      "title": "Raghurajpur",
       "text": "He asked at the art village.",
       "icon": "ring"
     },
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The sacred moment",
+      "eyebrow": "Hands tied with love",
       "name": "Wedding",
       "when": "Monday, 1 March · 7 PM",
       "where": "Seaside Lawns"

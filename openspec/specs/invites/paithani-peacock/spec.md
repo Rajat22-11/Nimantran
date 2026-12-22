@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Omkar", "&", "Sayali
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2019 "Ganpati pandal" (music): "Same mandal, same aarti."; 2023 "Sinhagad trek" (mountain): "She reached the top first."; 2027 "Yes" (ring): "At the Shaniwar Wada steps.".
+3 chapters SHALL follow in this order: 2019 "Ganpati pandal" (music): "Same mandal, same aarti."; 2023 "Sinhagad trek" (mountain): "She reached the top first."; 2027 "Shaniwar Wada" (ring): "He asked on the old fort steps at dusk.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

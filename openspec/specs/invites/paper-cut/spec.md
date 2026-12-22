@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Aarav", "&", "Nisha"
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2019 "Office" (laptop): "Desks two rows apart."; 2023 "Weekends" (heart): "Paper crafts and pizza."; 2026 "Yes" (ring): "He asked with a paper ring.".
+3 chapters SHALL follow in this order: 2019 "Office" (laptop): "Desks two rows apart."; 2023 "Weekends" (heart): "Paper crafts and pizza."; 2026 "Folded with love" (ring): "He asked with a paper ring.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

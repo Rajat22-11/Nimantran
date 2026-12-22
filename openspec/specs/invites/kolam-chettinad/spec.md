@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Kavin", "&", "Meenal
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2017 "Same street" (home): "Neighbours who drew kolams at dawn."; 2022 "Coffee" (coffee): "Filter coffee turned into long talks."; 2026 "Yes" (ring): "He asked at the temple tank.".
+3 chapters SHALL follow in this order: 2017 "Same street" (home): "Neighbours who drew kolams at dawn."; 2022 "Coffee" (coffee): "Filter coffee turned into long talks."; 2026 "Temple tank" (ring): "He asked by the tank, under a hundred lamps.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

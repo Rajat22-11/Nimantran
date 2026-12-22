@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Neel", "&", "Sara" a
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2015 "Pen pals" (book): "Letters before texts."; 2020 "Local train" (train): "Same coach, every morning."; 2026 "Yes" (ring): "She said yes in a letter.".
+3 chapters SHALL follow in this order: 2015 "Pen pals" (book): "Letters before texts."; 2020 "Local train" (train): "Same coach, every morning."; 2026 "By return post" (ring): "She said yes in a letter.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

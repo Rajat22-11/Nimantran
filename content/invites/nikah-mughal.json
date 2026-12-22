@@ -70,7 +70,7 @@
     },
     {
       "type": "event",
-      "art": "chandelier",
+      "art": "crescent",
       "eyebrow": "Qubool hai",
       "name": "Nikah",
       "when": "Friday, 12 March · After Jumma",
@@ -78,7 +78,7 @@
     },
     {
       "type": "event",
-      "art": "toast",
+      "art": "lantern",
       "eyebrow": "The walima feast",
       "name": "Walima",
       "when": "Saturday, 13 March · 8 PM",

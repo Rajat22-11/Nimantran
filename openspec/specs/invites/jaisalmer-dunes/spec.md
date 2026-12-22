@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Yuvraj", "&", "Devik
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2016 "College trip" (camera): "A camel ride neither wanted."; 2021 "Stargazing" (star): "A night in the dunes."; 2026 "Yes" (ring): "He asked at sunset on the dunes.".
+3 chapters SHALL follow in this order: 2016 "College trip" (camera): "A camel ride neither wanted."; 2021 "Stargazing" (star): "A night in the dunes."; 2026 "Camel safari" (ring): "He asked at sunset on the dunes.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

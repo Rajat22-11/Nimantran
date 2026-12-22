@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Kushal", "&", "Tanvi
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2019 "Trek" (mountain): "Lost on the same trail."; 2022 "Coffee" (coffee): "Their first estate tour."; 2026 "Yes" (ring): "He asked in the mist.".
+3 chapters SHALL follow in this order: 2019 "Trek" (mountain): "Lost on the same trail."; 2022 "Coffee" (coffee): "Their first estate tour."; 2026 "Coffee estate" (ring): "He asked in the mist.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays

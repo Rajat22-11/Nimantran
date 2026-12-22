@@ -22,7 +22,7 @@
       "lines": [
         "A Lucknow wedding"
       ],
-      "art": "diyas"
+      "art": "stars"
     },
     {
       "type": "names",
@@ -50,8 +50,8 @@
     {
       "type": "story",
       "year": "2027",
-      "title": "Yes",
-      "text": "At the Bara Imambara gardens.",
+      "title": "Imambara gardens",
+      "text": "A walk at dusk and one quiet question.",
       "icon": "ring"
     },
     {
@@ -69,15 +69,15 @@
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "Qubool hai",
+      "art": "arch",
+      "eyebrow": "Vows under the arch",
       "name": "Wedding",
       "when": "Saturday, 18 December · 7 PM",
       "where": "Awadh Lawns, Gomti Nagar"
     },
     {
       "type": "event",
-      "art": "toast",
+      "art": "lantern",
       "eyebrow": "Dinner with the families",
       "name": "Walima",
       "when": "Sunday, 19 December · 8 PM",

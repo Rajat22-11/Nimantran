@@ -22,7 +22,7 @@
       "lines": [
         "A winter wedding by the lake"
       ],
-      "art": "toran"
+      "art": "crescent"
     },
     {
       "type": "names",
@@ -62,24 +62,24 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Henna and songs",
+      "eyebrow": "Wanwun songs and henna",
       "name": "Mehendi night",
       "when": "Friday, 12 November · 7 PM",
       "where": "Lakeside House, Nishat"
     },
     {
       "type": "event",
-      "art": "mandap",
-      "eyebrow": "The sacred moment",
-      "name": "Wedding",
+      "art": "arch",
+      "eyebrow": "Under the chinar arch",
+      "name": "Nikah",
       "when": "Sunday, 14 November · 11 AM",
       "where": "Chinar Bagh, Srinagar"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "A night by the lake",
-      "name": "Reception",
+      "art": "lantern",
+      "eyebrow": "A wazwan by the lake",
+      "name": "Walima",
       "when": "Sunday, 14 November · 7 PM",
       "where": "The Boulevard Hall, Dal Lake"
     },
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Omar and Zoya's winter wedding in Srinagar.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Omar and Zoya."
+      "yesMessage": "Assalamu alaikum! {guest} will be at Omar and Zoya's winter wedding in Srinagar.",
+      "noMessage": "Assalamu alaikum! {guest} sends love and blessings to Omar and Zoya."
     }
   ]
 }

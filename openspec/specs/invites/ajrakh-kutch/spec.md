@@ -21,7 +21,7 @@ The names scene SHALL read "Together with their families", "Sahil", "&", "Inaya"
 - **THEN** the names appear one after the other in the palette's names colour
 
 ### Requirement: Story
-3 chapters SHALL follow in this order: 2017 "Textile class" (book): "Both failed block printing, together."; 2021 "Old city walks" (chai): "Pols, chai and long evenings."; 2026 "Yes" (ring): "He asked at the stepwell.".
+3 chapters SHALL follow in this order: 2017 "Textile class" (book): "Both failed block printing, together."; 2021 "Old city walks" (chai): "Pols, chai and long evenings."; 2026 "Stepwell promise" (ring): "He asked at the stepwell.".
 
 #### Scenario: Chapters
 - **WHEN** the story plays
