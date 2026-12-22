@@ -22,7 +22,7 @@
       "lines": [
         "An Assamese wedding"
       ],
-      "art": "diyas"
+      "art": "kalash"
     },
     {
       "type": "names",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "Blessings first",
       "name": "Juroon",
       "when": "Friday, 19 February · 11 AM",
       "where": "Family Home"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Biya",
       "when": "Sunday, 21 February · 6 PM",
       "where": "Riverside Pavilion"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "Dinner by the river",
       "name": "Reception",
       "when": "Monday, 22 February · 7 PM",
       "where": "Hotel Lawns"

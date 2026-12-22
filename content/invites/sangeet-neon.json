@@ -4,18 +4,19 @@
   "sample": true,
   "order": 15,
   "kind": "wedding",
+  "occasion": "Sangeet",
   "region": "West",
   "template": "reel-styles",
   "palette": "neon",
   "namesFirst": true,
-  "title": "Dev & Tara · Sangeet invite",
+  "title": "Dev & Mira · Sangeet invite",
   "description": "Sangeet neon night, in the style of our Instagram Reels. A sample sangeet invite with made-up names.",
   "tagline": "Mumbai · 20 Nov 2027",
   "music": "/music/sangeet-neon.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "D|T"
+      "monogram": "D|M"
     },
     {
       "type": "blessing",
@@ -29,7 +30,7 @@
       "eyebrow": "The sangeet of",
       "first": "Dev",
       "joiner": "&",
-      "second": "Tara",
+      "second": "Mira",
       "line": "One night of music, dance and drama before the big day",
       "backdrop": "none"
     },
@@ -61,8 +62,8 @@
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "To begin the evening",
+      "art": "toast",
+      "eyebrow": "Raise a glass",
       "name": "Cocktails",
       "when": "Saturday, 20 November · 7 PM",
       "where": "Skyline Deck, Worli"
@@ -70,7 +71,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dance like family",
       "name": "Sangeet",
       "when": "Saturday, 20 November · 8:30 PM",
       "where": "Grand Ballroom, Worli"
@@ -78,23 +79,23 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Turn it up",
       "name": "After party",
       "when": "Saturday, 20 November · 11:30 PM",
-      "where": "Till the DJ stops"
+      "where": "Grand Ballroom, Worli"
     },
     {
       "type": "venue",
       "place": "Mumbai",
       "mapUrl": "https://maps.google.com/?q=Mumbai",
-      "text": "Skyline Deck, Worli, Grand Ballroom, Worli and Till the DJ stops. Directions and stay details come with your personal invite."
+      "text": "The Skyline Deck, then the Grand Ballroom, Worli, until late. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Dev and Tara's sangeet in Mumbai.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Dev and Tara."
+      "yesMessage": "Namaste! {guest} will be at Dev and Mira's sangeet in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Dev and Mira."
     }
   ]
 }

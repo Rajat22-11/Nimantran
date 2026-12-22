@@ -7,7 +7,7 @@ Sample godh bharai invite for Priya & Ankit (made-up), Jaipur, in the pastel Ree
 ## Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with "Priya & Ankit" above the P|A seal, then play the names scene first, followed by the blessing with "गोद भराई" and the line "Join us to celebrate".
+The invite SHALL open on the gate with "Priya & Ankit" above the P|A seal, then play the names scene first, followed by the blessing with "गोद भराई", the line "Join us to celebrate" and the lotus art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the P|A seal
@@ -28,14 +28,14 @@ The names scene SHALL read "A little one is on the way", "Priya", "&", "Ankit" a
 - **THEN** each chapter shows its icon badge above its title
 
 ### Requirement: Date and functions
-The date scene SHALL show Sunday 14 February 2027 with "One day of celebration, 14 February" and a countdown to 11:00 IST. Functions SHALL be: Godh Bharai (Sunday, 14 February · 11 AM, Sharma Residence, Malviya Nagar); Lunch (Sunday, 14 February · 1 PM, Garden, same venue); Games & gifts (Sunday, 14 February · 3 PM, Bring your best guesses).
+The date scene SHALL show Sunday 14 February 2027 with "One day of celebration, 14 February" and a countdown to 11:00 IST. Functions SHALL be: Godh Bharai ("Blessings for the mother", thali art; Sunday, 14 February · 11 AM, Sharma Residence, Malviya Nagar); Lunch ("A long lunch", toast art; Sunday, 14 February · 1 PM, The garden, Sharma Residence); Games & gifts ("Guess the date, win a prize", rattle art; Sunday, 14 February · 3 PM, The garden, Sharma Residence).
 
 #### Scenario: Calendar
 - **WHEN** the date scene plays
 - **THEN** the calendar reads February 2027, 14, Sunday
 
 ### Requirement: Venue and reply
-The venue scene SHALL show "Jaipur" with "Sharma Residence, Malviya Nagar, Garden, same venue and Bring your best guesses. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Priya and Ankit's godh bharai in Jaipur." for yes or "Namaste! {guest} sends love and blessings to Priya and Ankit." for no.
+The venue scene SHALL show "Jaipur" with "Sharma Residence, Malviya Nagar: the ceremony in the house, lunch and games in the garden. Directions come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Priya and Ankit's godh bharai in Jaipur." for yes or "Namaste! {guest} sends love and blessings to Priya and Ankit." for no.
 
 #### Scenario: Reply
 - **WHEN** a guest taps "Sending blessings"

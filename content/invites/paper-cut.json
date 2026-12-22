@@ -3,13 +3,13 @@
   "slug": "paper-cut",
   "sample": true,
   "order": 51,
-  "kind": "wedding",
+  "kind": "engagement",
   "region": "West",
   "template": "reel-styles",
   "palette": "papercut",
   "namesFirst": true,
-  "title": "Aarav & Nisha · Wedding invite",
-  "description": "Papercut, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "title": "Aarav & Nisha · Engagement invite",
+  "description": "Papercut, in the style of our Instagram Reels. A sample engagement invite with made-up names.",
   "tagline": "Pune · 26 to 27 Feb 2027",
   "music": "/music/paper-cut.mp3",
   "scenes": [
@@ -22,7 +22,7 @@
       "lines": [
         "Layers of love"
       ],
-      "art": "diyas"
+      "art": "lotus"
     },
     {
       "type": "names",
@@ -61,24 +61,24 @@
     },
     {
       "type": "event",
-      "art": "bangles",
-      "eyebrow": "A promise to begin with",
+      "art": "rings",
+      "eyebrow": "The families say yes",
       "name": "Roka",
       "when": "Friday, 26 February · 5 PM",
       "where": "Family Home"
     },
     {
       "type": "event",
-      "art": "bangles",
-      "eyebrow": "A promise to begin with",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
       "name": "Engagement",
       "when": "Saturday, 27 February · 6 PM",
       "where": "The Garden Hall"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "Dinner and stories",
       "name": "Dinner",
       "when": "Saturday, 27 February · 9 PM",
       "where": "Rooftop"
@@ -93,7 +93,7 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Aarav and Nisha's wedding in Pune.",
+      "yesMessage": "Namaste! {guest} will be at Aarav and Nisha's engagement in Pune.",
       "noMessage": "Namaste! {guest} sends love and blessings to Aarav and Nisha."
     }
   ]

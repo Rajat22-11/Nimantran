@@ -62,16 +62,16 @@
     },
     {
       "type": "event",
-      "art": "bangles",
-      "eyebrow": "A promise to begin with",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
       "name": "Ring ceremony",
       "when": "Sunday, 10 January · 11 AM",
       "where": "The Courtyard, Jayanagar"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "thali",
+      "eyebrow": "A long lunch",
       "name": "Lunch",
       "when": "Sunday, 10 January · 1 PM",
       "where": "The Courtyard, Jayanagar"
@@ -80,7 +80,7 @@
       "type": "venue",
       "place": "Bengaluru",
       "mapUrl": "https://maps.google.com/?q=Bengaluru",
-      "text": "The Courtyard, Jayanagar. Directions and stay details come with your personal invite."
+      "text": "The Courtyard, Jayanagar: the ring ceremony, then lunch in the garden. Directions come with your personal invite."
     },
     {
       "type": "rsvp",

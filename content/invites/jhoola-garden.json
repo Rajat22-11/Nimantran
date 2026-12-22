@@ -3,31 +3,31 @@
   "slug": "jhoola-garden",
   "sample": true,
   "order": 40,
-  "kind": "wedding",
+  "kind": "engagement",
   "region": "South",
   "template": "reel-styles",
   "palette": "jhoola",
   "namesFirst": true,
-  "title": "Dev & Anika · Wedding invite",
-  "description": "Spring garden with a flower swing, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "title": "Varun & Anika · Engagement invite",
+  "description": "Spring garden with a flower swing, in the style of our Instagram Reels. A sample engagement invite with made-up names.",
   "tagline": "Bengaluru · 6 to 7 Mar 2027",
   "music": "/music/jhoola-garden.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "D|A"
+      "monogram": "V|A"
     },
     {
       "type": "blessing",
       "lines": [
         "A garden engagement"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Dev",
+      "first": "Varun",
       "joiner": "&",
       "second": "Anika",
       "line": "invite you to celebrate their engagement in the garden",
@@ -62,23 +62,23 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehendi",
       "when": "Saturday, 6 March · 4 PM",
       "where": "The Garden Room"
     },
     {
       "type": "event",
-      "art": "bangles",
-      "eyebrow": "A promise to begin with",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
       "name": "Engagement",
       "when": "Sunday, 7 March · 5 PM",
       "where": "Rose Lawn"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "A table for everyone",
       "name": "Dinner",
       "when": "Sunday, 7 March · 8 PM",
       "where": "Glasshouse"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Dev and Anika's wedding in Bengaluru.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Dev and Anika."
+      "yesMessage": "Namaste! {guest} will be at Varun and Anika's engagement in Bengaluru.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Varun and Anika."
     }
   ]
 }

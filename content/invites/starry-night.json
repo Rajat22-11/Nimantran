@@ -4,6 +4,7 @@
   "sample": true,
   "order": 32,
   "kind": "wedding",
+  "occasion": "Reception",
   "region": "South",
   "template": "reel-styles",
   "palette": "starry",
@@ -61,8 +62,8 @@
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "To begin the evening",
+      "art": "toast",
+      "eyebrow": "Raise a glass",
       "name": "Cocktails",
       "when": "Saturday, 22 January · 7 PM",
       "where": "Sky Deck, Indiranagar"
@@ -70,7 +71,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "An evening in your honour",
       "name": "Reception",
       "when": "Saturday, 22 January · 8:30 PM",
       "where": "Starlight Lawns, Whitefield"
@@ -79,7 +80,7 @@
       "type": "venue",
       "place": "Bengaluru",
       "mapUrl": "https://maps.google.com/?q=Bengaluru",
-      "text": "Sky Deck, Indiranagar and Starlight Lawns, Whitefield. Directions and stay details come with your personal invite."
+      "text": "The Sky Deck in Indiranagar, then Starlight Lawns in Whitefield. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

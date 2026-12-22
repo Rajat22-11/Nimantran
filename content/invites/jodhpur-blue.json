@@ -8,26 +8,26 @@
   "template": "reel-styles",
   "palette": "bluecity",
   "namesFirst": true,
-  "title": "Arjun & Meher · Wedding invite",
+  "title": "Ranveer & Meher · Wedding invite",
   "description": "Jodhpur blue city, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Jodhpur · 2 to 5 Dec 2027",
   "music": "/music/jodhpur-blue.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "A|M"
+      "monogram": "R|M"
     },
     {
       "type": "blessing",
       "lines": [
         "A wedding in the blue city"
       ],
-      "art": "diyas"
+      "art": "kalash"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Arjun",
+      "first": "Ranveer",
       "joiner": "&",
       "second": "Meher",
       "line": "invite you to their wedding in the blue city",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "An evening of mehendi",
       "name": "Mehendi",
       "when": "Thursday, 2 December · 5 PM",
       "where": "Raas Haveli, Jodhpur"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Beneath the fort",
       "name": "Wedding",
       "when": "Saturday, 4 December · 7 PM",
       "where": "Mehrangarh Lawns"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "A night in the gardens",
       "name": "Reception",
       "when": "Sunday, 5 December · 8 PM",
       "where": "Umaid Gardens"
@@ -87,14 +87,14 @@
       "type": "venue",
       "place": "Jodhpur",
       "mapUrl": "https://maps.google.com/?q=Jodhpur",
-      "text": "Raas Haveli, Jodhpur, Mehrangarh Lawns and Umaid Gardens. Directions and stay details come with your personal invite."
+      "text": "Raas Haveli, Mehrangarh Lawns and Umaid Gardens. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Arjun and Meher's wedding in Jodhpur.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Arjun and Meher."
+      "yesMessage": "Namaste! {guest} will be at Ranveer and Meher's wedding in Jodhpur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Ranveer and Meher."
     }
   ]
 }

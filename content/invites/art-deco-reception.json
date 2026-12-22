@@ -4,18 +4,19 @@
   "sample": true,
   "order": 23,
   "kind": "wedding",
+  "occasion": "Reception",
   "region": "West",
   "template": "reel-styles",
   "palette": "deco",
   "namesFirst": true,
-  "title": "Kabir & Tara · Reception invite",
+  "title": "Kabir & Rhea · Reception invite",
   "description": "Art deco, black and gold, in the style of our Instagram Reels. A sample reception invite with made-up names.",
   "tagline": "Mumbai · 6 Mar 2027",
   "music": "/music/art-deco-reception.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "K|T"
+      "monogram": "K|R"
     },
     {
       "type": "blessing",
@@ -29,7 +30,7 @@
       "eyebrow": "An evening in honour of",
       "first": "Kabir",
       "joiner": "and",
-      "second": "Tara",
+      "second": "Rhea",
       "line": "request the pleasure of your company at their wedding reception",
       "backdrop": "none"
     },
@@ -61,8 +62,8 @@
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "To begin the evening",
+      "art": "toast",
+      "eyebrow": "Raise a glass",
       "name": "Cocktails",
       "when": "Saturday, 6 March · 7 PM",
       "where": "The Grand Terrace, Nariman Point"
@@ -70,7 +71,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dinner and dancing",
       "name": "Dinner and dancing",
       "when": "Saturday, 6 March · 9 PM",
       "where": "The Ballroom, Nariman Point"
@@ -79,14 +80,14 @@
       "type": "venue",
       "place": "Mumbai",
       "mapUrl": "https://maps.google.com/?q=Mumbai",
-      "text": "The Grand Terrace, Nariman Point and The Ballroom, Nariman Point. Directions and stay details come with your personal invite."
+      "text": "The Grand Terrace and The Ballroom, Nariman Point. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Kabir and Tara's reception in Mumbai.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Tara."
+      "yesMessage": "Namaste! {guest} will be at Kabir and Rhea's reception in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Rhea."
     }
   ]
 }

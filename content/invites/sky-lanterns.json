@@ -8,14 +8,14 @@
   "template": "reel-styles",
   "palette": "lanterns",
   "namesFirst": true,
-  "title": "Kabir & Naina · Wedding invite",
+  "title": "Siddhant & Naina · Wedding invite",
   "description": "Sky lanterns at dusk, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Lonavala · 19 to 20 Mar 2027",
   "music": "/music/sky-lanterns.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "K|N"
+      "monogram": "S|N"
     },
     {
       "type": "blessing",
@@ -27,7 +27,7 @@
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Kabir",
+      "first": "Siddhant",
       "joiner": "&",
       "second": "Naina",
       "line": "invite you to their sangeet and wedding under the lanterns",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dance like family",
       "name": "Sangeet",
       "when": "Friday, 19 March · 7 PM",
       "where": "Hilltop Lawns"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Vows by the lake",
       "name": "Wedding",
       "when": "Saturday, 20 March · 6 PM",
       "where": "Lake Pavilion"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Lanterns and late songs",
       "name": "After party",
       "when": "Saturday, 20 March · 10 PM",
       "where": "The Courtyard"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Kabir and Naina's wedding in Lonavala.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Naina."
+      "yesMessage": "Namaste! {guest} will be at Siddhant and Naina's wedding in Lonavala.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Siddhant and Naina."
     }
   ]
 }

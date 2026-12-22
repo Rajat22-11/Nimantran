@@ -63,7 +63,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehndi",
       "when": "Wednesday, 10 March · 6 PM",
       "where": "Rizvi Manzil, Hazratganj"
@@ -71,15 +71,15 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "The nikah",
+      "eyebrow": "Qubool hai",
       "name": "Nikah",
       "when": "Friday, 12 March · After Jumma",
       "where": "Imambara Lawns, Lucknow"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "The walima feast",
       "name": "Walima",
       "when": "Saturday, 13 March · 8 PM",
       "where": "Taj Mahal Hotel, Gomti Nagar"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Lucknow",
       "mapUrl": "https://maps.google.com/?q=Lucknow",
-      "text": "Rizvi Manzil, Hazratganj, Imambara Lawns, Lucknow and Taj Mahal Hotel, Gomti Nagar. Directions and stay details come with your personal invite."
+      "text": "Rizvi Manzil in Hazratganj, Imambara Lawns and the Taj Mahal Hotel, Gomti Nagar. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

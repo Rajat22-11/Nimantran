@@ -8,14 +8,14 @@
   "template": "reel-styles",
   "palette": "peony",
   "namesFirst": true,
-  "title": "Reyansh & Tara · Roka invite",
+  "title": "Reyansh & Kiara · Roka invite",
   "description": "Blush peony watercolour, in the style of our Instagram Reels. A sample roka invite with made-up names.",
   "tagline": "Mumbai · 6 Nov 2027",
   "music": "/music/blush-peony.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "R|T"
+      "monogram": "R|K"
     },
     {
       "type": "blessing",
@@ -29,7 +29,7 @@
       "eyebrow": "Together with their families",
       "first": "Reyansh",
       "joiner": "&",
-      "second": "Tara",
+      "second": "Kiara",
       "line": "invite you to celebrate their roka",
       "backdrop": "none"
     },
@@ -61,16 +61,16 @@
     },
     {
       "type": "event",
-      "art": "bangles",
-      "eyebrow": "A promise to begin with",
+      "art": "rings",
+      "eyebrow": "The families say yes",
       "name": "Roka",
       "when": "Saturday, 6 November · 7 PM",
       "where": "The Bay Lounge, Bandra"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "A table for everyone",
       "name": "Dinner",
       "when": "Saturday, 6 November · 9 PM",
       "where": "Rooftop, Bandra"
@@ -79,14 +79,14 @@
       "type": "venue",
       "place": "Mumbai",
       "mapUrl": "https://maps.google.com/?q=Mumbai",
-      "text": "The Bay Lounge, Bandra and Rooftop, Bandra. Directions and stay details come with your personal invite."
+      "text": "The Bay Lounge and the rooftop, Bandra. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Reyansh and Tara's roka in Mumbai.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Reyansh and Tara."
+      "yesMessage": "Namaste! {guest} will be at Reyansh and Kiara's roka in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Reyansh and Kiara."
     }
   ]
 }

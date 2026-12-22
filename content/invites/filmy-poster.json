@@ -8,14 +8,14 @@
   "template": "reel-styles",
   "palette": "poster",
   "namesFirst": true,
-  "title": "Rohan & Simran · Wedding invite",
+  "title": "Rahul & Anjali · Wedding invite",
   "description": "Retro Bollywood poster, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Mumbai · 12 to 14 Jan 2028",
   "music": "/music/filmy-poster.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "R|S"
+      "monogram": "R|A"
     },
     {
       "type": "blessing",
@@ -27,9 +27,9 @@
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Rohan",
+      "first": "Rahul",
       "joiner": "&",
-      "second": "Simran",
+      "second": "Anjali",
       "line": "invite you to the premiere of their wedding",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Lights, music, dhol",
       "name": "Sangeet",
       "when": "Wednesday, 12 January · 8 PM",
       "where": "Starlight Studio, Andheri"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The big day",
       "name": "Wedding",
       "when": "Friday, 14 January · 7 PM",
       "where": "Grand Palace Hall, Juhu"
@@ -85,8 +85,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Rohan and Simran's wedding in Mumbai.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Rohan and Simran."
+      "yesMessage": "Namaste! {guest} will be at Rahul and Anjali's wedding in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Rahul and Anjali."
     }
   ]
 }

@@ -22,7 +22,7 @@
       "lines": [
         "An Odia wedding"
       ],
-      "art": "diyas"
+      "art": "lotus"
     },
     {
       "type": "names",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Haldi",
       "when": "Saturday, 27 February · 10 AM",
       "where": "Family Home"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Wedding",
       "when": "Monday, 1 March · 7 PM",
       "where": "Seaside Lawns"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "An evening in your honour",
       "name": "Reception",
       "when": "Tuesday, 2 March · 8 PM",
       "where": "The Palm Court"

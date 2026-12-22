@@ -23,7 +23,7 @@
       "lines": [
         "Come dance with us"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
@@ -63,7 +63,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Halad",
       "when": "Saturday, 8 May · 11 AM",
       "where": "Joshi Wada, Gangapur Road"
@@ -71,15 +71,15 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Lagna",
       "when": "Sunday, 9 May · 12:35 PM",
       "where": "Shubham Lawns, Nashik"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "Dinner with the families",
       "name": "Reception",
       "when": "Sunday, 9 May · 7:30 PM",
       "where": "Shubham Lawns, Nashik"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Nashik",
       "mapUrl": "https://maps.google.com/?q=Nashik",
-      "text": "Joshi Wada, Gangapur Road and Shubham Lawns, Nashik. Directions and stay details come with your personal invite."
+      "text": "Joshi Wada on Gangapur Road and Shubham Lawns. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

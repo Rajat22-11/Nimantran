@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "ajrakh",
   "namesFirst": true,
-  "title": "Arjun & Zoya · Wedding invite",
+  "title": "Sahil & Inaya · Wedding invite",
   "description": "Ajrakh, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Ahmedabad · 11 to 14 Feb 2027",
   "music": "/music/ajrakh-kutch.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "A|Z"
+      "monogram": "S|I"
     },
     {
       "type": "blessing",
       "lines": [
         "An Ajrakh wedding"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Arjun",
+      "first": "Sahil",
       "joiner": "&",
-      "second": "Zoya",
+      "second": "Inaya",
       "line": "invite you to their wedding in Ahmedabad",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehendi",
       "when": "Thursday, 11 February · 4 PM",
       "where": "The Pol House"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Seven steps together",
       "name": "Wedding",
       "when": "Saturday, 13 February · 7 PM",
       "where": "Riverfront Lawns"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "An evening in your honour",
       "name": "Reception",
       "when": "Sunday, 14 February · 8 PM",
       "where": "The Courtyard"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Arjun and Zoya's wedding in Ahmedabad.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Arjun and Zoya."
+      "yesMessage": "Namaste! {guest} will be at Sahil and Inaya's wedding in Ahmedabad.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Sahil and Inaya."
     }
   ]
 }

@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "dunes",
   "namesFirst": true,
-  "title": "Aditya & Meher · Wedding invite",
+  "title": "Yuvraj & Devika · Wedding invite",
   "description": "Dunes, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Jaisalmer · 4 to 6 Feb 2027",
   "music": "/music/jaisalmer-dunes.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "A|M"
+      "monogram": "Y|D"
     },
     {
       "type": "blessing",
       "lines": [
         "A wedding in the desert"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Aditya",
+      "first": "Yuvraj",
       "joiner": "&",
-      "second": "Meher",
+      "second": "Devika",
       "line": "invite you to their wedding in Jaisalmer",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehendi",
       "when": "Thursday, 4 February · 4 PM",
       "where": "Desert Camp"
@@ -70,15 +70,15 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Under the desert sky",
       "name": "Wedding",
       "when": "Saturday, 6 February · 6 PM",
       "where": "Fort View Lawns"
     },
     {
       "type": "event",
-      "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "art": "bonfire",
+      "eyebrow": "Around the fire",
       "name": "Folk night",
       "when": "Saturday, 6 February · 9 PM",
       "where": "The Dunes"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Aditya and Meher's wedding in Jaisalmer.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Aditya and Meher."
+      "yesMessage": "Namaste! {guest} will be at Yuvraj and Devika's wedding in Jaisalmer.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Yuvraj and Devika."
     }
   ]
 }

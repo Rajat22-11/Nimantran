@@ -23,7 +23,7 @@
       "lines": [
         "A temple town wedding"
       ],
-      "art": "diyas"
+      "art": "bells"
     },
     {
       "type": "names",
@@ -63,15 +63,15 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "The families meet",
       "name": "Nichayathartham",
       "when": "Tuesday, 23 February · 6 PM",
       "where": "Sundaram Mahal, Anna Nagar"
     },
     {
       "type": "event",
-      "art": "mandap",
-      "eyebrow": "The wedding",
+      "art": "lamp",
+      "eyebrow": "The sacred moment",
       "name": "Muhurtham",
       "when": "Wednesday, 24 February · 7:30 AM",
       "where": "Sri Meenakshi Kalyana Mandapam"
@@ -79,7 +79,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "An evening in your honour",
       "name": "Reception",
       "when": "Wednesday, 24 February · 7 PM",
       "where": "Lakeview Hall, Madurai"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Madurai",
       "mapUrl": "https://maps.google.com/?q=Madurai",
-      "text": "Sundaram Mahal, Anna Nagar, Sri Meenakshi Kalyana Mandapam and Lakeview Hall, Madurai. Directions and stay details come with your personal invite."
+      "text": "Sundaram Mahal in Anna Nagar, Sri Meenakshi Kalyana Mandapam and Lakeview Hall. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

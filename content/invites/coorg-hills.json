@@ -8,26 +8,26 @@
   "template": "reel-styles",
   "palette": "coorg",
   "namesFirst": true,
-  "title": "Nikhil & Tanvi · Wedding invite",
+  "title": "Kushal & Tanvi · Wedding invite",
   "description": "Coorg, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Coorg · 22 to 23 Jan 2027",
   "music": "/music/coorg-hills.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "N|T"
+      "monogram": "K|T"
     },
     {
       "type": "blessing",
       "lines": [
         "A wedding in the hills"
       ],
-      "art": "diyas"
+      "art": "lotus"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Nikhil",
+      "first": "Kushal",
       "joiner": "&",
       "second": "Tanvi",
       "line": "invite you to their wedding in Coorg",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dance like family",
       "name": "Sangeet",
       "when": "Friday, 22 January · 7 PM",
       "where": "Estate Bungalow"
@@ -70,15 +70,15 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Vows on the hilltop",
       "name": "Wedding",
       "when": "Saturday, 23 January · 11 AM",
       "where": "Hilltop Lawn"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "bonfire",
+      "eyebrow": "Around the fire",
       "name": "Bonfire",
       "when": "Saturday, 23 January · 8 PM",
       "where": "The Coffee Barn"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Nikhil and Tanvi's wedding in Coorg.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Nikhil and Tanvi."
+      "yesMessage": "Namaste! {guest} will be at Kushal and Tanvi's wedding in Coorg.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kushal and Tanvi."
     }
   ]
 }

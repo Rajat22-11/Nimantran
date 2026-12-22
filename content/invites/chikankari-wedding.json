@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "An evening of mehendi",
       "name": "Mehendi",
       "when": "Thursday, 16 December · 6 PM",
       "where": "Family home, Hazratganj"
@@ -70,15 +70,15 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "The nikah",
+      "eyebrow": "Qubool hai",
       "name": "Wedding",
       "when": "Saturday, 18 December · 7 PM",
       "where": "Awadh Lawns, Gomti Nagar"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "Dinner with the families",
       "name": "Walima",
       "when": "Sunday, 19 December · 8 PM",
       "where": "Awadh Lawns"
@@ -87,7 +87,7 @@
       "type": "venue",
       "place": "Lucknow",
       "mapUrl": "https://maps.google.com/?q=Lucknow",
-      "text": "Family home, Hazratganj, Awadh Lawns, Gomti Nagar and Awadh Lawns. Directions and stay details come with your personal invite."
+      "text": "The family home in Hazratganj and Awadh Lawns, Gomti Nagar. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

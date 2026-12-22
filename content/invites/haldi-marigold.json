@@ -4,6 +4,7 @@
   "sample": true,
   "order": 14,
   "kind": "wedding",
+  "occasion": "Haldi",
   "region": "North",
   "template": "reel-styles",
   "palette": "haldi",
@@ -62,23 +63,23 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Get ready to turn yellow",
       "name": "Haldi",
       "when": "Friday, 5 March · 10 AM",
       "where": "Agrawal Bagh, Vijay Nagar"
     },
     {
       "type": "event",
-      "art": "marigold",
+      "art": "thali",
       "eyebrow": "Colours and a long lunch",
       "name": "Holi-style lunch",
       "when": "Friday, 5 March · 1 PM",
-      "where": "Same lawns, wear white"
+      "where": "Agrawal Bagh, Vijay Nagar"
     },
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dance like family",
       "name": "Dhol night",
       "when": "Friday, 5 March · 8 PM",
       "where": "Rooftop, Hotel Sayaji"
@@ -87,7 +88,7 @@
       "type": "venue",
       "place": "Indore",
       "mapUrl": "https://maps.google.com/?q=Indore",
-      "text": "Agrawal Bagh, Vijay Nagar, Same lawns, wear white and Rooftop, Hotel Sayaji. Directions and stay details come with your personal invite."
+      "text": "Agrawal Bagh in Vijay Nagar, then the rooftop of Hotel Sayaji. Please wear white to the haldi. Directions come with your personal invite."
     },
     {
       "type": "rsvp",

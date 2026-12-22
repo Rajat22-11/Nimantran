@@ -2,12 +2,12 @@
 
 ## Purpose
 
-Sample wedding invite for Aarav & Nisha (made-up), Pune, in the papercut Reel style.
+Sample engagement invite for Aarav & Nisha (made-up), Pune, in the papercut Reel style.
 
 ## Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with "Aarav & Nisha" above the A|N seal, then play the names scene first, followed by the blessing and the line "Layers of love".
+The invite SHALL open on the gate with "Aarav & Nisha" above the A|N seal, then play the names scene first, followed by the blessing, the line "Layers of love" and the lotus art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the A|N seal
@@ -28,14 +28,14 @@ The names scene SHALL read "Together with their families", "Aarav", "&", "Nisha"
 - **THEN** each chapter shows its icon badge above its title
 
 ### Requirement: Date and functions
-The date scene SHALL show Saturday 27 February 2027 with "Two days of celebration, 26 to 27 February" and a countdown to 18:00 IST. Functions SHALL be: Roka (Friday, 26 February · 5 PM, Family Home); Engagement (Saturday, 27 February · 6 PM, The Garden Hall); Dinner (Saturday, 27 February · 9 PM, Rooftop).
+The date scene SHALL show Saturday 27 February 2027 with "Two days of celebration, 26 to 27 February" and a countdown to 18:00 IST. Functions SHALL be: Roka ("The families say yes", rings art; Friday, 26 February · 5 PM, Family Home); Engagement ("Two rings, one promise", rings art; Saturday, 27 February · 6 PM, The Garden Hall); Dinner ("Dinner and stories", toast art; Saturday, 27 February · 9 PM, Rooftop).
 
 #### Scenario: Calendar
 - **WHEN** the date scene plays
 - **THEN** the calendar reads February 2027, 27, Saturday
 
 ### Requirement: Venue and reply
-The venue scene SHALL show "Pune" with "Family Home, The Garden Hall and Rooftop. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Aarav and Nisha's wedding in Pune." for yes or "Namaste! {guest} sends love and blessings to Aarav and Nisha." for no.
+The venue scene SHALL show "Pune" with "Family Home, The Garden Hall and Rooftop. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Aarav and Nisha's engagement in Pune." for yes or "Namaste! {guest} sends love and blessings to Aarav and Nisha." for no.
 
 #### Scenario: Reply
 - **WHEN** a guest taps "Sending blessings"

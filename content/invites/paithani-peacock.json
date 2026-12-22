@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "paithani",
   "namesFirst": true,
-  "title": "Siddharth & Gauri · Wedding invite",
+  "title": "Omkar & Sayali · Wedding invite",
   "description": "Paithani silk and peacocks, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Pune · 7 to 9 Jan 2028",
   "music": "/music/paithani-peacock.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "S|G"
+      "monogram": "O|S"
     },
     {
       "type": "blessing",
       "lines": [
         "A Maharashtrian wedding"
       ],
-      "art": "diyas"
+      "art": "kalash"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Siddharth",
+      "first": "Omkar",
       "joiner": "&",
-      "second": "Gauri",
+      "second": "Sayali",
       "line": "invite you to their wedding",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "The families meet",
       "name": "Sakharpuda",
       "when": "Friday, 7 January · 6 PM",
       "where": "Shubh Mangal Karyalay"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Halad",
       "when": "Saturday, 8 January · 10 AM",
       "where": "Family home, Kothrud"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The lagna",
       "name": "Lagna",
       "when": "Sunday, 9 January · 12:30 PM",
       "where": "Shubh Mangal Karyalay, Pune"
@@ -87,14 +87,14 @@
       "type": "venue",
       "place": "Pune",
       "mapUrl": "https://maps.google.com/?q=Pune",
-      "text": "Shubh Mangal Karyalay, Family home, Kothrud and Shubh Mangal Karyalay, Pune. Directions and stay details come with your personal invite."
+      "text": "The family home in Kothrud and Shubh Mangal Karyalay. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Siddharth and Gauri's wedding in Pune.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Siddharth and Gauri."
+      "yesMessage": "Namaste! {guest} will be at Omkar and Sayali's wedding in Pune.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Omkar and Sayali."
     }
   ]
 }

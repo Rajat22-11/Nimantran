@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "pichwai",
   "namesFirst": true,
-  "title": "Vivaan & Ira · Wedding invite",
+  "title": "Vivaan & Tanya · Wedding invite",
   "description": "Pichwai lotus pond, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Udaipur · 11 to 13 Dec 2027",
   "music": "/music/pichwai-lotus.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "V|I"
+      "monogram": "V|T"
     },
     {
       "type": "blessing",
       "lines": [
         "A wedding by the lake"
       ],
-      "art": "diyas"
+      "art": "lotus"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
       "first": "Vivaan",
       "joiner": "&",
-      "second": "Ira",
+      "second": "Tanya",
       "line": "invite you to their wedding by the lake",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Haldi",
       "when": "Saturday, 11 December · 10 AM",
       "where": "Lakeside Haveli"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "On the island",
       "name": "Wedding",
       "when": "Sunday, 12 December · 6 PM",
       "where": "Jagmandir Island"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "A palace evening",
       "name": "Reception",
       "when": "Monday, 13 December · 8 PM",
       "where": "City Palace Lawns"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Vivaan and Ira's wedding in Udaipur.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Vivaan and Ira."
+      "yesMessage": "Namaste! {guest} will be at Vivaan and Tanya's wedding in Udaipur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Vivaan and Tanya."
     }
   ]
 }

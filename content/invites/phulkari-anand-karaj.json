@@ -23,7 +23,7 @@
       "lines": [
         "A phulkari wedding"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
@@ -62,15 +62,15 @@
     },
     {
       "type": "event",
-      "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "art": "lamp",
+      "eyebrow": "Lamps held high",
       "name": "Jaago",
       "when": "Thursday, 11 February · 8 PM",
       "where": "Gill Haveli, Ranjit Avenue"
     },
     {
       "type": "event",
-      "art": "marigold",
+      "art": "phulkari",
       "eyebrow": "Four laavan, one blessing",
       "name": "Anand Karaj",
       "when": "Saturday, 13 February · 10 AM",
@@ -79,7 +79,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "An evening in your honour",
       "name": "Reception",
       "when": "Saturday, 13 February · 7 PM",
       "where": "Golden Fields, GT Road"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Amritsar",
       "mapUrl": "https://maps.google.com/?q=Amritsar",
-      "text": "Gill Haveli, Ranjit Avenue, Gurdwara Sahib, Model Town and Golden Fields, GT Road. Directions and stay details come with your personal invite."
+      "text": "Gill Haveli on Ranjit Avenue, the gurdwara in Model Town and Golden Fields on GT Road. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

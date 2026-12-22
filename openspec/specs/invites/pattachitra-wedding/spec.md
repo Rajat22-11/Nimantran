@@ -7,7 +7,7 @@ Sample wedding invite for Soumya & Rituparna (made-up), Puri, in the patta Reel 
 ## Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with "Soumya & Rituparna" above the S|R seal, then play the names scene first, followed by the blessing and the line "An Odia wedding".
+The invite SHALL open on the gate with "Soumya & Rituparna" above the S|R seal, then play the names scene first, followed by the blessing, the line "An Odia wedding" and the lotus art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the S|R seal
@@ -28,7 +28,7 @@ The names scene SHALL read "With the blessings of our families", "Soumya", "&", 
 - **THEN** each chapter shows its icon badge above its title
 
 ### Requirement: Date and functions
-The date scene SHALL show Monday 1 March 2027 with "Four days of celebration, 27 February to 2 March" and a countdown to 19:00 IST. Functions SHALL be: Haldi (Saturday, 27 February · 10 AM, Family Home); Wedding (Monday, 1 March · 7 PM, Seaside Lawns); Reception (Tuesday, 2 March · 8 PM, The Palm Court).
+The date scene SHALL show Monday 1 March 2027 with "Four days of celebration, 27 February to 2 March" and a countdown to 19:00 IST. Functions SHALL be: Haldi ("Turmeric and laughter", marigold art; Saturday, 27 February · 10 AM, Family Home); Wedding ("The sacred moment", mandap art; Monday, 1 March · 7 PM, Seaside Lawns); Reception ("An evening in your honour", chandelier art; Tuesday, 2 March · 8 PM, The Palm Court).
 
 #### Scenario: Calendar
 - **WHEN** the date scene plays

@@ -23,7 +23,7 @@
       "lines": [
         "A garba and bandhani wedding"
       ],
-      "art": "diyas"
+      "art": "kalash"
     },
     {
       "type": "names",
@@ -63,15 +63,15 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "The families meet",
       "name": "Mandvo",
       "when": "Wednesday, 17 February · 10 AM",
       "where": "Shah Niwas, Alkapuri"
     },
     {
       "type": "event",
-      "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "art": "dandiya",
+      "eyebrow": "Dandiya in hand",
       "name": "Garba Raas",
       "when": "Thursday, 18 February · 8 PM",
       "where": "Navlakhi Grounds Lawn"
@@ -79,7 +79,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Vows on the hilltop",
       "name": "Hast Melap",
       "when": "Friday, 19 February · 7 PM",
       "where": "Laxmi Gardens, Vadodara"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Vadodara",
       "mapUrl": "https://maps.google.com/?q=Vadodara",
-      "text": "Shah Niwas, Alkapuri, Navlakhi Grounds Lawn and Laxmi Gardens, Vadodara. Directions and stay details come with your personal invite."
+      "text": "Shah Niwas in Alkapuri, Navlakhi Grounds and Laxmi Gardens. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

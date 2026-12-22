@@ -23,7 +23,7 @@
       "lines": [
         "A quiet, golden wedding"
       ],
-      "art": "diyas"
+      "art": "lamp"
     },
     {
       "type": "names",
@@ -63,23 +63,23 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehendi",
       "when": "Tuesday, 2 February · 5 PM",
       "where": "Varkey House, Kakkanad"
     },
     {
       "type": "event",
-      "art": "mandap",
-      "eyebrow": "The wedding",
+      "art": "lamp",
+      "eyebrow": "The sacred moment",
       "name": "Muhurtham",
       "when": "Thursday, 4 February · 10:30 AM",
       "where": "Sree Krishna Temple Hall"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "Dinner by the backwaters",
       "name": "Reception",
       "when": "Thursday, 4 February · 7 PM",
       "where": "Backwater Lawns, Kochi"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Kochi",
       "mapUrl": "https://maps.google.com/?q=Kochi",
-      "text": "Varkey House, Kakkanad, Sree Krishna Temple Hall and Backwater Lawns, Kochi. Directions and stay details come with your personal invite."
+      "text": "Varkey House in Kakkanad, Sree Krishna Temple Hall and Backwater Lawns. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

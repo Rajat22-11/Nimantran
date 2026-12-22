@@ -23,7 +23,7 @@
       "lines": [
         "A red and white wedding"
       ],
-      "art": "diyas"
+      "art": "lotus"
     },
     {
       "type": "names",
@@ -63,7 +63,7 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "A last lunch at home",
       "name": "Aiburobhaat",
       "when": "Friday, 5 February · 1 PM",
       "where": "Bose Bari, Ballygunge"
@@ -71,7 +71,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Gaye Holud",
       "when": "Sunday, 7 February · 9 AM",
       "where": "Bose Bari, Ballygunge"
@@ -79,7 +79,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Seven steps together",
       "name": "Biye",
       "when": "Sunday, 7 February · 8 PM",
       "where": "Riverside Hall, Kolkata"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Kolkata",
       "mapUrl": "https://maps.google.com/?q=Kolkata",
-      "text": "Bose Bari, Ballygunge and Riverside Hall, Kolkata. Directions and stay details come with your personal invite."
+      "text": "Bose Bari, Ballygunge and Riverside Hall. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

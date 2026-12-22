@@ -4,11 +4,12 @@
   "sample": true,
   "order": 28,
   "kind": "wedding",
+  "occasion": "Mehendi",
   "region": "North",
   "template": "reel-styles",
   "palette": "mehendi",
   "namesFirst": true,
-  "title": "Kabir & Saanvi · Mehendi invite",
+  "title": "Kunal & Saanvi · Mehendi invite",
   "description": "Henna on cream, in the style of our Instagram Reels. A sample mehendi invite with made-up names.",
   "tagline": "New Delhi · 19 to 21 Nov 2027",
   "music": "/music/mehendi-henna.mp3",
@@ -22,12 +23,12 @@
       "lines": [
         "A mehendi evening"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Kabir",
+      "first": "Kunal",
       "joiner": "&",
       "second": "Saanvi",
       "line": "invite you to their mehendi evening",
@@ -62,7 +63,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "An evening of mehendi",
       "name": "Mehendi",
       "when": "Friday, 19 November · 4 PM",
       "where": "Sundar Bagh, Chhatarpur"
@@ -70,7 +71,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Haldi",
       "when": "Saturday, 20 November · 10 AM",
       "where": "Family home, Vasant Kunj"
@@ -78,7 +79,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Seven steps together",
       "name": "Wedding",
       "when": "Sunday, 21 November · 7 PM",
       "where": "The Grand Lawns, Delhi"
@@ -87,14 +88,14 @@
       "type": "venue",
       "place": "New Delhi",
       "mapUrl": "https://maps.google.com/?q=New%20Delhi",
-      "text": "Sundar Bagh, Chhatarpur, Family home, Vasant Kunj and The Grand Lawns, Delhi. Directions and stay details come with your personal invite."
+      "text": "Sundar Bagh in Chhatarpur, the family home in Vasant Kunj and The Grand Lawns. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Kabir and Saanvi's mehendi in New Delhi.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Saanvi."
+      "yesMessage": "Namaste! {guest} will be at Kunal and Saanvi's mehendi in New Delhi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kunal and Saanvi."
     }
   ]
 }

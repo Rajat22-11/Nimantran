@@ -8,26 +8,26 @@
   "template": "reel-styles",
   "palette": "chinar",
   "namesFirst": true,
-  "title": "Aditya & Zoya · Winter wedding invite",
+  "title": "Omar & Zoya · Winter wedding invite",
   "description": "Kashmir chinar, twilight blue and rust, in the style of our Instagram Reels. A sample winter wedding invite with made-up names.",
   "tagline": "Srinagar · 12 to 14 Nov 2027",
   "music": "/music/kashmir-chinar.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "A|Z"
+      "monogram": "O|Z"
     },
     {
       "type": "blessing",
       "lines": [
         "A winter wedding by the lake"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Aditya",
+      "first": "Omar",
       "joiner": "&",
       "second": "Zoya",
       "line": "invite you to their wedding among the chinars",
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "henna",
-      "eyebrow": "Stories in henna",
+      "eyebrow": "Henna and songs",
       "name": "Mehendi night",
       "when": "Friday, 12 November · 7 PM",
       "where": "Lakeside House, Nishat"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Wedding",
       "when": "Sunday, 14 November · 11 AM",
       "where": "Chinar Bagh, Srinagar"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "A night by the lake",
       "name": "Reception",
       "when": "Sunday, 14 November · 7 PM",
       "where": "The Boulevard Hall, Dal Lake"
@@ -87,14 +87,14 @@
       "type": "venue",
       "place": "Srinagar",
       "mapUrl": "https://maps.google.com/?q=Srinagar",
-      "text": "Lakeside House, Nishat, Chinar Bagh, Srinagar and The Boulevard Hall, Dal Lake. Directions and stay details come with your personal invite."
+      "text": "Lakeside House in Nishat, Chinar Bagh and The Boulevard Hall by Dal Lake. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Aditya and Zoya's winter wedding in Srinagar.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Aditya and Zoya."
+      "yesMessage": "Namaste! {guest} will be at Omar and Zoya's winter wedding in Srinagar.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Omar and Zoya."
     }
   ]
 }

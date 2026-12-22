@@ -23,7 +23,7 @@
       "lines": [
         "You are invited"
       ],
-      "art": "diyas"
+      "art": "kalash"
     },
     {
       "type": "names",
@@ -71,7 +71,7 @@
     {
       "type": "event",
       "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "eyebrow": "Dance like family",
       "name": "Sangeet",
       "when": "Friday, 12 February · 7 PM",
       "where": "Lakeside Lawns"
@@ -79,7 +79,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Wedding",
       "when": "Saturday, 13 February · 6 PM",
       "where": "Darbar Hall, Udaipur"
@@ -88,7 +88,7 @@
       "type": "venue",
       "place": "Udaipur",
       "mapUrl": "https://maps.google.com/?q=Udaipur",
-      "text": "Courtyard, Jagmandir Haveli, Lakeside Lawns and Darbar Hall, Udaipur. Directions and stay details come with your personal invite."
+      "text": "The courtyard of Jagmandir Haveli, the lakeside lawns and Darbar Hall. Directions and stay details come with your personal invite."
     },
     {
       "type": "rsvp",

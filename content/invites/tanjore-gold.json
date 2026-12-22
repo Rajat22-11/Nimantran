@@ -8,26 +8,26 @@
   "template": "reel-styles",
   "palette": "tanjore",
   "namesFirst": true,
-  "title": "Karthik & Lakshmi · Wedding invite",
+  "title": "Arvind & Lakshmi · Wedding invite",
   "description": "Tanjore, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Thanjavur · 8 to 10 Feb 2027",
   "music": "/music/tanjore-gold.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "K|L"
+      "monogram": "A|L"
     },
     {
       "type": "blessing",
       "lines": [
         "A Thanjavur wedding"
       ],
-      "art": "diyas"
+      "art": "bells"
     },
     {
       "type": "names",
       "eyebrow": "With the blessings of our families",
-      "first": "Karthik",
+      "first": "Arvind",
       "joiner": "&",
       "second": "Lakshmi",
       "line": "invite you to their wedding in Thanjavur",
@@ -62,15 +62,15 @@
     {
       "type": "event",
       "art": "thali",
-      "eyebrow": "With the families",
+      "eyebrow": "The families meet",
       "name": "Nichayathartham",
       "when": "Monday, 8 February · 10 AM",
       "where": "Family Hall"
     },
     {
       "type": "event",
-      "art": "mandap",
-      "eyebrow": "The wedding",
+      "art": "lamp",
+      "eyebrow": "The sacred moment",
       "name": "Muhurtham",
       "when": "Wednesday, 10 February · 7 AM",
       "where": "Palace Mandapam"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Karthik and Lakshmi's wedding in Thanjavur.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Karthik and Lakshmi."
+      "yesMessage": "Namaste! {guest} will be at Arvind and Lakshmi's wedding in Thanjavur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Arvind and Lakshmi."
     }
   ]
 }

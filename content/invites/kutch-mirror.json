@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "kutch",
   "namesFirst": true,
-  "title": "Hardik & Krupa · Wedding invite",
+  "title": "Hardik & Bhakti · Wedding invite",
   "description": "Kutch mirror embroidery, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Bhuj, Kutch · 24 to 27 Feb 2027",
   "music": "/music/kutch-mirror.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "H|K"
+      "monogram": "H|B"
     },
     {
       "type": "blessing",
       "lines": [
         "A Kutchi wedding"
       ],
-      "art": "diyas"
+      "art": "toran"
     },
     {
       "type": "names",
       "eyebrow": "With the blessings of our families",
       "first": "Hardik",
       "joiner": "&",
-      "second": "Krupa",
+      "second": "Bhakti",
       "line": "invite you to their wedding in Bhuj",
       "backdrop": "none"
     },
@@ -61,8 +61,8 @@
     },
     {
       "type": "event",
-      "art": "equalizer",
-      "eyebrow": "Music and dancing",
+      "art": "dandiya",
+      "eyebrow": "Round and round",
       "name": "Garba",
       "when": "Wednesday, 24 February · 8 PM",
       "where": "Prag Mahal Grounds"
@@ -70,7 +70,7 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "Seven steps together",
       "name": "Wedding",
       "when": "Friday, 26 February · 6 PM",
       "where": "Aina Mahal Courtyard"
@@ -78,7 +78,7 @@
     {
       "type": "event",
       "art": "chandelier",
-      "eyebrow": "One more toast",
+      "eyebrow": "A night under the stars",
       "name": "Reception",
       "when": "Saturday, 27 February · 8 PM",
       "where": "Rann Resort"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Hardik and Krupa's wedding in Bhuj, Kutch.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Hardik and Krupa."
+      "yesMessage": "Namaste! {guest} will be at Hardik and Bhakti's wedding in Bhuj, Kutch.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Hardik and Bhakti."
     }
   ]
 }

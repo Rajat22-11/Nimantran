@@ -8,28 +8,28 @@
   "template": "reel-styles",
   "palette": "hampi",
   "namesFirst": true,
-  "title": "Rohan & Ishita · Wedding invite",
+  "title": "Pranav & Shreya · Wedding invite",
   "description": "Hampi, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
   "tagline": "Hampi · 4 to 5 Mar 2027",
   "music": "/music/hampi-ruins.mp3",
   "scenes": [
     {
       "type": "gate",
-      "monogram": "R|I"
+      "monogram": "P|S"
     },
     {
       "type": "blessing",
       "lines": [
         "A wedding among the ruins"
       ],
-      "art": "diyas"
+      "art": "bells"
     },
     {
       "type": "names",
       "eyebrow": "Together with their families",
-      "first": "Rohan",
+      "first": "Pranav",
       "joiner": "&",
-      "second": "Ishita",
+      "second": "Shreya",
       "line": "invite you to their wedding in Hampi",
       "backdrop": "none"
     },
@@ -62,7 +62,7 @@
     {
       "type": "event",
       "art": "marigold",
-      "eyebrow": "The first colour",
+      "eyebrow": "Turmeric and laughter",
       "name": "Haldi",
       "when": "Thursday, 4 March · 10 AM",
       "where": "Riverside Camp"
@@ -70,15 +70,15 @@
     {
       "type": "event",
       "art": "mandap",
-      "eyebrow": "The wedding",
+      "eyebrow": "The sacred moment",
       "name": "Wedding",
       "when": "Friday, 5 March · 5 PM",
       "where": "Stone Pavilion"
     },
     {
       "type": "event",
-      "art": "chandelier",
-      "eyebrow": "One more toast",
+      "art": "toast",
+      "eyebrow": "A table for everyone",
       "name": "Dinner",
       "when": "Friday, 5 March · 8 PM",
       "where": "The Boulder Lawn"
@@ -93,8 +93,8 @@
       "type": "rsvp",
       "heading": "Will you join us?",
       "text": "Your blessings would make our day complete.",
-      "yesMessage": "Namaste! {guest} will be at Rohan and Ishita's wedding in Hampi.",
-      "noMessage": "Namaste! {guest} sends love and blessings to Rohan and Ishita."
+      "yesMessage": "Namaste! {guest} will be at Pranav and Shreya's wedding in Hampi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Pranav and Shreya."
     }
   ]
 }

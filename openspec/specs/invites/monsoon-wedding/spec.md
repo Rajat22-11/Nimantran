@@ -7,7 +7,7 @@ Sample wedding invite for Aman & Riya (made-up), Lonavala, in the monsoon Reel s
 ## Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with "Aman & Riya" above the A|R seal, then play the names scene first, followed by the blessing and the line "A monsoon wedding".
+The invite SHALL open on the gate with "Aman & Riya" above the A|R seal, then play the names scene first, followed by the blessing, the line "A monsoon wedding" and the stars art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the A|R seal
@@ -28,7 +28,7 @@ The names scene SHALL read "Together with their families", "Aman", "&", "Riya" a
 - **THEN** each chapter shows its icon badge above its title
 
 ### Requirement: Date and functions
-The date scene SHALL show Sunday 16 July 2028 with "Two days of celebration, 15 to 16 July" and a countdown to 17:00 IST. Functions SHALL be: Haldi (Saturday, 15 July · 11 AM, Hillside Villa, Lonavala); Wedding (Sunday, 16 July · 5 PM, The Green Valley Resort).
+The date scene SHALL show Sunday 16 July 2028 with "Two days of celebration, 15 to 16 July" and a countdown to 17:00 IST. Functions SHALL be: Haldi ("Turmeric in the rain", marigold art; Saturday, 15 July · 11 AM, Hillside Villa, Lonavala); Wedding ("Vows in the rain", mandap art; Sunday, 16 July · 5 PM, The Green Valley Resort).
 
 #### Scenario: Calendar
 - **WHEN** the date scene plays
