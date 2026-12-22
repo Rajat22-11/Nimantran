@@ -127,10 +127,20 @@
 /* poster: the rays run behind everything; text sits on the poster's own cream card with its hard black shadow */
 .invite[data-template=reel-styles][data-palette=poster] .scene:not(.sc-gate)>.inner:before{inset:-16px -18px;border-radius:4px;background:var(--card);border:3px solid var(--ink-dark);box-shadow:8px 8px 0 var(--ink-dark)}
 .invite[data-template=reel-styles][data-palette=poster] :is(.gatetop,.gatecap){background:var(--card);border:3px solid var(--ink-dark);box-shadow:6px 6px 0 var(--ink-dark);border-radius:4px;margin:0 12%}
-/* bells: on short phones the hanging leaves reach the text, which then sits on a soft card */
-@media (orientation:portrait) and (max-height:700px){
-  .invite[data-template=reel-styles][data-palette=bells] .scene:not(.sc-gate)>.inner:before{inset:-10px -12px;border-radius:22px;background:color-mix(in srgb,var(--rs-fill) 86%,transparent)}
+/* bells: on phones the hanging leaves reach the text (their veins ran through story and venue lines at 390x844),
+   so the text sits on a soft card on every phone held upright */
+@media (orientation:portrait){
+  .invite[data-template=reel-styles][data-palette=bells] .scene:not(.sc-gate)>.inner:before{inset:-10px -12px;border-radius:22px;background:color-mix(in srgb,var(--rs-fill) 88%,transparent);box-shadow:0 0 28px color-mix(in srgb,var(--rs-fill) 70%,transparent)}
 }
+/* neon: Pacifico's long descenders ("After party", "Sangeet") keep clear of the time line below */
+.invite[data-template=reel-styles][data-palette=neon] .sc-event h1{padding-bottom:.2em}
+/* kanjeevaram: magenta silk for the seal, buttons, calendar head and map pin, so it reads apart from the green-and-gold
+   temple-bells style (the zari border keeps its gold) */
+.invite[data-template=reel-styles][data-palette=kanjeevaram]{--btn:#d81b60!important;--btn-ink:#ffffff!important}
+.invite[data-template=reel-styles][data-palette=kanjeevaram] .seal{box-shadow:0 0 0 3px var(--gold),0 6px 20px #000a,inset 0 -6px 12px #0006}
+.invite[data-template=reel-styles][data-palette=kanjeevaram] .btn.solid{box-shadow:0 0 0 2px var(--gold)}
+/* kalamkari: Pinyon Script's small "&" read as a tick on the gate; the ampersand uses the names font (Laila) */
+.invite[data-template=reel-styles][data-palette=kalamkari]:not([data-fonts]){--f-amp:var(--rf-laila),var(--rf-noto-serif-telugu),Georgia,serif!important}
 /* Indian-script lines are set large enough to count as large text (3:1 contrast) */
 .invite[data-template=reel-styles] .hi{font-size:clamp(24px,6.4vw,30px)}
 /* the poster's names carry its hard black offset shadow, as in the Reel */
