@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "rajputana-royal",
+  "sample": true,
+  "order": 11,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "royal",
+  "namesFirst": true,
+  "title": "Vikram & Anaya · Wedding invite",
+  "description": "Rajputana palace, maroon and gold, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Udaipur · 11 to 13 Feb 2027",
+  "music": "/music/rajputana-royal.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "V|A"
+    },
+    {
+      "type": "blessing",
+      "invocation": "॥ श्री गणेशाय नमः ॥",
+      "lines": [
+        "You are invited"
+      ],
+      "art": "kalash"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Vikram",
+      "joiner": "&",
+      "second": "Anaya",
+      "line": "request the honour of your presence as they begin their forever",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "A wrong train",
+      "text": "Both missed the Jaipur stop and shared the long ride back.",
+      "icon": "train"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Chai at dawn",
+      "text": "Weekend treks always ended at the same tea stall.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "The yes",
+      "text": "He asked by the lake. She said yes before he finished.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-13T18:00:00+05:30",
+      "line": "Three days of celebration, 11 to 13 February"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Haldi",
+      "when": "Thursday, 11 February · 11 AM",
+      "where": "Courtyard, Jagmandir Haveli"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Dance like family",
+      "name": "Sangeet",
+      "when": "Friday, 12 February · 7 PM",
+      "where": "Lakeside Lawns"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Seven rounds of the fire",
+      "name": "Wedding",
+      "when": "Saturday, 13 February · 6 PM",
+      "where": "Darbar Hall, Udaipur"
+    },
+    {
+      "type": "venue",
+      "place": "Udaipur",
+      "mapUrl": "https://maps.google.com/?q=Udaipur",
+      "text": "The courtyard of Jagmandir Haveli, the lakeside lawns and Darbar Hall. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Vikram and Anaya's wedding in Udaipur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Vikram and Anaya."
+    }
+  ]
+}

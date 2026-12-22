@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "paper-cut",
+  "sample": true,
+  "order": 51,
+  "kind": "engagement",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "papercut",
+  "namesFirst": true,
+  "title": "Aarav & Nisha · Engagement invite",
+  "description": "Papercut, in the style of our Instagram Reels. A sample engagement invite with made-up names.",
+  "tagline": "Pune · 26 to 27 Feb 2027",
+  "music": "/music/paper-cut.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|N"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "Layers of love"
+      ],
+      "art": "lotus"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Aarav",
+      "joiner": "&",
+      "second": "Nisha",
+      "line": "invite you to celebrate their engagement",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Office",
+      "text": "Desks two rows apart.",
+      "icon": "laptop"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Weekends",
+      "text": "Paper crafts and pizza.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Folded with love",
+      "text": "He asked with a paper ring.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-27T18:00:00+05:30",
+      "line": "Two days of celebration, 26 to 27 February"
+    },
+    {
+      "type": "event",
+      "art": "rings",
+      "eyebrow": "The families say yes",
+      "name": "Roka",
+      "when": "Friday, 26 February · 5 PM",
+      "where": "Family Home"
+    },
+    {
+      "type": "event",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
+      "name": "Engagement",
+      "when": "Saturday, 27 February · 6 PM",
+      "where": "The Garden Hall"
+    },
+    {
+      "type": "event",
+      "art": "toast",
+      "eyebrow": "Dinner and stories",
+      "name": "Dinner",
+      "when": "Saturday, 27 February · 9 PM",
+      "where": "Rooftop"
+    },
+    {
+      "type": "venue",
+      "place": "Pune",
+      "mapUrl": "https://maps.google.com/?q=Pune",
+      "text": "Family Home, The Garden Hall and Rooftop. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Aarav and Nisha's engagement in Pune.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Aarav and Nisha."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "pichwai-lotus",
+  "sample": true,
+  "order": 29,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "pichwai",
+  "namesFirst": true,
+  "title": "Vivaan & Tanya · Wedding invite",
+  "description": "Pichwai lotus pond, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Udaipur · 11 to 13 Dec 2027",
+  "music": "/music/pichwai-lotus.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "V|T"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A wedding by the lake"
+      ],
+      "art": "lotus"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Vivaan",
+      "joiner": "&",
+      "second": "Tanya",
+      "line": "invite you to their wedding by the lake",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Art class",
+      "text": "Painting lotuses, badly, side by side.",
+      "icon": "flower"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Boat ride",
+      "text": "Lake Pichola at sunset.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Forever",
+      "text": "She said yes on the ghat.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-12-12T18:00:00+05:30",
+      "line": "Three days of celebration, 11 to 13 December"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Turmeric and laughter",
+      "name": "Haldi",
+      "when": "Saturday, 11 December · 10 AM",
+      "where": "Lakeside Haveli"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "On the island",
+      "name": "Wedding",
+      "when": "Sunday, 12 December · 6 PM",
+      "where": "Jagmandir Island"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "A palace evening",
+      "name": "Reception",
+      "when": "Monday, 13 December · 8 PM",
+      "where": "City Palace Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Udaipur",
+      "mapUrl": "https://maps.google.com/?q=Udaipur",
+      "text": "Lakeside Haveli, Jagmandir Island and City Palace Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Vivaan and Tanya's wedding in Udaipur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Vivaan and Tanya."
+    }
+  ]
+}

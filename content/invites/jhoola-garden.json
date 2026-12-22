@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "jhoola-garden",
+  "sample": true,
+  "order": 40,
+  "kind": "engagement",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "jhoola",
+  "namesFirst": true,
+  "title": "Varun & Anika · Engagement invite",
+  "description": "Spring garden with a flower swing, in the style of our Instagram Reels. A sample engagement invite with made-up names.",
+  "tagline": "Bengaluru · 6 to 7 Mar 2027",
+  "music": "/music/jhoola-garden.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "V|A"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A garden engagement"
+      ],
+      "art": "toran"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Varun",
+      "joiner": "&",
+      "second": "Anika",
+      "line": "invite you to celebrate their engagement in the garden",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Book club",
+      "text": "They argued about the same novel.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Gardening",
+      "text": "Two pots on a balcony became twenty.",
+      "icon": "flower"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "On the swing",
+      "text": "She asked mid-swing. He nearly fell off.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-07T17:00:00+05:30",
+      "line": "Two days of celebration, 6 to 7 March"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Henna and songs",
+      "name": "Mehendi",
+      "when": "Saturday, 6 March · 4 PM",
+      "where": "The Garden Room"
+    },
+    {
+      "type": "event",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
+      "name": "Engagement",
+      "when": "Sunday, 7 March · 5 PM",
+      "where": "Rose Lawn"
+    },
+    {
+      "type": "event",
+      "art": "toast",
+      "eyebrow": "A table for everyone",
+      "name": "Dinner",
+      "when": "Sunday, 7 March · 8 PM",
+      "where": "Glasshouse"
+    },
+    {
+      "type": "venue",
+      "place": "Bengaluru",
+      "mapUrl": "https://maps.google.com/?q=Bengaluru",
+      "text": "The Garden Room, Rose Lawn and Glasshouse. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Varun and Anika's engagement in Bengaluru.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Varun and Anika."
+    }
+  ]
+}

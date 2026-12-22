@@ -17,6 +17,15 @@
       "default": true,
       "type": "boolean"
     },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ]
+    },
     "order": {
       "default": 100,
       "type": "integer",
@@ -35,6 +44,10 @@
         "naming",
         "other"
       ]
+    },
+    "occasion": {
+      "type": "string",
+      "maxLength": 24
     },
     "template": {
       "type": "string"
@@ -61,6 +74,10 @@
     "music": {
       "type": "string",
       "pattern": "^\\/music\\/[a-z0-9-]+\\.mp3$"
+    },
+    "namesFirst": {
+      "default": false,
+      "type": "boolean"
     },
     "scenes": {
       "minItems": 3,
@@ -90,7 +107,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -168,7 +186,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -213,7 +232,13 @@
                 "type": "string",
                 "enum": [
                   "diyas",
-                  "stars"
+                  "stars",
+                  "kalash",
+                  "lotus",
+                  "toran",
+                  "bells",
+                  "lamp",
+                  "crescent"
                 ]
               }
             },
@@ -245,7 +270,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -296,7 +322,8 @@
                 "enum": [
                   "palace",
                   "lake-palace",
-                  "clouds"
+                  "clouds",
+                  "none"
                 ]
               }
             },
@@ -330,7 +357,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -382,13 +410,44 @@
                   "booties",
                   "heartbeat"
                 ]
+              },
+              "icon": {
+                "type": "string",
+                "enum": [
+                  "baby",
+                  "beach",
+                  "book",
+                  "cake",
+                  "camera",
+                  "chai",
+                  "chat",
+                  "coffee",
+                  "dance",
+                  "flower",
+                  "guitar",
+                  "heart",
+                  "home",
+                  "key",
+                  "kite",
+                  "laptop",
+                  "moon",
+                  "mountain",
+                  "music",
+                  "paw",
+                  "plane",
+                  "ring",
+                  "scooter",
+                  "star",
+                  "sun",
+                  "train",
+                  "umbrella"
+                ]
               }
             },
             "required": [
               "type",
               "title",
-              "text",
-              "art"
+              "text"
             ]
           },
           {
@@ -414,7 +473,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -488,7 +548,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -539,7 +600,17 @@
                   "chandelier",
                   "bangles",
                   "thali",
-                  "rattle"
+                  "rattle",
+                  "toast",
+                  "bonfire",
+                  "phulkari",
+                  "lamp",
+                  "dandiya",
+                  "rings",
+                  "lantern",
+                  "crescent",
+                  "arch",
+                  "garland"
                 ]
               }
             },
@@ -575,7 +646,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {
@@ -652,7 +724,8 @@
                   "iris",
                   "rise",
                   "wipe",
-                  "diamond"
+                  "diamond",
+                  "fade"
                 ]
               },
               "fx": {

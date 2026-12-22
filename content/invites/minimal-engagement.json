@@ -1,0 +1,93 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "minimal-engagement",
+  "sample": true,
+  "order": 25,
+  "kind": "engagement",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "minimal",
+  "namesFirst": true,
+  "title": "Nikhil & Prarthana · Engagement invite",
+  "description": "Minimal cream and terracotta, in the style of our Instagram Reels. A sample engagement invite with made-up names.",
+  "tagline": "Bengaluru · 10 Jan 2027",
+  "music": "/music/minimal-engagement.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "N|P"
+    },
+    {
+      "type": "blessing",
+      "invocation": "ನಿಶ್ಚಿತಾರ್ಥ",
+      "lines": [
+        "Two rings, one promise"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "We are getting engaged",
+      "first": "Nikhil",
+      "joiner": "&",
+      "second": "Prarthana",
+      "line": "invite you to their engagement, a small and happy afternoon",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Same office",
+      "text": "Desk 14 and desk 15, two years of shared lunches.",
+      "icon": "laptop"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Weekend treks",
+      "text": "Every long weekend, a new hill near the city.",
+      "icon": "mountain"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Hilltop",
+      "text": "On top of the hill, with filter coffee in a flask.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-01-10T11:00:00+05:30",
+      "line": "One day of celebration, 10 January"
+    },
+    {
+      "type": "event",
+      "art": "rings",
+      "eyebrow": "Two rings, one promise",
+      "name": "Ring ceremony",
+      "when": "Sunday, 10 January · 11 AM",
+      "where": "The Courtyard, Jayanagar"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "A long lunch",
+      "name": "Lunch",
+      "when": "Sunday, 10 January · 1 PM",
+      "where": "The Courtyard, Jayanagar"
+    },
+    {
+      "type": "venue",
+      "place": "Bengaluru",
+      "mapUrl": "https://maps.google.com/?q=Bengaluru",
+      "text": "The Courtyard, Jayanagar: the ring ceremony, then lunch in the garden. Directions come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Nikhil and Prarthana's engagement in Bengaluru.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Nikhil and Prarthana."
+    }
+  ]
+}

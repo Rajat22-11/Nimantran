@@ -1,7 +1,13 @@
 /* Invite player: layout, chrome, transitions and reveal helpers. Colours and fonts come from the template theme. */
 .invite{color-scheme:dark;position:fixed;inset:0;background:var(--bg-page);color:var(--cream);overflow:hidden;font:17px/1.5 var(--f-body),Georgia,serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .invite *{box-sizing:border-box;min-width:0;margin:0}
-.invite #stage{position:fixed;inset:0;overflow:hidden}
+.invite #stage{position:fixed;inset:0;overflow:hidden;transition:opacity .8s cubic-bezier(.45,0,.55,1)}
+/* fonts and gate art first: the stage waits behind the background colour; a small ring shows only if the wait is long */
+.invite:not([data-ready]) #stage{opacity:0;pointer-events:none}
+.invite:not([data-ready]):after{content:"";position:fixed;left:50%;top:50%;width:38px;height:38px;margin:-19px;border-radius:50%;border:2px solid color-mix(in srgb,var(--gold,#f3cf7a) 30%,transparent);border-top-color:var(--gold,#f3cf7a);opacity:0;animation:loadin .5s .7s forwards,spin 1.1s linear infinite;z-index:30}
+@keyframes loadin{to{opacity:.8}}
+/* fonts that took too long: the whole visit uses the fallback fonts, so text never changes font on screen */
+.invite[data-fonts=fallback]{--f-script:Georgia,"Times New Roman",serif!important;--f-display:Georgia,"Times New Roman",serif!important;--f-body:Georgia,"Times New Roman",serif!important;--f-amp:Georgia,serif!important;--f-deva:serif!important}
 .invite .scene{position:absolute;inset:0;display:grid;place-items:center;text-align:center;visibility:hidden;overflow:hidden;padding:max(64px,env(safe-area-inset-top)) 22px max(60px,env(safe-area-inset-bottom))}
 .invite .scene.on,.invite .scene.out{visibility:visible}
 .invite .scene.on{z-index:3}.invite .scene.out{z-index:2}
@@ -19,7 +25,8 @@
 .invite .btn.solid{background:var(--btn-solid);color:var(--btn-solid-ink);border:0}
 .invite .btn:focus-visible,.invite .seal:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .invite .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.invite .small{font-size:14px;opacity:.75}
+.invite .small{font-size:14px;opacity:.9}
+.invite .gatecap .small{opacity:1}
 
 /* chrome */
 #bars{position:fixed;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;display:flex;gap:4px;z-index:20;opacity:0;transition:opacity .6s}
@@ -33,35 +40,81 @@
 
 /* transitions in */
 .invite .on.tr-iris{animation:iris 1.2s cubic-bezier(.6,0,.2,1) both}
-.invite .on.tr-rise{animation:rise 1.1s cubic-bezier(.2,.8,.2,1) both}
+.invite .on.tr-rise{animation:rise 1.1s cubic-bezier(.4,0,.2,1) both}
 .invite .on.tr-zoom{animation:zoom 1.3s ease both}
 .invite .on.tr-wipe{animation:wipe 1.1s cubic-bezier(.7,0,.2,1) both}
 .invite .on.tr-diamond{animation:diamond 1.2s cubic-bezier(.6,0,.2,1) both}
-.invite .out{animation:fadeout 1.2s ease both}
+.invite .on.tr-fade{animation:xfade 1.6s cubic-bezier(.45,0,.55,1) both}
+.invite .out{animation:fadeout 1.6s cubic-bezier(.45,0,.55,1) both}
 @keyframes iris{from{clip-path:circle(0% at 50% 55%)}to{clip-path:circle(150% at 50% 55%)}}
 @keyframes diamond{from{clip-path:polygon(50% 50%,50% 50%,50% 50%,50% 50%)}to{clip-path:polygon(50% -60%,160% 50%,50% 160%,-60% 50%)}}
 @keyframes rise{from{transform:translateY(100%) scale(.96)}to{transform:none}}
 @keyframes zoom{from{opacity:0;transform:scale(1.25);filter:blur(10px)}to{opacity:1;transform:none;filter:none}}
 @keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
-@keyframes fadeout{to{opacity:0;transform:scale(.94)}}
+@keyframes fadeout{to{opacity:0;transform:scale(1.02)}}
+@keyframes xfade{from{opacity:0}to{opacity:1}}
 
 /* reveal helpers: .a animates when its scene is on; --d sets the delay */
 .invite .a{opacity:0}
-.invite .on .a{animation:up 1s cubic-bezier(.2,.8,.2,1) both;animation-delay:var(--d,0s)}
-.invite .on .a.pop{animation-name:pop}.invite .on .a.fade{animation-name:fade}.invite .on .a.blur{animation-name:blurin;animation-duration:1.6s}
+/* entrances run 1.5x slower than the first version (Reel v2 pacing) and ease in and out */
+.invite :is(.on,.out) .a{animation:up 1.5s cubic-bezier(.4,0,.2,1) both;animation-delay:calc(var(--d,0s) * 1.5)}
+.invite :is(.on,.out) .a.pop{animation-name:pop}.invite :is(.on,.out) .a.fade{animation-name:fade}.invite :is(.on,.out) .a.blur{animation-name:blurin;animation-duration:2.4s}
 @keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
 @keyframes pop{0%{opacity:0;transform:scale(.3)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes blurin{from{opacity:0;filter:blur(14px);transform:scale(1.06)}to{opacity:1;filter:none;transform:none}}
 .invite .draw{stroke-dasharray:var(--len,1200);stroke-dashoffset:var(--len,1200)}
-.invite .on .draw{animation:draw var(--t,2.4s) ease forwards;animation-delay:var(--d,0s)}
+.invite :is(.on,.out) .draw{animation:draw calc(var(--t,2.4s) * 1.5) ease-in-out forwards;animation-delay:calc(var(--d,0s) * 1.5)}
 @keyframes draw{to{stroke-dashoffset:0}}
-.invite .on .names.a.blur{animation:blurin 1.6s cubic-bezier(.2,.8,.2,1) both,shine 4s linear infinite;animation-delay:var(--d,0s),calc(var(--d,0s) + 1.6s)}
-@keyframes shine{to{background-position:-250% 0}}
+.invite :is(.on,.out) .names.a.blur{animation:blurin 2.4s cubic-bezier(.4,0,.2,1) both,shine 6s linear infinite;animation-delay:calc(var(--d,0s) * 1.5),calc(var(--d,0s) * 1.5 + 2.4s)}
+/* the shine sweeps for about 2 s, then rests: a resting frame repaints nothing (text clipped to a moving gradient repaints every frame) */
+@keyframes shine{0%{background-position:0 0}35%,100%{background-position:-250% 0}}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* light scenes (dark ink) */
 .invite [data-ink=light]{color:var(--ink-dark)}
 .invite [data-ink=light] .cap,.invite [data-ink=light] h1{color:var(--ink-dark)}
 
-@media (prefers-reduced-motion:reduce){.invite *,.invite *:before,.invite *:after{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}
+/* ---------- depth and light (Reel v2): every scene is drawn in layers that move at their own speed ----------
+   --sd is the scene's duration, written by the player, so each move ends with its scene. */
+.invite .bgl{position:absolute;inset:-5%;z-index:0;background:inherit;pointer-events:none}
+.invite .orn{position:absolute;inset:-2%;z-index:1;background:var(--orn,none) center/cover no-repeat;pointer-events:none}
+.invite .scene>.inner{z-index:2}
+.invite :is(.on,.out) .bgl{animation:camera calc(var(--sd,10s) + 1.6s) cubic-bezier(.45,0,.55,1) both;will-change:transform}
+.invite :is(.on,.out) .orn{animation:ornfloat calc(var(--sd,10s) + 1.6s) cubic-bezier(.45,0,.55,1) both}
+.invite :is(.on,.out) .inner{animation:pushin calc(var(--sd,10s) + 1.6s) cubic-bezier(.45,0,.55,1) both}
+@keyframes camera{from{transform:translateY(-1.5%) scale(1.09)}to{transform:translateY(1.5%) scale(1)}}
+@keyframes ornfloat{0%{transform:translateY(.6%) scale(1.035)}50%{transform:translateY(-.4%) scale(1.012)}100%{transform:translateY(.3%) scale(1)}}
+@keyframes pushin{from{scale:1}to{scale:1.02}}
+@keyframes artfloat{from{translate:0 0}to{translate:0 -1.2%}}
+/* one slow warm light band per scene */
+.invite .sweep{position:absolute;top:-30%;bottom:-30%;left:-40%;width:60%;z-index:4;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,var(--sweep,#fff0d22b) 45%,var(--sweep,#fff0d22b) 55%,transparent);transform:translateX(-60%) rotate(22deg)}
+.invite :is(.on,.out) .sweep{animation:sweep var(--sd,10s) cubic-bezier(.45,0,.55,1) .8s both}
+@keyframes sweep{0%{opacity:0;transform:translateX(-60%) rotate(22deg)}15%{opacity:1}85%{opacity:1}100%{opacity:0;transform:translateX(260%) rotate(22deg)}}
+/* soft vignette and out-of-focus light in front of every scene */
+#vig{position:fixed;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse 80% 72% at 50% 46%,transparent 52%,var(--vignette,#00000066))}
+#bokeh{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 2s ease-in-out}
+#bokeh.show{opacity:1}
+#bokeh:not(.show) i{animation-play-state:paused}
+#bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,var(--bokeh,#ffd98a38) 0,transparent 68%);will-change:transform;animation:bokeh 11s ease-in-out infinite alternate}
+#bokeh i:nth-child(1){left:6%;top:70%;width:34vmin;height:34vmin;animation-duration:12s}
+#bokeh i:nth-child(2){left:72%;top:58%;width:24vmin;height:24vmin;animation-duration:9s;animation-delay:-3s}
+#bokeh i:nth-child(3){left:40%;top:84%;width:18vmin;height:18vmin;animation-duration:10s;animation-delay:-6s}
+#bokeh i:nth-child(4){left:82%;top:16%;width:30vmin;height:30vmin;animation-duration:13s;animation-delay:-2s}
+#bokeh i:nth-child(5){left:-4%;top:20%;width:22vmin;height:22vmin;animation-duration:8.5s;animation-delay:-5s}
+#bokeh i:nth-child(6){left:58%;top:34%;width:12vmin;height:12vmin;animation-duration:7.5s;animation-delay:-1s}
+#bokeh i:nth-child(7){left:22%;top:44%;width:14vmin;height:14vmin;animation-duration:9.5s;animation-delay:-7s}
+#bokeh i:nth-child(8){left:88%;top:86%;width:20vmin;height:20vmin;animation-duration:11.5s;animation-delay:-4s}
+@keyframes bokeh{0%{transform:translate3d(0,6vh,0) scale(.9);opacity:.35}50%{opacity:1}100%{transform:translate3d(5vw,-16vh,0) scale(1.08);opacity:.55}}
+/* ?preview=N: layers rest where they settle, no light band, so screenshots are clean */
+.invite .pv .sweep{display:none}
+.invite .pv .on .bgl,.invite .pv .on .orn{animation-duration:.01s;animation-delay:0s}
+.invite .pv .on .inner{animation:none}
+
+@media (prefers-reduced-motion:reduce){
+  .invite *,.invite *:before,.invite *:after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
+  .invite:not([data-ready]):after{animation:none!important;opacity:.8}
+  #fx{display:none}
+  .invite .sweep,#bokeh{display:none}
+  .invite :is(.on,.out) .bgl,.invite :is(.on,.out) .orn,.invite :is(.on,.out) .inner{animation:none!important}
+}

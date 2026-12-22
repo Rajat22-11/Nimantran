@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { ICONS } from "./icons";
 
 /** CSS custom properties helper: v({ d: ".3s" }) -> { "--d": ".3s" } */
 export const v = (o: Record<string, string | number>): CSSProperties =>
@@ -24,6 +25,7 @@ function towers(color: string, lit: string) {
 }
 
 export function Backdrop({ kind }: { kind: string }) {
+  if (kind === "none") return null;
   if (kind === "clouds")
     return (
       <>
@@ -64,7 +66,91 @@ export function Backdrop({ kind }: { kind: string }) {
 
 /* ---------- blessing art ---------- */
 
+/** a brass kalash with mango leaves and a coconut */
+function Kalash() {
+  return (
+    <svg className="art bless kalash" viewBox="0 0 240 220" style={{ width: "min(46vw,200px)" }} aria-hidden="true">
+      <g className="a fade" style={v({ d: "2.2s" })}>
+        {[-58, -34, -12, 12, 34, 58].map((a, i) => (
+          <path key={i} className="leaf" style={{ ...v({ d: `${(i * 0.25).toFixed(2)}s` }), transform: `rotate(${a}deg)` }} d="M120 78 q-10 -34 0 -62 q10 28 0 62z" fill="color-mix(in srgb,var(--accent) 35%,#3f8a3a)" stroke="color-mix(in srgb,var(--line) 40%,#1f4d1d)" strokeWidth="1.5" />
+        ))}
+      </g>
+      <g className="a pop" style={v({ d: "2.6s" })}>
+        <ellipse cx="120" cy="66" rx="22" ry="20" fill="#8a5a2b" />
+        <path d="M104 58 q16 -10 32 0" stroke="#5e3a17" strokeWidth="3" fill="none" />
+      </g>
+      <g className="a up" style={v({ d: "1.8s" })}>
+        <path d="M92 84 h56 l-6 14 q40 18 40 56 q0 44 -62 50 q-62 -6 -62 -50 q0 -38 40 -56z" fill="var(--gold)" />
+        <path d="M86 98 h68" stroke="color-mix(in srgb,var(--gold) 60%,#000)" strokeWidth="4" />
+        <path className="draw" style={v({ len: 300, t: "1.6s", d: "2.4s" })} d="M66 150 q54 26 108 0" stroke="var(--accent)" strokeWidth="5" fill="none" strokeDasharray="1 11" strokeLinecap="round" />
+        <ellipse cx="102" cy="132" rx="10" ry="26" fill="#ffffff" opacity=".25" />
+      </g>
+    </svg>
+  );
+}
+
+/** a lotus opening petal by petal */
+function Lotus() {
+  const petals = [-64, -40, -16, 16, 40, 64];
+  return (
+    <svg className="art bless lotus" viewBox="0 0 260 180" style={{ width: "min(56vw,240px)" }} aria-hidden="true">
+      <path className="draw" style={v({ len: 260, t: "1.6s", d: "2s" })} d="M20 160 q110 -26 220 0" stroke="var(--line)" strokeWidth="3" fill="none" strokeLinecap="round" />
+      {petals.map((a, i) => (
+        <g key={a} className="a pop" style={v({ d: `${(2.2 + Math.abs(i - 2.5) * 0.25).toFixed(2)}s` })}>
+          <path d="M130 150 q-26 -46 0 -104 q26 58 0 104z" transform={`rotate(${a} 130 150)`} fill="color-mix(in srgb,var(--accent) 55%,#ffd1dc)" stroke="var(--accent)" strokeWidth="2" />
+        </g>
+      ))}
+      <g className="a pop" style={v({ d: "3.2s" })}>
+        <path d="M130 150 q-30 -50 0 -116 q30 66 0 116z" fill="color-mix(in srgb,var(--accent) 35%,#fff0f3)" stroke="var(--accent)" strokeWidth="2" />
+      </g>
+      <path className="glint" style={v({ d: "3.8s" })} d="M196 50l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="var(--gold)" />
+    </svg>
+  );
+}
+
+/** a toran: a swag of marigolds with mango leaves */
+function Toran() {
+  const beads: ReactNode[] = [];
+  for (let i = 0; i <= 16; i++) {
+    const x = 20 + i * 17.5, y = 30 + Math.sin((i / 16) * Math.PI) * 46;
+    beads.push(<circle key={`b${i}`} className="a pop" style={v({ d: `${(2 + i * 0.07).toFixed(2)}s` })} cx={f1(x)} cy={f1(y)} r="9" fill={i % 2 ? "#ff9f1c" : "#ffc93c"} stroke="#d96c00" strokeWidth="1.5" />);
+    if (i % 2 === 0 && i > 0 && i < 16)
+      beads.push(<path key={`l${i}`} className="crys" style={v({ d: `${(i * 0.15).toFixed(2)}s` })} d={`M${f1(x)} ${f1(y + 8)} q-9 22 0 40 q9 -18 0 -40z`} fill="#3f8a3a" stroke="#1f4d1d" strokeWidth="1" />);
+  }
+  return (
+    <svg className="art bless toran" viewBox="0 0 320 140" style={{ width: "min(76vw,340px)" }} aria-hidden="true">
+      <path className="draw" style={v({ len: 360, t: "1.4s", d: "1.8s" })} d="M20 30 Q160 122 300 30" stroke="var(--line)" strokeWidth="2" fill="none" />
+      {beads}
+    </svg>
+  );
+}
+
+/** three temple bells that swing */
+function Bells() {
+  return (
+    <svg className="art bless bells" viewBox="0 0 280 170" style={{ width: "min(62vw,260px)" }} aria-hidden="true">
+      <path className="draw" style={v({ len: 300, t: "1.2s", d: "1.8s" })} d="M10 14 H270" stroke="var(--gold)" strokeWidth="4" strokeLinecap="round" />
+      {[60, 140, 220].map((x, i) => (
+        <g key={x} className="a fade" style={v({ d: `${(2.2 + i * 0.3).toFixed(1)}s` })}>
+          <g className="swing" style={{ ...v({ d: `${(i * 0.4).toFixed(1)}s` }), transformOrigin: `${x}px 14px` }}>
+            <line x1={x} y1="14" x2={x} y2={i === 1 ? 62 : 44} stroke="var(--gold)" strokeWidth="3" />
+            <path d={`M${x - 26} ${(i === 1 ? 130 : 112)} q0 -58 26 -66 q26 8 26 66z`} fill="var(--gold)" stroke="color-mix(in srgb,var(--gold) 55%,#000)" strokeWidth="2" />
+            <rect x={x - 30} y={i === 1 ? 128 : 110} width="60" height="8" rx="4" fill="color-mix(in srgb,var(--gold) 70%,#000)" />
+            <circle cx={x} cy={i === 1 ? 144 : 126} r="7" fill="color-mix(in srgb,var(--gold) 70%,#000)" />
+          </g>
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export function BlessingArt({ kind }: { kind: string }) {
+  if (kind === "kalash") return <Kalash />;
+  if (kind === "lotus") return <Lotus />;
+  if (kind === "toran") return <Toran />;
+  if (kind === "bells") return <Bells />;
+  if (kind === "lamp") return <Lamp />;
+  if (kind === "crescent") return <Crescent bless />;
   if (kind === "stars")
     return (
       <div className="starline">
@@ -83,6 +169,22 @@ export function BlessingArt({ kind }: { kind: string }) {
         </div>
       ))}
     </div>
+  );
+}
+
+/* ---------- story icon badge (reel-styles): the Reels' line icons in the palette's colours, drawn stroke by stroke ---------- */
+
+const ICON_SVG: Record<string, string> = Object.fromEntries(
+  Object.entries(ICONS).map(([k, v]) => [k, v.replace(/<(path|circle|rect|ellipse|line|polyline)\b/g, '<$1 pathLength="100"')]),
+);
+
+export function IconBadge({ kind }: { kind: string }) {
+  return (
+    <svg className="art badge" viewBox="0 0 200 200" aria-hidden="true">
+      <circle className="ring1" cx="100" cy="100" r="86" />
+      <circle className="ring2" cx="100" cy="100" r="76" />
+      <g className="ic" transform="translate(52 52) scale(.96)" dangerouslySetInnerHTML={{ __html: ICON_SVG[kind] ?? ICON_SVG.heart }} />
+    </svg>
   );
 }
 
@@ -396,6 +498,222 @@ function Rattle() {
   );
 }
 
+/** two glasses meeting in a toast, with rising bubbles */
+function Toast() {
+  const glass = (flip: boolean) => (
+    <g transform={flip ? "translate(300 0) scale(-1 1)" : undefined}>
+      <g transform="rotate(14 112 160)">
+        <path d="M86 44 h52 l-6 58 q-20 16 -40 0z" fill="color-mix(in srgb,var(--gold) 28%,transparent)" stroke="var(--gold)" strokeWidth="3" strokeLinejoin="round" />
+        <path d="M90 66 h44 l-3 34 q-19 13 -38 0z" fill="var(--gold)" opacity=".75" />
+        <path d="M112 112 v44 M94 160 h36" stroke="var(--gold)" strokeWidth="4" strokeLinecap="round" />
+      </g>
+    </g>
+  );
+  return (
+    <svg className="art toast" viewBox="0 0 300 180" style={{ width: "min(60vw,260px)" }} aria-hidden="true">
+      <g className="cupl">{glass(false)}</g>
+      <g className="cupr">{glass(true)}</g>
+      {[0, 1, 2, 3].map((i) => (
+        <circle key={i} className="bub" style={v({ d: `${(2.6 + i * 0.45).toFixed(2)}s` })} cx={136 + (i % 2) * 28} cy="62" r={3 + (i % 3)} fill="none" stroke="var(--cream)" strokeOpacity=".8" strokeWidth="1.5" />
+      ))}
+      <path className="glint" style={v({ d: "2.6s" })} d="M150 10l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
+/** a bonfire: crossed logs, flickering flames and rising sparks */
+function Bonfire() {
+  return (
+    <svg className="art bonfire" viewBox="0 0 260 220" style={{ width: "min(52vw,230px)" }} aria-hidden="true">
+      <ellipse cx="130" cy="196" rx="96" ry="14" fill="#000" opacity=".25" className="a fade" style={v({ d: ".2s" })} />
+      <g className="a up" style={v({ d: ".4s" })}>
+        <rect x="52" y="168" width="156" height="22" rx="11" fill="#7a4a24" transform="rotate(14 130 179)" />
+        <rect x="52" y="168" width="156" height="22" rx="11" fill="#5e3818" transform="rotate(-14 130 179)" />
+      </g>
+      <g className="a fade" style={v({ d: "1.2s" })}>
+        <g className="fire">
+          <path d="M130 50 C96 98 92 138 104 166 H156 C168 138 164 98 130 50z" fill="#ff7a1a" />
+          <path d="M130 90 C110 120 108 144 116 166 H144 C152 144 150 120 130 90z" fill="#ffc23d" />
+          <path d="M130 124 C122 138 122 152 126 166 H134 C138 152 138 138 130 124z" fill="#fff1b0" />
+        </g>
+      </g>
+      {[0, 1, 2, 3, 4].map((i) => (
+        <circle key={i} className="spark" style={v({ d: `${(1.8 + i * 0.55).toFixed(2)}s` })} cx={106 + i * 12} cy="70" r="2.6" fill="#ffd36b" />
+      ))}
+    </svg>
+  );
+}
+
+/** a phulkari bagh motif, embroidered stitch by stitch */
+function Phulkari() {
+  const g: ReactNode[] = [];
+  [96, 70, 44, 20].forEach((r, k) => {
+    const c = ["var(--accent)", "#f5b82e", "var(--gold)", "#e6503a"][k];
+    g.push(
+      <path key={`d${k}`} className="draw" style={v({ len: Math.ceil(r * 5.7), t: "1.4s", d: `${(0.4 + k * 0.45).toFixed(2)}s` })} d={`M130 ${110 - r} L${130 + r} 110 L130 ${110 + r} L${130 - r} 110Z`} fill="none" stroke={c} strokeWidth={k === 3 ? 10 : 6} strokeLinejoin="round" />,
+    );
+  });
+  for (let i = 0; i < 8; i++) {
+    const a = (i / 8) * Math.PI * 2, x = 130 + Math.cos(a) * 116, y = 110 + Math.sin(a) * 116;
+    g.push(<path key={`s${i}`} className="a pop" style={v({ d: `${(2.2 + i * 0.12).toFixed(2)}s` })} d={`M${f1(x)} ${f1(y - 9)} l9 9 -9 9 -9 -9z`} fill={i % 2 ? "#f5b82e" : "var(--accent)"} />);
+  }
+  return (
+    <svg className="art phulkari" viewBox="0 0 260 220" style={{ width: "min(54vw,230px)" }} aria-hidden="true">
+      <g className="spinslow" style={{ transformOrigin: "130px 110px" }}>{g}</g>
+    </svg>
+  );
+}
+
+/** a tall brass lamp (deepam) with five flames */
+function Lamp() {
+  return (
+    <svg className="art lamp" viewBox="0 0 220 260" style={{ width: "min(40vw,170px)" }} aria-hidden="true">
+      <g className="a up" style={v({ d: ".3s" })} fill="var(--gold)" stroke="color-mix(in srgb,var(--gold) 55%,#000)" strokeWidth="2">
+        <ellipse cx="110" cy="236" rx="60" ry="12" />
+        <path d="M80 232 q30 -26 60 0z" />
+        <rect x="102" y="96" width="16" height="134" rx="6" />
+        <ellipse cx="110" cy="150" rx="22" ry="8" />
+        <path d="M44 92 q66 40 132 0 q-8 -16 -66 -16 q-58 0 -66 16z" />
+        <path d="M100 76 q10 -40 20 0z" />
+        <circle cx="110" cy="34" r="8" />
+      </g>
+      {[52, 81, 110, 139, 168].map((x, i) => (
+        <g key={x} className="a fade" style={v({ d: `${(1.4 + Math.abs(i - 2) * 0.3).toFixed(1)}s` })}>
+          <path className="fire" d={`M${x} ${i === 2 ? 52 : 62} C${x - 8} ${i === 2 ? 64 : 74} ${x - 6} ${i === 2 ? 74 : 84} ${x} ${i === 2 ? 80 : 88} C${x + 6} ${i === 2 ? 74 : 84} ${x + 8} ${i === 2 ? 64 : 74} ${x} ${i === 2 ? 52 : 62}z`} fill="#ffb53a" />
+        </g>
+      ))}
+    </svg>
+  );
+}
+
+/** two dandiya sticks that clack together */
+function Dandiya() {
+  const stick = (rot: number, c: string) => (
+    <g transform={`rotate(${rot} 130 120)`}>
+      <rect x="124" y="20" width="12" height="200" rx="6" fill="#b36a2a" />
+      {[40, 70, 100, 140, 170, 200].map((y, i) => (
+        <rect key={y} x="122" y={y} width="16" height="10" rx="3" fill={i % 2 ? c : "var(--gold)"} />
+      ))}
+      <path d="M130 220 q-12 16 -6 30 M130 220 q12 16 6 30" stroke={c} strokeWidth="3" fill="none" strokeLinecap="round" />
+    </g>
+  );
+  return (
+    <svg className="art dandiya" viewBox="0 0 260 260" style={{ width: "min(48vw,210px)" }} aria-hidden="true">
+      <g className="a pop" style={v({ d: ".4s" })}>
+        <g className="stickl">{stick(-24, "var(--accent)")}</g>
+      </g>
+      <g className="a pop" style={v({ d: ".7s" })}>
+        <g className="stickr">{stick(24, "#2fa7a0")}</g>
+      </g>
+      <path className="glint" style={v({ d: "1.8s" })} d="M130 46l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
+/** two rings, interlocked, one with a stone */
+function Rings() {
+  return (
+    <svg className="art rings" viewBox="0 0 260 200" style={{ width: "min(54vw,230px)" }} aria-hidden="true">
+      <circle className="draw" style={v({ len: 330, t: "1.6s", d: ".4s" })} cx="104" cy="120" r="52" fill="none" stroke="var(--gold)" strokeWidth="10" />
+      <circle className="draw" style={v({ len: 330, t: "1.6s", d: "1s" })} cx="156" cy="120" r="52" fill="none" stroke="color-mix(in srgb,var(--gold) 70%,#fff)" strokeWidth="10" />
+      <g className="a pop" style={v({ d: "2.4s" })}>
+        <path d="M144 70 l12 -16 12 16 -12 10z" fill="#e8f6ff" stroke="#fff" strokeWidth="1.5" />
+      </g>
+      <path className="glint" style={v({ d: "3s" })} d="M188 40l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="var(--cream)" />
+      <path className="glint" style={v({ d: "3.6s" })} d="M64 52l2 7 7 2-7 2-2 7-2-7-7-2 7-2z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
+/** a hanging Mughal lantern: pierced brass with a warm glow, swaying on its chain */
+function Lantern() {
+  return (
+    <svg className="art lantern" viewBox="0 0 220 280" style={{ width: "min(40vw,170px)" }} aria-hidden="true">
+      <path className="draw" style={v({ len: 60, t: ".8s" })} d="M110 0 V40" stroke="var(--gold)" strokeWidth="3" />
+      <g className="a fade" style={v({ d: ".6s" })}>
+        <g className="swing" style={{ transformOrigin: "110px 0px" }}>
+          <ellipse cx="110" cy="160" rx="62" ry="78" fill="color-mix(in srgb,#ffb53a 30%,transparent)" />
+          <path d="M110 40 l-22 26 h44z" fill="var(--gold)" stroke="color-mix(in srgb,var(--gold) 55%,#000)" strokeWidth="2" />
+          <path d="M80 70 h60 q22 40 18 90 q-6 34 -48 50 q-42 -16 -48 -50 q-4 -50 18 -90z" fill="color-mix(in srgb,var(--gold) 22%,#2a1606)" stroke="var(--gold)" strokeWidth="4" strokeLinejoin="round" />
+          <path className="fire" d="M110 108 C98 130 100 150 110 162 C120 150 122 130 110 108z" fill="#ffb53a" />
+          <path d="M110 128 C104 140 105 152 110 158 C115 152 116 140 110 128z" fill="#ffe7a1" />
+          <path d="M84 96 q26 10 52 0 M78 186 q32 12 64 0" stroke="var(--gold)" strokeWidth="2.5" fill="none" />
+          {[92, 110, 128].map((x) => (
+            <path key={x} d={`M${x} 70 V208`} stroke="var(--gold)" strokeWidth="1.5" opacity=".7" />
+          ))}
+          <path d="M96 210 h28 l-14 22z" fill="var(--gold)" />
+          <circle cx="110" cy="240" r="5" fill="var(--gold)" />
+        </g>
+      </g>
+      <path className="glint" style={v({ d: "2.2s" })} d="M178 60l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
+/** a crescent moon with stars coming out one by one */
+function Crescent({ bless = false }: { bless?: boolean }) {
+  const stars: [number, number, number][] = [[56, 70, 1], [190, 46, 0.8], [214, 120, 0.6], [40, 150, 0.6], [176, 168, 0.9]];
+  return (
+    <svg className={`art crescent${bless ? " bless" : ""}`} viewBox="0 0 260 220" style={{ width: bless ? "min(50vw,210px)" : "min(54vw,230px)" }} aria-hidden="true">
+      <g className="a pop" style={v({ d: bless ? "2s" : ".4s" })}>
+        {/* a full disc with a second, offset disc cut out of it */}
+        <mask id="crescent-cut">
+          <circle cx="122" cy="110" r="78" fill="#fff" />
+          <circle cx="154" cy="92" r="66" fill="#000" />
+        </mask>
+        <circle cx="122" cy="110" r="78" fill="var(--gold)" mask="url(#crescent-cut)" />
+      </g>
+      {stars.map(([x, y, k], i) => (
+        <path key={i} className="a pop" style={v({ d: `${((bless ? 2.6 : 1) + i * 0.3).toFixed(1)}s` })} transform={`translate(${x} ${y}) scale(${k})`} d="M0 -14 l4 10 10 1 -8 7 3 10 -9 -6 -9 6 3 -10 -8 -7 10 -1z" fill="var(--cream)" />
+      ))}
+      <path className="glint" style={v({ d: bless ? "3.6s" : "2.2s" })} d="M206 80l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
+/** a pointed arch (mehrab) traced in gold and dressed with flowers, for a nikah */
+function Arch() {
+  /* flowers along the outer arch: up the left side, over the two curves to the crown, down the right side */
+  const q = (t: number, a: number[], c: number[], e: number[]) => [(1 - t) ** 2 * a[0] + 2 * (1 - t) * t * c[0] + t * t * e[0], (1 - t) ** 2 * a[1] + 2 * (1 - t) * t * c[1] + t * t * e[1]];
+  const pts: number[][] = [[50, 236], [50, 196]];
+  for (let i = 0; i < 5; i++) pts.push(q(i / 5, [50, 150], [50, 70], [160, 22]));
+  for (let i = 1; i <= 5; i++) pts.push(q(i / 5, [160, 22], [270, 70], [270, 150]));
+  pts.push([270, 196], [270, 236]);
+  const flowers = pts.map(([x, y], i) => (
+    <circle key={i} className="a pop" style={v({ d: `${(1.4 + Math.abs(i - 7) * 0.09).toFixed(2)}s` })} cx={f1(x)} cy={f1(y)} r={i % 2 ? 6 : 8} fill={i % 2 ? "#ffffff" : "var(--accent)"} stroke="color-mix(in srgb,var(--gold) 60%,#000)" strokeWidth="1" />
+  ));
+  return (
+    <svg className="art arch" viewBox="0 0 320 260" style={{ width: "min(62vw,270px)" }} aria-hidden="true">
+      <path className="draw" style={v({ len: 700, t: "1.8s", d: ".2s" })} d="M50 256 V150 Q50 70 160 22 Q270 70 270 150 V256" stroke="var(--gold)" strokeWidth="6" fill="none" strokeLinejoin="round" />
+      <path className="draw" style={v({ len: 600, t: "1.8s", d: ".6s" })} d="M78 256 V156 Q78 92 160 52 Q242 92 242 156 V256" stroke="color-mix(in srgb,var(--gold) 60%,transparent)" strokeWidth="2.5" fill="none" />
+      {flowers}
+      <g className="a pop" style={v({ d: "2.4s" })}>
+        <path d="M160 0 A12 12 0 1 0 160 24 A9 9 0 1 1 160 0z" fill="var(--gold)" />
+      </g>
+    </svg>
+  );
+}
+
+/** a jasmine-and-rose garland (maalai), hanging in a deep loop with a rose pendant, for the exchange of garlands */
+function Garland() {
+  const g: ReactNode[] = [];
+  for (let i = 0; i <= 24; i++) {
+    const a = (i / 24) * Math.PI, x = 160 + Math.cos(a) * 92, y = 22 + Math.sin(a) * 124;
+    const rose = i % 3 === 1;
+    g.push(<circle key={i} className="a pop" style={v({ d: `${(0.4 + Math.abs(i - 12) * 0.06).toFixed(2)}s` })} cx={f1(x)} cy={f1(y)} r={rose ? 9 : 7} fill={rose ? "var(--btn)" : "#fffaf0"} stroke={rose ? "color-mix(in srgb,var(--btn) 60%,#000)" : "#d9cfb4"} strokeWidth="1.2" />);
+  }
+  return (
+    <svg className="art garland" viewBox="0 0 320 210" style={{ width: "min(62vw,270px)" }} aria-hidden="true">
+      <g className="a fade" style={v({ d: "1.4s" })}>
+        <path d="M160 150 q-10 26 0 48 q10 -22 0 -48z" fill="color-mix(in srgb,var(--gold) 70%,#3f8a3a)" />
+        <circle cx="160" cy="156" r="12" fill="var(--btn)" stroke="var(--gold)" strokeWidth="2" />
+      </g>
+      {g}
+      <path className="glint" style={v({ d: "2.4s" })} d="M160 40l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="var(--cream)" />
+    </svg>
+  );
+}
+
 export function EventArt({ kind }: { kind: string }) {
   switch (kind) {
     case "marigold": return <Marigold />;
@@ -406,6 +724,16 @@ export function EventArt({ kind }: { kind: string }) {
     case "bangles": return <Bangles />;
     case "thali": return <Thali />;
     case "rattle": return <Rattle />;
+    case "toast": return <Toast />;
+    case "bonfire": return <Bonfire />;
+    case "phulkari": return <Phulkari />;
+    case "lamp": return <Lamp />;
+    case "dandiya": return <Dandiya />;
+    case "rings": return <Rings />;
+    case "lantern": return <Lantern />;
+    case "crescent": return <Crescent />;
+    case "arch": return <Arch />;
+    case "garland": return <Garland />;
     default: return null;
   }
 }

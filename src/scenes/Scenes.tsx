@@ -1,12 +1,38 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import type { Scene, SceneOf } from "@/lib/schema";
-import { Backdrop, BlessingArt, EventArt, MapArt, StoryArt, v } from "@/art/Art";
+import { Backdrop, BlessingArt, EventArt, IconBadge, MapArt, StoryArt, v } from "@/art/Art";
 
-export type SceneCtx = { guest: string | null; onAnswer: (yes: boolean) => void; onReplay: () => void; sample: boolean; answered: "yes" | "no" | null; waHref: string };
+export type SceneCtx = {
+  guest: string | null;
+  onAnswer: (yes: boolean) => void;
+  onReplay: () => void;
+  sample: boolean;
+  answered: "yes" | "no" | null;
+  waHref: string;
+  /** names from the names scene, shown on the gate so the first screen is never empty */
+  names: { first: string; joiner: string; second?: string } | null;
+};
 
 const sub = (s: string, guest: string) => s.replaceAll("{guest}", guest);
+/** a short last word never sits alone on the last line ("Will you join us?") */
+const tieLast = (t: string) => t.replace(/ (\S{1,4})$/, "\u00a0$1");
+
+/** "Saturday, 20 November · 8:30 PM": "PM" stays with its digits, and a line too long for the screen breaks only at the dot */
+function When({ text }: { text: string }) {
+  const segs = text.replace(/(\d) (AM|PM|am|pm)\b/g, "$1\u00a0$2").split(" · ");
+  return (
+    <>
+      {segs.map((p, i) => (
+        <Fragment key={i}>
+          {i > 0 && " "}
+          <span className="seg">{p + (i < segs.length - 1 ? "\u00a0·" : "")}</span>
+        </Fragment>
+      ))}
+    </>
+  );
+}
 
 function Gate({ s, ctx }: { s: SceneOf<"gate">; ctx: SceneCtx }) {
   return (
@@ -19,6 +45,17 @@ function Gate({ s, ctx }: { s: SceneOf<"gate">; ctx: SceneCtx }) {
         <div className="door l" />
         <div className="door r" />
       </div>
+      {ctx.names && (
+        <div className="gatenames" style={v({ len: ctx.names.first.length + (ctx.names.second ? ctx.names.second.length + 3 : 0) })}>
+          {ctx.names.first}
+          {ctx.names.second && (
+            <>
+              {" "}
+              <span className="amp">{ctx.names.joiner}</span> {ctx.names.second}
+            </>
+          )}
+        </div>
+      )}
       <button className="seal" data-open aria-label="Open the invitation">
         {s.monogram}
       </button>
@@ -51,13 +88,13 @@ function Names({ s }: { s: SceneOf<"names"> }) {
   return (
     <>
       <Backdrop kind={s.backdrop} />
-      <div className="inner lifted">
+      <div className={s.backdrop === "none" ? "inner" : "inner lifted"}>
         <div className="cap a" style={v({ d: ".8s" })}>{s.eyebrow}</div>
-        <div className="names a blur" style={v({ d: "1.4s" })}>{s.first}</div>
+        <div className="names a blur" style={v({ d: "1.4s", len: s.first.length })}>{s.first}</div>
         {s.second && (
           <>
             <div className="cap a pop joiner" style={v({ d: "2.4s" })}>{s.joiner}</div>
-            <div className="names a blur" style={v({ d: "2.8s" })}>{s.second}</div>
+            <div className="names a blur" style={v({ d: "2.8s", len: s.second.length })}>{s.second}</div>
           </>
         )}
         <div className="txt a" style={v({ d: "3.8s" })}>{s.line}</div>
@@ -70,7 +107,7 @@ function Story({ s }: { s: SceneOf<"story"> }) {
   return (
     <div className="inner">
       {s.year && <div className="year a fade" style={v({ d: ".2s" })}>{s.year}</div>}
-      <StoryArt kind={s.art} />
+      {s.icon ? <IconBadge kind={s.icon} /> : <StoryArt kind={s.art ?? "ring"} />}
       <div className="big a" style={v({ d: "1s" })}>{s.title}</div>
       <div className="txt a" style={v({ d: "1.6s" })}>{s.text}</div>
     </div>
@@ -139,9 +176,9 @@ function EventScene({ s }: { s: SceneOf<"event"> }) {
     <div className="inner">
       <EventArt kind={s.art} />
       <div className="cap a" style={v({ d: ".4s" })}>{s.eyebrow}</div>
-      <h1 className="a blur" style={v({ d: ".8s" })}>{s.name}</h1>
+      <h1 className="a blur" style={v({ d: ".8s", len: s.name.length })}>{s.name}</h1>
       <div className="evbox a" style={v({ d: "1.6s" })}>
-        <div className="when">{s.when}</div>
+        <div className="when"><When text={s.when} /></div>
         <div className="where">{s.where}</div>
       </div>
     </div>
@@ -169,7 +206,7 @@ function Rsvp({ s, ctx }: { s: SceneOf<"rsvp">; ctx: SceneCtx }) {
   return (
     <div className="inner">
       <div className="cap a dear" style={v({ d: ".3s" })}>{dear}</div>
-      <div className="names a blur" style={v({ d: ".8s" })}>{s.heading}</div>
+      <div className="names a blur" style={v({ d: ".8s", len: s.heading.length })}>{tieLast(s.heading)}</div>
       <div className="txt a" style={v({ d: "1.6s" })}>{s.text}</div>
       <div className="swap a" style={v({ d: "2.2s" })}>
         <div className="row ask">

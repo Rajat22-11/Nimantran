@@ -42,3 +42,11 @@
   --bg-venue:#e9f4ee;--venue-ink:#0b2e2a;--venue-cap:#1b6b5e;--venue-head:#12695b;--map:#d2e8dc;--map-road:#f6fff9;--pin:#12695b;
   --bg-rsvp:radial-gradient(circle at 50% 40%,#12695b,#03120f 80%);
 }
+
+/* sunset story scenes (boat, mountains): the warm part of the sky runs behind the text, which is set in deep maroon */
+.invite[data-template=royal-cinematic]{
+  --bg-story-boat:linear-gradient(#f7b267,#f4845f 58%,#2a6f75);
+  --bg-story-mountains:linear-gradient(#f6b27a,#e0736a 62%,#b0506a);
+}
+.invite[data-template=royal-cinematic] .sc-story:is([data-art=boat],[data-art=mountains]){color:#3a0a14;--gold:#5c0f1f}
+.invite[data-template=royal-cinematic] .sc-story:is([data-art=boat],[data-art=mountains]) .year{-webkit-text-stroke-width:2px;opacity:1}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "vintage-postcard",
+  "sample": true,
+  "order": 49,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "postcard",
+  "namesFirst": true,
+  "title": "Neel & Sara · Wedding invite",
+  "description": "Postcard, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Mumbai · 12 to 14 Mar 2027",
+  "music": "/music/vintage-postcard.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "N|S"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "Greetings from us"
+      ],
+      "art": "toran"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Neel",
+      "joiner": "&",
+      "second": "Sara",
+      "line": "invite you to their wedding in Mumbai",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2015",
+      "title": "Pen pals",
+      "text": "Letters before texts.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Local train",
+      "text": "Same coach, every morning.",
+      "icon": "train"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "By return post",
+      "text": "She said yes in a letter.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-14T18:00:00+05:30",
+      "line": "Three days of celebration, 12 to 14 March"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Henna and songs",
+      "name": "Mehendi",
+      "when": "Friday, 12 March · 5 PM",
+      "where": "Bandra House"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Vows by the sea",
+      "name": "Wedding",
+      "when": "Sunday, 14 March · 6 PM",
+      "where": "Sea View Terrace"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Dance like family",
+      "name": "After party",
+      "when": "Sunday, 14 March · 10 PM",
+      "where": "The Old Post Office"
+    },
+    {
+      "type": "venue",
+      "place": "Mumbai",
+      "mapUrl": "https://maps.google.com/?q=Mumbai",
+      "text": "Bandra House, Sea View Terrace and The Old Post Office. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Neel and Sara's wedding in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Neel and Sara."
+    }
+  ]
+}

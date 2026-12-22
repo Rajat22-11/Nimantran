@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "madhubani-folk",
+  "sample": true,
+  "order": 12,
+  "kind": "wedding",
+  "region": "East",
+  "template": "reel-styles",
+  "palette": "madhubani",
+  "namesFirst": true,
+  "title": "Aditya & Ira · Wedding invite",
+  "description": "Madhubani folk painting, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Patna · 22 to 24 Jan 2027",
+  "music": "/music/madhubani-folk.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|I"
+    },
+    {
+      "type": "blessing",
+      "invocation": "॥ शुभ विवाह ॥",
+      "lines": [
+        "A wedding, painted by hand"
+      ],
+      "art": "lotus"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our elders",
+      "first": "Aditya",
+      "joiner": "&",
+      "second": "Ira",
+      "line": "invite you to the wedding of their children",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Art class",
+      "text": "He spilled red paint on her sketchbook. She made a fish of it.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Letters",
+      "text": "Two cities, one long thread of handwritten letters.",
+      "icon": "chat"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Home",
+      "text": "The families met over litti chokha and said yes.",
+      "icon": "home"
+    },
+    {
+      "type": "date",
+      "at": "2027-01-24T20:00:00+05:30",
+      "line": "Three days of celebration, 22 to 24 January"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "Blessings first",
+      "name": "Tilak",
+      "when": "Friday, 22 January · 4 PM",
+      "where": "Sinha Niwas, Boring Road"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Songs, turmeric and laughter",
+      "name": "Matkor & Haldi",
+      "when": "Saturday, 23 January · 10 AM",
+      "where": "Family courtyard"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Seven steps together",
+      "name": "Vivah",
+      "when": "Sunday, 24 January · 8 PM",
+      "where": "Gyan Bhawan, Patna"
+    },
+    {
+      "type": "venue",
+      "place": "Patna",
+      "mapUrl": "https://maps.google.com/?q=Patna",
+      "text": "Sinha Niwas on Boring Road and Gyan Bhawan. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Aditya and Ira's wedding in Patna.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Aditya and Ira."
+    }
+  ]
+}

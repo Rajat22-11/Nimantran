@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kolam-chettinad",
+  "sample": true,
+  "order": 37,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "kolam",
+  "namesFirst": true,
+  "title": "Kavin & Meenal · Wedding invite",
+  "description": "Kolam on red oxide, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Karaikudi · 2 to 4 Feb 2027",
+  "music": "/music/kolam-chettinad.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|M"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Chettinad wedding"
+      ],
+      "art": "kalash"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Kavin",
+      "joiner": "&",
+      "second": "Meenal",
+      "line": "invite you to their wedding in Karaikudi",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "Same street",
+      "text": "Neighbours who drew kolams at dawn.",
+      "icon": "home"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Coffee",
+      "text": "Filter coffee turned into long talks.",
+      "icon": "coffee"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Temple tank",
+      "text": "He asked by the tank, under a hundred lamps.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-04T07:00:00+05:30",
+      "line": "Three days of celebration, 2 to 4 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "Blessings first",
+      "name": "Nichayathartham",
+      "when": "Tuesday, 2 February · 11 AM",
+      "where": "Athangudi House"
+    },
+    {
+      "type": "event",
+      "art": "lamp",
+      "eyebrow": "Seven steps together",
+      "name": "Muhurtham",
+      "when": "Thursday, 4 February · 7 AM",
+      "where": "Chettinad Mansion"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Thursday, 4 February · 7 PM",
+      "where": "Visalam Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Karaikudi",
+      "mapUrl": "https://maps.google.com/?q=Karaikudi",
+      "text": "Athangudi House, Chettinad Mansion and Visalam Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Kavin and Meenal's wedding in Karaikudi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kavin and Meenal."
+    }
+  ]
+}

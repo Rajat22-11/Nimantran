@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "jaisalmer-dunes",
+  "sample": true,
+  "order": 48,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "dunes",
+  "namesFirst": true,
+  "title": "Yuvraj & Devika · Wedding invite",
+  "description": "Dunes, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Jaisalmer · 4 to 6 Feb 2027",
+  "music": "/music/jaisalmer-dunes.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "Y|D"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A wedding in the desert"
+      ],
+      "art": "toran"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Yuvraj",
+      "joiner": "&",
+      "second": "Devika",
+      "line": "invite you to their wedding in Jaisalmer",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "College trip",
+      "text": "A camel ride neither wanted.",
+      "icon": "camera"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Stargazing",
+      "text": "A night in the dunes.",
+      "icon": "star"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Camel safari",
+      "text": "He asked at sunset on the dunes.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-06T18:00:00+05:30",
+      "line": "Three days of celebration, 4 to 6 February"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Henna and songs",
+      "name": "Mehendi",
+      "when": "Thursday, 4 February · 4 PM",
+      "where": "Desert Camp"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Under the desert sky",
+      "name": "Wedding",
+      "when": "Saturday, 6 February · 6 PM",
+      "where": "Fort View Lawns"
+    },
+    {
+      "type": "event",
+      "art": "bonfire",
+      "eyebrow": "Around the fire",
+      "name": "Folk night",
+      "when": "Saturday, 6 February · 9 PM",
+      "where": "The Dunes"
+    },
+    {
+      "type": "venue",
+      "place": "Jaisalmer",
+      "mapUrl": "https://maps.google.com/?q=Jaisalmer",
+      "text": "Desert Camp, Fort View Lawns and The Dunes. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Yuvraj and Devika's wedding in Jaisalmer.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Yuvraj and Devika."
+    }
+  ]
+}

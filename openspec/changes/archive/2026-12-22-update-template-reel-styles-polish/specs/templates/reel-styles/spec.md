@@ -1,0 +1,69 @@
+## MODIFIED Requirements
+
+### Requirement: Fonts per palette
+Each palette's fonts SHALL ship with the site as woff2 files subset to Latin and the Indian scripts, and SHALL be shown only once loaded. A guest's browser SHALL download only the font files the invite's palette uses.
+
+#### Scenario: One palette's fonts
+- **WHEN** a `kolam` invite is opened
+- **THEN** only Marcellus, Pinyon Script, Cormorant Garamond, Josefin Sans and Noto Serif Tamil files are downloaded
+
+### Requirement: Export tool
+`tools/reel-styles/export.py --engine <Reel engine folder>` SHALL re-create the artwork images, font files, font declarations and palettes file from the Reel engine for every style used by its designs (or the styles named with `--only`), so a new or changed Reel style reaches the site without hand edits. Words drawn into a style's artwork SHALL be left out of the website layers, and each palette SHALL record the measured average letter width of its names font.
+
+#### Scenario: New Reel style
+- **WHEN** a new style is added to the Reel engine with a design that uses it, and the tool is run
+- **THEN** `public/styles/<key>/` holds its four images and palettes.json has its palette
+
+#### Scenario: Poster artwork
+- **WHEN** the `poster` style is exported
+- **THEN** its ornament images show the film strips but no "THE FAMILIES PRESENT" or "NOW SHOWING" lines
+
+## ADDED Requirements
+
+### Requirement: Contrast on every palette
+Body text and button text SHALL have a contrast ratio of at least 4.5:1, and captions, headings, names and Indian-script lines (set at 24 px or more) at least 3:1, against what is behind them. The export tool SHALL pick text colours from the style's own colours, falling back to near-black or white, and SHALL shade a button fill until its text reaches 4.5:1. Light palettes SHALL use a lighter vignette and dark ink.
+
+#### Scenario: Light palette
+- **WHEN** an invite uses the light `minimal` palette
+- **THEN** text is dark on the cream background and the reply buttons are readable
+
+#### Scenario: Solid button
+- **WHEN** the reply scene of a `peony` invite is shown
+- **THEN** the text of the solid yes button reads at 4.5:1 or more on its fill
+
+
+### Requirement: Names and functions on one line
+Names, function names and the gate names SHALL shrink to fit one line of the content column (the screen width, at most 540 px), using the palette's measured letter width, and the "&" between names SHALL be drawn in a font that shows it as an ampersand.
+
+#### Scenario: Long function name
+- **WHEN** a function called "Nichayathartham" is shown in the `tanjore` palette at 390x844
+- **THEN** the whole word is on screen on one line
+
+#### Scenario: Laptop
+- **WHEN** "Dinner and dancing" is shown in the `deco` palette at 1280x720 and 844x390
+- **THEN** it is on one line
+
+#### Scenario: Neon ampersand
+- **WHEN** the names of a `neon` invite are shown
+- **THEN** the joiner reads "&"
+
+### Requirement: Artwork clear of the text
+Where a style's artwork sits where the text goes, the text SHALL stay readable and uncovered: the artwork moves aside or the text sits on a soft card in the style's colours. Colours that the shared art uses SHALL be defined for every palette.
+
+#### Scenario: Beach names
+- **WHEN** the names scene of a `beach` invite is shown at 390x844
+- **THEN** no palm frond crosses the names or the line under them
+
+#### Scenario: Poster
+- **WHEN** any scene of a `poster` invite is shown
+- **THEN** its text sits on a cream card with a black offset shadow and nothing is printed under the progress bars
+
+#### Scenario: Baby art
+- **WHEN** a `pastel` invite shows the rattle or a `minimal` invite shows the bangles
+- **THEN** the rattle is drawn in the palette's soft colours and all five bangles are visible
+
+## REMOVED Requirements
+
+### Requirement: Readable on every palette
+**Reason**: Split into "Contrast on every palette" and "Names and functions on one line" (it ran past 500 characters).
+**Migration**: Its scenarios moved with it: Light palette to the contrast requirement; Long function name and Neon ampersand to the one-line requirement.

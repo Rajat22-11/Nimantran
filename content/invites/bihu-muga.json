@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "bihu-muga",
+  "sample": true,
+  "order": 43,
+  "kind": "wedding",
+  "region": "East",
+  "template": "reel-styles",
+  "palette": "bihu",
+  "namesFirst": true,
+  "title": "Pranjal & Ankita · Wedding invite",
+  "description": "Bihu, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Guwahati · 19 to 22 Feb 2027",
+  "music": "/music/bihu-muga.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "P|A"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "An Assamese wedding"
+      ],
+      "art": "kalash"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Pranjal",
+      "joiner": "&",
+      "second": "Ankita",
+      "line": "invite you to their wedding in Guwahati",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "Bihu dance",
+      "text": "Same troupe, same songs.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Tea garden",
+      "text": "A drive to Jorhat in the rain.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "By the Brahmaputra",
+      "text": "He asked on the riverbank at dusk.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-21T18:00:00+05:30",
+      "line": "Four days of celebration, 19 to 22 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "Blessings first",
+      "name": "Juroon",
+      "when": "Friday, 19 February · 11 AM",
+      "where": "Family Home"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Two families, one home",
+      "name": "Biya",
+      "when": "Sunday, 21 February · 6 PM",
+      "where": "Riverside Pavilion"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "Dinner by the river",
+      "name": "Reception",
+      "when": "Monday, 22 February · 7 PM",
+      "where": "Hotel Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Guwahati",
+      "mapUrl": "https://maps.google.com/?q=Guwahati",
+      "text": "Family Home, Riverside Pavilion and Hotel Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Pranjal and Ankita's wedding in Guwahati.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Pranjal and Ankita."
+    }
+  ]
+}

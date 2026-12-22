@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "gujarati-bandhani",
+  "sample": true,
+  "order": 21,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "bandhani",
+  "namesFirst": true,
+  "title": "Parth & Krupa · Wedding invite",
+  "description": "Gujarati bandhani with mirror work, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Vadodara · 17 to 19 Feb 2027",
+  "music": "/music/gujarati-bandhani.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "P|K"
+    },
+    {
+      "type": "blessing",
+      "invocation": "શુભ લગ્ન",
+      "lines": [
+        "A garba and bandhani wedding"
+      ],
+      "art": "kalash"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Parth",
+      "joiner": "&",
+      "second": "Krupa",
+      "line": "invite you to dance, eat and bless them at their wedding",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "Garba night",
+      "text": "Same circle, wrong steps, both laughing.",
+      "icon": "dance"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Chai at nine",
+      "text": "A tea stall near the old palace became their spot.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Gol Dhana",
+      "text": "Sweet coriander and a ring. It was official.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-19T19:00:00+05:30",
+      "line": "Three days of celebration, 17 to 19 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "The families meet",
+      "name": "Mandvo",
+      "when": "Wednesday, 17 February · 10 AM",
+      "where": "Shah Niwas, Alkapuri"
+    },
+    {
+      "type": "event",
+      "art": "dandiya",
+      "eyebrow": "Dandiya in hand",
+      "name": "Garba Raas",
+      "when": "Thursday, 18 February · 8 PM",
+      "where": "Navlakhi Grounds Lawn"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Vows on the hilltop",
+      "name": "Hast Melap",
+      "when": "Friday, 19 February · 7 PM",
+      "where": "Laxmi Gardens, Vadodara"
+    },
+    {
+      "type": "venue",
+      "place": "Vadodara",
+      "mapUrl": "https://maps.google.com/?q=Vadodara",
+      "text": "Shah Niwas in Alkapuri, Navlakhi Grounds and Laxmi Gardens. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Parth and Krupa's wedding in Vadodara.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Parth and Krupa."
+    }
+  ]
+}

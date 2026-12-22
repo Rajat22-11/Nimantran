@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kalamkari-tree",
+  "sample": true,
+  "order": 50,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "kalamkari",
+  "namesFirst": true,
+  "title": "Sai & Harini · Wedding invite",
+  "description": "Kalamkari, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Hyderabad · 16 to 19 Feb 2027",
+  "music": "/music/kalamkari-tree.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "S|H"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Telugu wedding"
+      ],
+      "art": "lotus"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Sai",
+      "joiner": "&",
+      "second": "Harini",
+      "line": "invite you to their wedding in Hyderabad",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Library",
+      "text": "Same shelf, same book.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Biryani",
+      "text": "A long debate, a longer lunch.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "The old banyan",
+      "text": "He asked in its shade, with the family hiding nearby.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-18T20:00:00+05:30",
+      "line": "Four days of celebration, 16 to 19 February"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Turmeric for the bride",
+      "name": "Pellikuthuru",
+      "when": "Tuesday, 16 February · 10 AM",
+      "where": "Family Home"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The muhurtham",
+      "name": "Muhurtham",
+      "when": "Thursday, 18 February · 8 PM",
+      "where": "Palace Grounds"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Friday, 19 February · 7 PM",
+      "where": "Lake View Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Hyderabad",
+      "mapUrl": "https://maps.google.com/?q=Hyderabad",
+      "text": "Family Home, Palace Grounds and Lake View Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Sai and Harini's wedding in Hyderabad.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Sai and Harini."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "haldi-marigold",
+  "sample": true,
+  "order": 14,
+  "kind": "wedding",
+  "occasion": "Haldi",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "haldi",
+  "namesFirst": true,
+  "title": "Yash & Shruti · Haldi invite",
+  "description": "Haldi, marigold toran, in the style of our Instagram Reels. A sample haldi invite with made-up names.",
+  "tagline": "Indore · 5 Mar 2027",
+  "music": "/music/haldi-marigold.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "Y|S"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "It's haldi time!"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Get ready to turn yellow",
+      "first": "Yash",
+      "joiner": "&",
+      "second": "Shruti",
+      "line": "Join us for haldi, music and a lot of mess",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Poha first",
+      "text": "They met in the queue at Sarafa and fought over the last poha.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Road trips",
+      "text": "Mandu, Omkareshwar, Maheshwar. Always on a scooter.",
+      "icon": "scooter"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "The big yes",
+      "text": "He hid the ring in a jalebi box.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-05T10:00:00+05:30",
+      "line": "One day of celebration, 5 March"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Get ready to turn yellow",
+      "name": "Haldi",
+      "when": "Friday, 5 March · 10 AM",
+      "where": "Agrawal Bagh, Vijay Nagar"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "Colours and a long lunch",
+      "name": "Holi-style lunch",
+      "when": "Friday, 5 March · 1 PM",
+      "where": "Agrawal Bagh, Vijay Nagar"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Dance like family",
+      "name": "Dhol night",
+      "when": "Friday, 5 March · 8 PM",
+      "where": "Rooftop, Hotel Sayaji"
+    },
+    {
+      "type": "venue",
+      "place": "Indore",
+      "mapUrl": "https://maps.google.com/?q=Indore",
+      "text": "Agrawal Bagh in Vijay Nagar, then the rooftop of Hotel Sayaji. Please wear white to the haldi. Directions come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Yash and Shruti's haldi in Indore.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Yash and Shruti."
+    }
+  ]
+}

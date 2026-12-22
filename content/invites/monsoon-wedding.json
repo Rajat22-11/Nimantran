@@ -1,0 +1,92 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "monsoon-wedding",
+  "sample": true,
+  "order": 35,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "monsoon",
+  "namesFirst": true,
+  "title": "Aman & Riya · Wedding invite",
+  "description": "Monsoon rain and a shared umbrella, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Lonavala · 15 to 16 Jul 2028",
+  "music": "/music/monsoon-wedding.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|R"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A monsoon wedding"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Aman",
+      "joiner": "&",
+      "second": "Riya",
+      "line": "invite you to their monsoon wedding",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Bus stop",
+      "text": "Stuck in the rain, one umbrella.",
+      "icon": "umbrella"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Chai and pakode",
+      "text": "Every rainy day since.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "First rain",
+      "text": "On a misty hilltop.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2028-07-16T17:00:00+05:30",
+      "line": "Two days of celebration, 15 to 16 July"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Turmeric in the rain",
+      "name": "Haldi",
+      "when": "Saturday, 15 July · 11 AM",
+      "where": "Hillside Villa, Lonavala"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Vows in the rain",
+      "name": "Wedding",
+      "when": "Sunday, 16 July · 5 PM",
+      "where": "The Green Valley Resort"
+    },
+    {
+      "type": "venue",
+      "place": "Lonavala",
+      "mapUrl": "https://maps.google.com/?q=Lonavala",
+      "text": "Hillside Villa, Lonavala and The Green Valley Resort. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Aman and Riya's wedding in Lonavala.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Aman and Riya."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kutch-mirror",
+  "sample": true,
+  "order": 41,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "kutch",
+  "namesFirst": true,
+  "title": "Hardik & Bhakti · Wedding invite",
+  "description": "Kutch mirror embroidery, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Bhuj, Kutch · 24 to 27 Feb 2027",
+  "music": "/music/kutch-mirror.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "H|B"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Kutchi wedding"
+      ],
+      "art": "toran"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Hardik",
+      "joiner": "&",
+      "second": "Bhakti",
+      "line": "invite you to their wedding in Bhuj",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Garba night",
+      "text": "He missed every step, she kept count.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "White Rann",
+      "text": "A full moon over the salt desert.",
+      "icon": "star"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "White Rann",
+      "text": "He asked on the salt desert under a full moon.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-26T18:00:00+05:30",
+      "line": "Four days of celebration, 24 to 27 February"
+    },
+    {
+      "type": "event",
+      "art": "dandiya",
+      "eyebrow": "Round and round",
+      "name": "Garba",
+      "when": "Wednesday, 24 February · 8 PM",
+      "where": "Prag Mahal Grounds"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "Seven steps together",
+      "name": "Wedding",
+      "when": "Friday, 26 February · 6 PM",
+      "where": "Aina Mahal Courtyard"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "A night under the stars",
+      "name": "Reception",
+      "when": "Saturday, 27 February · 8 PM",
+      "where": "Rann Resort"
+    },
+    {
+      "type": "venue",
+      "place": "Bhuj, Kutch",
+      "mapUrl": "https://maps.google.com/?q=Bhuj%2C%20Kutch",
+      "text": "Prag Mahal Grounds, Aina Mahal Courtyard and Rann Resort. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Hardik and Bhakti's wedding in Bhuj, Kutch.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Hardik and Bhakti."
+    }
+  ]
+}

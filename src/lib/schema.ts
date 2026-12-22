@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { ICON_NAMES } from "../art/icons";
 
 /**
  * Content model for one invite. Every invite lives in content/invites/<slug>.json
@@ -10,7 +11,7 @@ export const RESERVED_SLUGS = [
   "api", "samples", "studio", "about", "pricing", "contact", "admin", "_next", "music", "og", "fonts", "index", "404",
 ];
 
-const transition = z.enum(["zoom", "iris", "rise", "wipe", "diamond"]);
+const transition = z.enum(["zoom", "iris", "rise", "wipe", "diamond", "fade"]);
 const fx = z.enum(["none", "sparkle", "fireworks", "petals", "petals-rose", "petals-pastel", "confetti", "lanterns", "stars", "bubbles"]);
 
 /** Fields every scene may set. dur is in milliseconds; 0 means the scene waits for a tap. */
@@ -26,8 +27,12 @@ const base = {
 };
 
 export const storyArt = z.enum(["chai", "mountains", "ring", "boat", "plane", "cradle", "booties", "heartbeat"]);
-export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle"]);
-export const backdrop = z.enum(["palace", "lake-palace", "clouds"]);
+export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle", "toast", "bonfire", "phulkari", "lamp", "dandiya", "rings", "lantern", "crescent", "arch", "garland"]);
+export const blessingArt = z.enum(["diyas", "stars", "kalash", "lotus", "toran", "bells", "lamp", "crescent"]);
+/** "none" leaves the template's own artwork as the backdrop (reel-styles). */
+export const backdrop = z.enum(["palace", "lake-palace", "clouds", "none"]);
+/** Line icons for story badges (the Instagram Reel set). */
+export const storyIcon = z.enum(ICON_NAMES);
 
 const gate = z.object({
   type: z.literal("gate"),
@@ -44,7 +49,7 @@ const blessing = z.object({
   ...base,
   invocation: z.string().optional(),
   lines: z.array(z.string()).min(1).max(3),
-  art: z.enum(["diyas", "stars"]).default("diyas"),
+  art: blessingArt.default("diyas"),
 });
 
 const names = z.object({
@@ -64,8 +69,11 @@ const story = z.object({
   year: z.string().max(12).optional(),
   title: z.string(),
   text: z.string().max(220),
-  art: storyArt,
-});
+  /** an illustration, or ... */
+  art: storyArt.optional(),
+  /** ... a round badge with a line icon in the palette's colours */
+  icon: storyIcon.optional(),
+}).refine((s) => s.art || s.icon, { message: "a story needs art or an icon" });
 
 const date = z.object({
   type: z.literal("date"),
@@ -131,9 +139,13 @@ export const invite = z
     sample: z.boolean(),
     /** false keeps the page reachable by link but hides it from the home page gallery. */
     listed: z.boolean().default(true),
+    /** Region the home page gallery filters by. */
+    region: z.enum(["North", "West", "South", "East"]).optional(),
     /** Position on the home page gallery, lowest first. */
     order: z.number().int().default(100),
     kind: z.enum(["wedding", "engagement", "baby-shower", "birthday", "housewarming", "anniversary", "naming", "other"]),
+    /** The function this invite is for when it is one part of a wedding (e.g. "Haldi", "Sangeet"): shown on the gallery card instead of the occasion. */
+    occasion: z.string().max(24).optional(),
     template: z.string(),
     palette: z.string(),
     lang: z.string().default("en"),
@@ -142,6 +154,8 @@ export const invite = z
     /** Short label for the home page card, e.g. "Jaipur · Feb 2027". */
     tagline: z.string().max(60),
     music: z.string().regex(/^\/music\/[a-z0-9-]+\.mp3$/).optional(),
+    /** true plays the names scene straight after the gate, before the blessing. */
+    namesFirst: z.boolean().default(false),
     scenes: z.array(scene).min(3),
   })
   .superRefine((inv, ctx) => {

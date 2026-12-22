@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kashmir-chinar",
+  "sample": true,
+  "order": 26,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "chinar",
+  "namesFirst": true,
+  "title": "Omar & Zoya · Winter wedding invite",
+  "description": "Kashmir chinar, twilight blue and rust, in the style of our Instagram Reels. A sample winter wedding invite with made-up names.",
+  "tagline": "Srinagar · 12 to 14 Nov 2027",
+  "music": "/music/kashmir-chinar.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "O|Z"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A winter wedding by the lake"
+      ],
+      "art": "crescent"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Omar",
+      "joiner": "&",
+      "second": "Zoya",
+      "line": "invite you to their wedding among the chinars",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Snowed in",
+      "text": "Stuck at the same airport for a whole day.",
+      "icon": "plane"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Kahwa evenings",
+      "text": "Saffron tea and long talks by the window.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "On the lake",
+      "text": "A shikara ride and a very quiet question.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-11-14T11:00:00+05:30",
+      "line": "Three days of celebration, 12 to 14 November"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Wanwun songs and henna",
+      "name": "Mehendi night",
+      "when": "Friday, 12 November · 7 PM",
+      "where": "Lakeside House, Nishat"
+    },
+    {
+      "type": "event",
+      "art": "arch",
+      "eyebrow": "Under the chinar arch",
+      "name": "Nikah",
+      "when": "Sunday, 14 November · 11 AM",
+      "where": "Chinar Bagh, Srinagar"
+    },
+    {
+      "type": "event",
+      "art": "lantern",
+      "eyebrow": "A wazwan by the lake",
+      "name": "Walima",
+      "when": "Sunday, 14 November · 7 PM",
+      "where": "The Boulevard Hall, Dal Lake"
+    },
+    {
+      "type": "venue",
+      "place": "Srinagar",
+      "mapUrl": "https://maps.google.com/?q=Srinagar",
+      "text": "Lakeside House in Nishat, Chinar Bagh and The Boulevard Hall by Dal Lake. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Assalamu alaikum! {guest} will be at Omar and Zoya's winter wedding in Srinagar.",
+      "noMessage": "Assalamu alaikum! {guest} sends love and blessings to Omar and Zoya."
+    }
+  ]
+}

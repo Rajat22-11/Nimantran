@@ -1,0 +1,31 @@
+/** Line icons for story badges, on a 100x100 grid. Same path data as the Instagram Reel engine (engine/icons.py). */
+export const ICONS: Record<string, string> = {
+ "chai": "<path d=\"M28 34h40l-5 44H33z\"/><path d=\"M68 44q14 0 12 14t-15 10\"/><path d=\"M40 24q-4-8 2-14M52 24q-4-8 2-14\"/><path d=\"M22 86h56\"/>",
+ "coffee": "<path d=\"M22 40h32v26a12 12 0 0 1-12 12h-8a12 12 0 0 1-12-12z\"/><path d=\"M54 46q12 0 10 10t-10 8\"/><path d=\"M58 40h28v20a10 10 0 0 1-10 10h-8\"/><path d=\"M30 30q-3-6 2-12M44 30q-3-6 2-12\"/>",
+ "ring": "<circle cx=\"50\" cy=\"60\" r=\"24\"/><circle cx=\"50\" cy=\"60\" r=\"17\"/><path d=\"M38 34l12-14 12 14-12 6z\"/><path d=\"M44 27h12\"/>",
+ "plane": "<path d=\"M14 54l72-30-20 60-14-22z\"/><path d=\"M52 62l34-38\"/><path d=\"M52 62l-4 18 10-10\"/>",
+ "mountain": "<path d=\"M8 82l28-46 16 24 10-14 30 36z\"/><path d=\"M30 46l6-10 7 10\"/><circle cx=\"74\" cy=\"24\" r=\"8\"/>",
+ "book": "<path d=\"M50 28q-16-10-38-6v56q22-4 38 6q16-10 38-6V22q-22-4-38 6z\"/><path d=\"M50 28v56\"/>",
+ "music": "<path d=\"M38 72V26l40-8v46\"/><circle cx=\"30\" cy=\"72\" r=\"9\"/><circle cx=\"70\" cy=\"64\" r=\"9\"/><path d=\"M38 38l40-8\"/>",
+ "camera": "<rect x=\"14\" y=\"32\" width=\"72\" height=\"48\" rx=\"8\"/><path d=\"M36 32l6-10h16l6 10\"/><circle cx=\"50\" cy=\"56\" r=\"14\"/><circle cx=\"74\" cy=\"42\" r=\"2\"/>",
+ "heart": "<path d=\"M50 82S16 62 16 38a17 17 0 0 1 34-6 17 17 0 0 1 34 6c0 24-34 44-34 44z\"/>",
+ "home": "<path d=\"M16 48L50 20l34 28\"/><path d=\"M24 42v40h52V42\"/><path d=\"M42 82V60h16v22\"/>",
+ "chat": "<path d=\"M14 24h52v34H34l-12 12V58h-8z\"/><path d=\"M72 40h14v30h-6v10l-10-10H50v-8\"/>",
+ "umbrella": "<path d=\"M12 50a38 38 0 0 1 76 0q-6-6-13 0-6-6-12 0-7-6-13 0-6-6-12 0-7-6-13 0-6-6-13 0z\"/><path d=\"M50 50v26a8 8 0 0 1-16 0\"/><path d=\"M50 12v4\"/>",
+ "moon": "<path d=\"M62 16a34 34 0 1 0 24 48 28 28 0 0 1-24-48z\"/><path d=\"M30 26l2 6 6 2-6 2-2 6-2-6-6-2 6-2z\"/>",
+ "paw": "<ellipse cx=\"50\" cy=\"64\" rx=\"16\" ry=\"14\"/><circle cx=\"30\" cy=\"44\" r=\"7\"/><circle cx=\"42\" cy=\"30\" r=\"7\"/><circle cx=\"58\" cy=\"30\" r=\"7\"/><circle cx=\"70\" cy=\"44\" r=\"7\"/>",
+ "cake": "<rect x=\"20\" y=\"50\" width=\"60\" height=\"30\" rx=\"4\"/><path d=\"M20 62q10 8 20 0t20 0 20 0\"/><path d=\"M50 50V36\"/><path d=\"M50 22q6 6 0 12-6-6 0-12z\"/><path d=\"M14 80h72\"/>",
+ "train": "<rect x=\"24\" y=\"16\" width=\"52\" height=\"56\" rx=\"10\"/><path d=\"M24 44h52\"/><circle cx=\"38\" cy=\"58\" r=\"4\"/><circle cx=\"62\" cy=\"58\" r=\"4\"/><path d=\"M34 72l-10 14M66 72l10 14M30 82h40\"/>",
+ "scooter": "<circle cx=\"24\" cy=\"72\" r=\"10\"/><circle cx=\"76\" cy=\"72\" r=\"10\"/><path d=\"M34 72h26l12-34h10\"/><path d=\"M60 72l-6-20H30\"/><path d=\"M74 38l-4-10\"/>",
+ "laptop": "<rect x=\"22\" y=\"24\" width=\"56\" height=\"38\" rx=\"4\"/><path d=\"M12 72h76l-6 8H18z\"/><path d=\"M40 43l6 6 12-12\"/>",
+ "guitar": "<path d=\"M58 42a14 14 0 1 0-12 26 12 12 0 1 0 18-14z\"/><circle cx=\"50\" cy=\"56\" r=\"4\"/><path d=\"M60 44l22-22M78 18l6 6\"/>",
+ "star": "<path d=\"M50 14l10 24 26 2-20 16 7 26-23-14-23 14 7-26-20-16 26-2z\"/>",
+ "dance": "<circle cx=\"40\" cy=\"20\" r=\"7\"/><path d=\"M40 28l4 22-10 30M44 50l14 26M26 36l14-4 16-12M42 36l18 8\"/><circle cx=\"68\" cy=\"26\" r=\"6\"/><path d=\"M68 32v20l-6 26M68 52l8 24M56 40l12-4 10 10\"/>",
+ "baby": "<circle cx=\"50\" cy=\"38\" r=\"18\"/><path d=\"M28 86q0-28 22-28t22 28\"/><circle cx=\"44\" cy=\"36\" r=\"2\"/><circle cx=\"56\" cy=\"36\" r=\"2\"/><path d=\"M45 45q5 4 10 0\"/>",
+ "key": "<circle cx=\"32\" cy=\"50\" r=\"16\"/><path d=\"M48 50h40M76 50v12M86 50v8\"/>",
+ "flower": "<circle cx=\"50\" cy=\"40\" r=\"8\"/><circle cx=\"50\" cy=\"22\" r=\"10\"/><circle cx=\"66\" cy=\"34\" r=\"10\"/><circle cx=\"60\" cy=\"54\" r=\"10\"/><circle cx=\"40\" cy=\"54\" r=\"10\"/><circle cx=\"34\" cy=\"34\" r=\"10\"/><path d=\"M50 64v24M50 78q-12-8-18 0\"/>",
+ "sun": "<circle cx=\"50\" cy=\"50\" r=\"16\"/><path d=\"M50 14v12M50 74v12M14 50h12M74 50h12M24 24l8 8M68 68l8 8M24 76l8-8M68 32l8-8\"/>",
+ "beach": "<path d=\"M10 80q20-8 40 0t40 0\"/><path d=\"M58 80q-4-30 4-50\"/><path d=\"M62 30q-18-4-26 8M62 30q4-16 20-14M62 30q18 0 22 14M62 30q-6-14-20-14\"/><circle cx=\"24\" cy=\"30\" r=\"8\"/>",
+ "kite": "<path d=\"M50 12l26 30-26 30-26-30z\"/><path d=\"M24 42h52M50 12v60\"/><path d=\"M50 72q-8 10 0 14t-4 12\"/>"
+};
+export const ICON_NAMES = ["baby", "beach", "book", "cake", "camera", "chai", "chat", "coffee", "dance", "flower", "guitar", "heart", "home", "key", "kite", "laptop", "moon", "mountain", "music", "paw", "plane", "ring", "scooter", "star", "sun", "train", "umbrella"] as const;

@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "paithani-peacock",
+  "sample": true,
+  "order": 33,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "paithani",
+  "namesFirst": true,
+  "title": "Omkar & Sayali · Wedding invite",
+  "description": "Paithani silk and peacocks, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Pune · 7 to 9 Jan 2028",
+  "music": "/music/paithani-peacock.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "O|S"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Maharashtrian wedding"
+      ],
+      "art": "kalash"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Omkar",
+      "joiner": "&",
+      "second": "Sayali",
+      "line": "invite you to their wedding",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Ganpati pandal",
+      "text": "Same mandal, same aarti.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Sinhagad trek",
+      "text": "She reached the top first.",
+      "icon": "mountain"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Shaniwar Wada",
+      "text": "He asked on the old fort steps at dusk.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2028-01-09T12:30:00+05:30",
+      "line": "Three days of celebration, 7 to 9 January"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "The families meet",
+      "name": "Sakharpuda",
+      "when": "Friday, 7 January · 6 PM",
+      "where": "Shubh Mangal Karyalay"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Turmeric and laughter",
+      "name": "Halad",
+      "when": "Saturday, 8 January · 10 AM",
+      "where": "Family home, Kothrud"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The lagna",
+      "name": "Lagna",
+      "when": "Sunday, 9 January · 12:30 PM",
+      "where": "Shubh Mangal Karyalay, Pune"
+    },
+    {
+      "type": "venue",
+      "place": "Pune",
+      "mapUrl": "https://maps.google.com/?q=Pune",
+      "text": "The family home in Kothrud and Shubh Mangal Karyalay. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Omkar and Sayali's wedding in Pune.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Omkar and Sayali."
+    }
+  ]
+}

@@ -20,37 +20,39 @@
 .invite[data-template=pastel-lullaby] .year{-webkit-text-stroke-width:1.2px}
 .invite[data-template=pastel-lullaby][data-palette=blush]{
   --bg-page:#fde8ef;
-  --gold:#b0567e;--accent:#ff8fb1;--soft1:#ffd6e5;--soft2:#d9c8ff;--line:#9a5f8a;
-  --names-grad:linear-gradient(100deg,#b0567e 10%,#e88db0 30%,#8f6bc7 50%,#b0567e 70%,#e88db0 90%);
-  --btn-solid:linear-gradient(#f7a8c4,#d77ea6);--btn-solid-ink:#ffffff;
+  --gold:#8f3d66;--accent:#ff8fb1;--soft1:#ffd6e5;--soft2:#d9c8ff;--line:#9a5f8a;
+  --names-grad:linear-gradient(100deg,#8f3d66 10%,#b04a77 30%,#6d4aa8 50%,#8f3d66 70%,#b04a77 90%);
+  --btn-solid:linear-gradient(#b65c86,#9a4570);--btn-solid-ink:#ffffff;
   --door:#f6c6d8;--door-line:#e8a0bf;
-  --seal:radial-gradient(circle at 35% 30%,#f7a8c4,#d77ea6 60%,#b0567e);
+  --seal:radial-gradient(circle at 35% 30%,#c46a92,#a34b76 60%,#82345c);
   --rays:#ffffff40;
   --bg-gate:radial-gradient(circle at 50% 45%,#ffe3ee,#f6c6d8 70%);
   --bg-blessing:radial-gradient(circle at 50% 70%,#fff0f6,#f3d4ff 80%);
   --bg-names:linear-gradient(#c9b6f2,#f4c6dc 60%,#ffe2ec);
   --bg-story-soft:linear-gradient(160deg,#fff0f6,#e8dcff);
   --bg-date:radial-gradient(circle at 50% 40%,#fff4f8,#f6cde0 80%);
-  --cal-ink:#7a3d63;--cal-head:#d77ea6;
+  --cal-ink:#7a3d63;--cal-head:#a8487a;
   --bg-event-soft:radial-gradient(circle at 50% 35%,#fff4f8,#f3d4ff 85%);
-  --bg-venue:#fff7fa;--venue-ink:#4a3550;--venue-cap:#b0567e;--venue-head:#8f4b73;--map:#fbe3ec;--pin:#d77ea6;
+  --bg-venue:#fff7fa;--venue-ink:#4a3550;--venue-cap:#8f3d66;--venue-head:#8f4b73;--map:#fbe3ec;--pin:#d77ea6;
   --bg-rsvp:radial-gradient(circle at 50% 40%,#ffeaf2,#e6d6ff 85%);
 }
 .invite[data-template=pastel-lullaby][data-palette=mint]{
   --bg-page:#e6f7f1;
   --gold:#2f7f72;--accent:#7fc8f8;--soft1:#c8f0e0;--soft2:#cfe6ff;--line:#3f7f86;
-  --names-grad:linear-gradient(100deg,#2f7f72 10%,#6cc3b0 30%,#4d8fd6 50%,#2f7f72 70%,#6cc3b0 90%);
-  --btn-solid:linear-gradient(#8fd9c4,#4fae99);--btn-solid-ink:#ffffff;
+  --names-grad:linear-gradient(100deg,#2f7f72 10%,#2b8f7c 30%,#2f6fb4 50%,#2f7f72 70%,#2b8f7c 90%);
+  --btn-solid:linear-gradient(#3f9a86,#2f7f72);--btn-solid-ink:#ffffff;
   --door:#bfe9da;--door-line:#8fd0bd;
-  --seal:radial-gradient(circle at 35% 30%,#8fd9c4,#4fae99 60%,#2f7f72);
+  --seal:radial-gradient(circle at 35% 30%,#4fae99,#2f7f72 60%,#1f5f55);
   --rays:#ffffff40;
   --bg-gate:radial-gradient(circle at 50% 45%,#e9fbf4,#bfe9da 70%);
   --bg-blessing:radial-gradient(circle at 50% 70%,#f2fffa,#d4ecff 80%);
   --bg-names:linear-gradient(#a9d3f5,#c8f0e0 60%,#ecfff7);
   --bg-story-soft:linear-gradient(160deg,#f2fffa,#dbeeff);
   --bg-date:radial-gradient(circle at 50% 40%,#f4fffb,#c8eedf 80%);
-  --cal-ink:#2f6f66;--cal-head:#4fae99;
+  --cal-ink:#2f6f66;--cal-head:#2f7f72;
   --bg-event-soft:radial-gradient(circle at 50% 35%,#f4fffb,#d4ecff 85%);
   --bg-venue:#f5fffb;--venue-ink:#1f4a47;--venue-cap:#2f7f72;--venue-head:#2f6f66;--map:#dff5ec;--pin:#4fae99;
   --bg-rsvp:radial-gradient(circle at 50% 40%,#eafff7,#d4ecff 85%);
 }
+/* the gate's small lines sit on a soft white glow over the star-patterned doors */
+.invite[data-template=pastel-lullaby] .gatecap{background:radial-gradient(closest-side,#ffffffc0 0 55%,transparent);padding:10px 18px}
