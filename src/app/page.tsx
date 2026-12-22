@@ -4,6 +4,8 @@ import Link from "next/link";
 import { loadInvites } from "@/lib/content";
 import { fontSets } from "@/fonts";
 import { STUDIO } from "@/lib/site";
+import { reelPalette } from "@/templates/reel-styles/vars";
+import Gallery, { type Card } from "./Gallery";
 import "./home.css";
 
 /* Card look per palette, so the gallery previews each design's colours. */
@@ -15,6 +17,13 @@ const CARD: Record<string, { bg: string; seal: string }> = {
 };
 const KIND: Record<string, string> = { wedding: "Wedding", engagement: "Engagement", "baby-shower": "Baby shower", birthday: "Birthday", housewarming: "Housewarming", anniversary: "Anniversary", naming: "Naming ceremony", other: "Celebration" };
 
+/* reel-styles cards without a captured picture use the style's own colours */
+function cardLook(template: string, palette: string) {
+  const p = template === "reel-styles" ? reelPalette(palette) : undefined;
+  if (p) return { bg: `radial-gradient(circle at 50% 30%,${p.soft},${p.bg} 70%)`, seal: `radial-gradient(circle at 35% 30%,${p.accent},${p.btn} 60%)` };
+  return CARD[palette] ?? CARD.rajputana;
+}
+
 const hasCard = (slug: string) => fs.existsSync(path.join(process.cwd(), "public", "og", `${slug}-card.jpg`));
 
 export default function Home() {
@@ -22,6 +31,23 @@ export default function Home() {
     .filter((i) => i.listed && i.sample)
     .sort((a, b) => a.order - b.order || a.slug.localeCompare(b.slug));
   const first = invites[0];
+  const cards: Card[] = invites.map((i) => {
+    const names = i.scenes.find((s) => s.type === "names");
+    const gate = i.scenes[0];
+    const look = cardLook(i.template, i.palette);
+    return {
+      slug: i.slug,
+      kind: i.kind,
+      kindLabel: KIND[i.kind],
+      region: i.region,
+      label: names && names.type === "names" ? [names.first, names.second].filter(Boolean).join(" & ") : i.title,
+      tagline: i.tagline,
+      bg: look.bg,
+      seal: look.seal,
+      monogram: gate.type === "gate" ? gate.monogram : "",
+      shot: hasCard(i.slug),
+    };
+  });
   return (
     <main className={`home ${fontSets.royal}`}>
       <div className="wrap">
@@ -40,31 +66,7 @@ export default function Home() {
 
         <h2>Sample invites</h2>
         <p className="sub">Tap one to watch it full screen. All names are made up.</p>
-        <div className="grid">
-          {invites.map((i) => {
-            const c = CARD[i.palette] ?? CARD.rajputana;
-            const names = i.scenes.find((s) => s.type === "names");
-            const gate = i.scenes[0];
-            const label = names && names.type === "names" ? [names.first, names.second].filter(Boolean).join(" & ") : i.title;
-            return (
-              <Link key={i.slug} className="card" href={`/${i.slug}/`}>
-                <div className="bgx" style={{ background: c.bg }} />
-                {hasCard(i.slug) ? (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img className="shot" src={`/og/${i.slug}-card.jpg`} alt="" loading="lazy" />
-                ) : (
-                  <div className="mono" style={{ background: c.seal }}>{gate.type === "gate" ? gate.monogram : ""}</div>
-                )}
-                <div className="meta">
-                  <div className="kind">{KIND[i.kind]}</div>
-                  <div className="nm">{label}</div>
-                  <div className="tl">{i.tagline}</div>
-                  <span className="open">Open invite</span>
-                </div>
-              </Link>
-            );
-          })}
-        </div>
+        <Gallery cards={cards} />
 
         <h2>How it works</h2>
         <p className="sub">Three steps from your story to one link you can share.</p>

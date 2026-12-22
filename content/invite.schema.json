@@ -17,6 +17,15 @@
       "default": true,
       "type": "boolean"
     },
+    "region": {
+      "type": "string",
+      "enum": [
+        "North",
+        "West",
+        "South",
+        "East"
+      ]
+    },
     "order": {
       "default": 100,
       "type": "integer",

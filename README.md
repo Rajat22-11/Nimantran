@@ -57,6 +57,8 @@ npm run build
 npx openspec archive add-invite-riya-weds-arjun -y   # once the client approves
 ```
 
+The home page gallery filters samples by occasion (`kind`) and by `region` (`North`, `West`, `South` or `East`, optional). Share images are captured 8 s into the names scene, once the slower entrances have finished.
+
 Client invites: set `"sample": false` and `"listed": false` so they stay off the home page and out of search engines. Each guest gets the link with their name: `/riya-weds-arjun/?g=Mehta+family`.
 
 Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rsvp` (fields in `src/lib/schema.ts`). Templates:

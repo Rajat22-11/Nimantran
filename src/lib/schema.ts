@@ -138,6 +138,8 @@ export const invite = z
     sample: z.boolean(),
     /** false keeps the page reachable by link but hides it from the home page gallery. */
     listed: z.boolean().default(true),
+    /** Region the home page gallery filters by. */
+    region: z.enum(["North", "West", "South", "East"]).optional(),
     /** Position on the home page gallery, lowest first. */
     order: z.number().int().default(100),
     kind: z.enum(["wedding", "engagement", "baby-shower", "birthday", "housewarming", "anniversary", "naming", "other"]),

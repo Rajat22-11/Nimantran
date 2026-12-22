@@ -58,3 +58,10 @@ A story scene SHALL set either an illustration (`art`) or an icon badge (`icon`,
 #### Scenario: Story without art or icon
 - **WHEN** a story scene has neither `art` nor `icon`
 - **THEN** validation fails with "a story needs art or an icon"
+
+### Requirement: Region for the gallery
+An invite MAY set `region` to one of North, West, South or East, and the home page gallery SHALL filter samples by it. Invites without a region SHALL be listed under "All" only.
+
+#### Scenario: Unknown region
+- **WHEN** an invite sets `"region": "Central"`
+- **THEN** validation fails and lists the allowed regions

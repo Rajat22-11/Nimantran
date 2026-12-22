@@ -50,7 +50,7 @@ for (const slug of slugs.filter((s) => !only || s === only)) {
     await page.setViewport({ width: w, height: h, deviceScaleFactor: scale });
     await page.goto(`${base}/${slug}/?preview=${n}`, { waitUntil: "networkidle0" });
     await page.addStyleTag({ content: "#bars,#mute,#hint,#fx{display:none!important}" });
-    await new Promise((r) => setTimeout(r, 5200));
+    await new Promise((r) => setTimeout(r, 8000)); // entrances are slow (Reel v2 pacing): wait until the names line is in
     await page.screenshot({ path: path.join(root, "public", "og", file), type: "jpeg", quality: 84 });
   }
   console.log("captured", slug);
