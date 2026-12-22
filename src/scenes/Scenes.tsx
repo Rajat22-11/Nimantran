@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import type { Scene, SceneOf } from "@/lib/schema";
 import { Backdrop, BlessingArt, EventArt, IconBadge, MapArt, StoryArt, v } from "@/art/Art";
 
@@ -16,6 +16,23 @@ export type SceneCtx = {
 };
 
 const sub = (s: string, guest: string) => s.replaceAll("{guest}", guest);
+/** a short last word never sits alone on the last line ("Will you join us?") */
+const tieLast = (t: string) => t.replace(/ (\S{1,4})$/, "\u00a0$1");
+
+/** "Saturday, 20 November · 8:30 PM": "PM" stays with its digits, and a line too long for the screen breaks only at the dot */
+function When({ text }: { text: string }) {
+  const segs = text.replace(/(\d) (AM|PM|am|pm)\b/g, "$1\u00a0$2").split(" · ");
+  return (
+    <>
+      {segs.map((p, i) => (
+        <Fragment key={i}>
+          {i > 0 && " "}
+          <span className="seg">{p + (i < segs.length - 1 ? "\u00a0·" : "")}</span>
+        </Fragment>
+      ))}
+    </>
+  );
+}
 
 function Gate({ s, ctx }: { s: SceneOf<"gate">; ctx: SceneCtx }) {
   return (
@@ -161,7 +178,7 @@ function EventScene({ s }: { s: SceneOf<"event"> }) {
       <div className="cap a" style={v({ d: ".4s" })}>{s.eyebrow}</div>
       <h1 className="a blur" style={v({ d: ".8s", len: s.name.length })}>{s.name}</h1>
       <div className="evbox a" style={v({ d: "1.6s" })}>
-        <div className="when">{s.when}</div>
+        <div className="when"><When text={s.when} /></div>
         <div className="where">{s.where}</div>
       </div>
     </div>
@@ -189,7 +206,7 @@ function Rsvp({ s, ctx }: { s: SceneOf<"rsvp">; ctx: SceneCtx }) {
   return (
     <div className="inner">
       <div className="cap a dear" style={v({ d: ".3s" })}>{dear}</div>
-      <div className="names a blur" style={v({ d: ".8s", len: s.heading.length })}>{s.heading}</div>
+      <div className="names a blur" style={v({ d: ".8s", len: s.heading.length })}>{tieLast(s.heading)}</div>
       <div className="txt a" style={v({ d: "1.6s" })}>{s.text}</div>
       <div className="swap a" style={v({ d: "2.2s" })}>
         <div className="row ask">

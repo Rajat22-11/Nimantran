@@ -6,8 +6,12 @@
 .invite .door{flex:1;background:var(--door) var(--door-pattern);border:3px solid var(--door-line);box-shadow:inset 0 0 80px #000a;transition:transform 2.2s cubic-bezier(.6,0,.2,1)}
 .invite .door.l{transform-origin:left center;border-right-width:1.5px}.invite .door.r{transform-origin:right center;border-left-width:1.5px}
 .invite .sc-gate.open .door.l{transform:rotateY(-108deg)}.invite .sc-gate.open .door.r{transform:rotateY(108deg)}
-.invite .seal{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px;z-index:6;border:0;border-radius:50%;display:grid;place-items:center;background:var(--seal);box-shadow:0 6px 20px #000a,inset 0 -6px 12px #0006;font:700 30px var(--f-display),serif;color:var(--seal-ink);transition:transform 1s,opacity .8s;cursor:pointer;animation:pulse 2.4s ease-in-out infinite;letter-spacing:.04em}
-@keyframes pulse{50%{box-shadow:0 6px 20px #000a,0 0 0 16px color-mix(in srgb,var(--gold) 14%,transparent)}}
+.invite .seal{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px;z-index:6;border:0;border-radius:50%;display:grid;place-items:center;background:var(--seal);box-shadow:0 6px 20px #000a,inset 0 -6px 12px #0006;font:700 30px var(--f-display),serif;color:var(--seal-ink);transition:transform 1s,opacity .8s;cursor:pointer;letter-spacing:.04em}
+/* the seal's halo pulses on its own layer (opacity and scale only), so the waiting gate repaints nothing */
+.invite .seal:before{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 16px color-mix(in srgb,var(--gold) 14%,transparent);opacity:0;transform:scale(.88);animation:pulse 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{opacity:1;transform:scale(1)}}
+/* once the gate has gone, its halo and shine stop */
+.invite .sc-gate:not(.on) .seal:before,.invite .sc-gate:not(.on) .gatenames{animation:none}
 .invite .sc-gate.open .seal{transform:scale(1.6) rotate(20deg);opacity:0}
 .invite .gatecap{position:absolute;left:0;right:0;bottom:16%;z-index:6;display:grid;gap:6px;transition:opacity .6s;color:var(--gate-ink,var(--cream))}
 .invite .gatetop{position:absolute;left:0;right:0;top:14%;z-index:6;display:grid;gap:4px;transition:opacity .6s;padding:0 18px}
@@ -128,6 +132,8 @@
 .invite .sc-event .inner{gap:8px}
 .invite .evbox{display:grid;gap:4px;justify-items:center}
 .invite .sc-event .when{font:700 clamp(16px,5vw,20px) var(--f-body);letter-spacing:.04em}
+.invite .sc-event .when .seg{display:inline-block}
+.invite .sc-rsvp .names{text-wrap:balance}
 .invite .sc-event .where{font-size:17px;opacity:.9}
 .invite .sc-event h1{font-size:clamp(54px,15vw,92px)}
 .invite .sc-event[data-art=marigold]{background:radial-gradient(circle at 50% 35%,#ffd23f,#f08a00 70%,#b34a00);color:#4a1600}

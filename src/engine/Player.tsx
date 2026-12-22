@@ -71,20 +71,36 @@ export default function Player({ invite }: { invite: Invite }) {
         a.load();
       }
     };
+    /* Wait for the real font faces only. next/font adds a "<family> Fallback" face (src: local(Arial)) to each stack;
+       loading it fails where Arial is missing (most Android phones), so it is left out, as are system families. Each
+       wanted face is loaded on its own; if any fails the gate waits for the 6 s fallback switch instead of showing early. */
+    const real = new Set<string>();
+    document.fonts.forEach((f) => {
+      const fam = f.family.replace(/^["']|["']$/g, "");
+      if (!/ Fallback$/.test(fam)) real.add(fam);
+    });
     const want = new Map<string, Set<string>>();
-    stage.querySelectorAll<HTMLElement>("*").forEach((el) => {
+    root.querySelectorAll<HTMLElement>("*").forEach((el) => {
       let txt = "";
       el.childNodes.forEach((n) => n.nodeType === 3 && (txt += n.textContent));
       txt = txt.trim();
       if (!txt) return;
       const cs = getComputedStyle(el);
-      const key = `${cs.fontStyle} ${cs.fontWeight} 40px ${cs.fontFamily}`;
-      const chars = want.get(key) ?? new Set<string>();
-      for (const ch of txt) chars.add(ch);
-      want.set(key, chars);
+      for (const raw of cs.fontFamily.split(",")) {
+        const fam = raw.trim().replace(/^["']|["']$/g, "");
+        if (!real.has(fam)) continue;
+        const key = `${cs.fontStyle} ${cs.fontWeight} 40px "${fam}"`;
+        const chars = want.get(key) ?? new Set<string>();
+        for (const ch of txt) chars.add(ch);
+        want.set(key, chars);
+      }
     });
     const fonts = Promise.all(
-      [...want].map(([font, chars]) => document.fonts.load(font, [...chars].join("")).catch(() => [])),
+      [...want].map(([font, chars]) =>
+        document.fonts.load(font, [...chars].join("")).then((got) => {
+          if (got.some((f) => f.status !== "loaded")) throw new Error(font);
+        }),
+      ),
     );
     /* the gate's background and ornament (reel-styles), decoded before they are shown */
     const rs = getComputedStyle(root);
@@ -97,8 +113,12 @@ export default function Player({ invite }: { invite: Invite }) {
       }),
     );
     let fontsIn = false;
-    fonts.then(() => (fontsIn = true));
-    Promise.all([fonts, art]).then(ready);
+    /* a failed face leaves fontsIn false: the 6 s switch then shows the fallback fonts for the whole visit */
+    fonts.then(
+      () => (fontsIn = true),
+      () => {},
+    );
+    Promise.all([fonts, art]).then(ready, () => {});
     const t = window.setTimeout(() => {
       if (!fontsIn) root.dataset.fonts = "fallback";
       ready();

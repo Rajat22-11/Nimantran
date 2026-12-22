@@ -51,7 +51,7 @@ const REGION: Record<string, string> = {
 
 const KIND: Record<string, "wedding" | "engagement" | "baby-shower"> = { "baby shower": "baby-shower", engagement: "engagement", roka: "engagement" };
 
-type Art = "marigold" | "henna" | "equalizer" | "mandap" | "chandelier" | "bangles" | "thali" | "rattle" | "toast" | "bonfire" | "phulkari" | "lamp" | "dandiya" | "rings";
+type Art = "marigold" | "henna" | "equalizer" | "mandap" | "chandelier" | "bangles" | "thali" | "rattle" | "toast" | "bonfire" | "phulkari" | "lamp" | "dandiya" | "rings" | "lantern" | "crescent" | "arch" | "garland";
 /** A different eyebrow per design for the same kind of function, so the samples do not all read the same. */
 const pickFor = (id: number, lines: string[]) => lines[id % lines.length];
 /** Function name to the nearest event art, and the line shown above the name (spec: invite-content, Event and blessing art). */
@@ -59,7 +59,9 @@ function eventArt(name: string, style: string, id = 0): { art: Art; eyebrow: str
   const n = name.toLowerCase();
   const e = (art: Art, ...lines: string[]) => ({ art, eyebrow: pickFor(id, lines) });
   /* a nikah, an Anand Karaj or a Muslim wedding gets no fire mandap */
-  if (/nikah/.test(n) || (style === "chikan" && n === "wedding")) return e("chandelier", "The nikah", "Qubool hai", "The vows");
+  if (/nikah/.test(n) || (style === "chikan" && n === "wedding")) return e("arch", "Qubool hai", "Vows under the arch", "Three words, one promise");
+  /* a walima is a feast: a lantern, never toast glasses */
+  if (/walima/.test(n)) return e("lantern", "The walima feast", "Dinner with the families", "A feast in your honour");
   if (/anand karaj/.test(n)) return e("phulkari", "Four laavan, one blessing", "At the gurdwara");
   if (/haldi|halad|holud|pellikuthuru/.test(n)) return e("marigold", "The first colour", "Turmeric and laughter", "Get ready to turn yellow");
   if (/holi/.test(n)) return e("marigold", "Colours and a long lunch");
@@ -75,7 +77,7 @@ function eventArt(name: string, style: string, id = 0): { art: Art; eyebrow: str
   if (/game|gift/.test(n)) return e("rattle", "Games for the little one");
   if (/lunch/.test(n)) return e("thali", "A long lunch", "Lunch with the family");
   if (/dinner/.test(n)) return e("toast", "Dinner and stories", "A table for everyone", "Raise a glass");
-  if (/reception|walima/.test(n)) return e("chandelier", "One more toast", "An evening in your honour", "Dinner and dancing");
+  if (/reception/.test(n)) return e("chandelier", "One more toast", "An evening in your honour", "Dinner and dancing");
   if (/vows/.test(n)) return e("mandap", "As the sun goes down");
   if (/muhurtham|lagna|biye|biya|vivah/.test(n)) return e("mandap", "The wedding", "The sacred moment", "Seven steps together");
   return e("mandap", "The wedding", "The sacred moment", "Seven steps together");

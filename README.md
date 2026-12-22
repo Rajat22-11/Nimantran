@@ -67,7 +67,7 @@ Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rs
 - `pastel-lullaby` (palettes `blush`, `mint`)
 - `reel-styles`: one palette per Instagram Reel design style (`royal`, `madhubani`, `kasavu`, `kolam`, `ghats`, `papercut` and the rest, see `src/templates/reel-styles/palettes.json`). Each palette uses the Reel style's own background and ornament artwork, colours and fonts. Story scenes can show an icon badge with `"icon": "ring"` (or `chai`, `book`, `train`, ...), and names scenes use `"backdrop": "none"`.
 
-Event art: `marigold`, `henna`, `equalizer`, `mandap`, `chandelier`, `bangles`, `thali`, `rattle`, `toast`, `bonfire`, `phulkari`, `lamp`, `dandiya`, `rings`. Blessing art: `diyas`, `stars`, `kalash`, `lotus`, `toran`, `bells`, `lamp`. A single-function invite can set `"occasion": "Haldi"` to label its gallery card.
+Event art: `marigold`, `henna`, `equalizer`, `mandap`, `chandelier`, `bangles`, `thali`, `rattle`, `toast`, `bonfire`, `phulkari`, `lamp`, `dandiya`, `rings`, `lantern`, `crescent`, `arch`, `garland`. Blessing art: `diyas`, `stars`, `kalash`, `lotus`, `toran`, `bells`, `lamp`, `crescent`. A single-function invite can set `"occasion": "Haldi"` to label its gallery card.
 
 The gate waits until the invite's fonts and gate artwork have loaded (then fades in; after 6 s the invite uses fallback fonts for the whole visit, so text never changes font on screen). Fonts are subset to Latin and the Indian scripts (`python -I tools\fonts\subset.py <file.woff2>` for a new font).
 
@@ -100,7 +100,7 @@ python -I tools\reel-styles\music.py --engine D:\path\to\invites\insta --only 27
 npm run build; npm run capture; npm run build
 ```
 
-The importer picks the event art and a varied eyebrow from the function name (Haldi: marigold, Mehendi: henna, Sangeet: stage lights, Garba: dandiya, Anand Karaj: phulkari, Roka and engagement: rings, cocktails and dinner: toast, Reception: chandelier, Bonfire: bonfire, and so on), lists each real venue once, checks every weekday against its date, and sets `"namesFirst": true`. `music.py` gives every invite a different track from the Reel engine's generator: a seamless 48 s loop plus a 2 s overlap tail that the player cross-fades, 96 kbps, -16 LUFS (made by `tools/music/loop.py`, which also turns any other track into a loop: `python -I tools\music\loop.py in.mp3 public\music\x.mp3 --trim-end 3`).
+The importer picks the event art and a varied eyebrow from the function name (Haldi: marigold, Mehendi: henna, Sangeet: stage lights, Garba: dandiya, Anand Karaj: phulkari, Roka and engagement: rings, cocktails and dinner: toast, Nikah: flower arch, Walima: lantern, Reception: chandelier, Bonfire: bonfire, and so on), lists each real venue once, checks every weekday against its date, and sets `"namesFirst": true`. `music.py` gives every invite a different track from the Reel engine's generator: a seamless 48 s loop plus a 2 s overlap tail that the player cross-fades, 96 kbps, -16 LUFS (made by `tools/music/loop.py`, which also turns any other track into a loop: `python -I tools\music\loop.py in.mp3 public\music\x.mp3 --trim-end 3`).
 
 ## Deploying (free)
 

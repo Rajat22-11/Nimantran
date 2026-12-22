@@ -36,6 +36,10 @@ The home page SHALL list every sample that is listed, in the invites' `order`, e
 - **WHEN** the gallery is shown at 390x844
 - **THEN** each card shows the names once, with no text in the picture behind them
 
+#### Scenario: Chip rows on a phone
+- **WHEN** the gallery is shown at 390x844 and a row of chips is wider than the screen
+- **THEN** the row scrolls sideways and fades out at its right edge, so it is clear that more chips follow, and the last chip can be scrolled fully into view
+
 ### Requirement: How it works
 The home page SHALL explain the three steps: share your story, we make your film, send one link with each guest's name.
 

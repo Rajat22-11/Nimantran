@@ -67,7 +67,8 @@
 .invite :is(.on,.out) .draw{animation:draw calc(var(--t,2.4s) * 1.5) ease-in-out forwards;animation-delay:calc(var(--d,0s) * 1.5)}
 @keyframes draw{to{stroke-dashoffset:0}}
 .invite :is(.on,.out) .names.a.blur{animation:blurin 2.4s cubic-bezier(.4,0,.2,1) both,shine 6s linear infinite;animation-delay:calc(var(--d,0s) * 1.5),calc(var(--d,0s) * 1.5 + 2.4s)}
-@keyframes shine{to{background-position:-250% 0}}
+/* the shine sweeps for about 2 s, then rests: a resting frame repaints nothing (text clipped to a moving gradient repaints every frame) */
+@keyframes shine{0%{background-position:0 0}35%,100%{background-position:-250% 0}}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 /* light scenes (dark ink) */

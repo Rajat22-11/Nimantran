@@ -21,7 +21,7 @@ Read AGENTS.md for the Next.js version notes before changing framework code.
 - scripts/: validate, schema, new-invite, capture (share images; needs Chrome or Edge), import-reel-design (`npm run import:reel`: Reel design JSON to an invite).
 - tools/reel-styles/: export.py (artwork, subset fonts, palettes), music.py (one original seamless-loop track per Reel sample), propose_invites.py (add-invite change artifacts from a planned invite file).
 - tools/music/loop.py: any track to a seamless loop with a 2 s overlap tail at -16 LUFS (the player cross-fades two audio elements at the tail). tools/fonts/subset.py: subset a font to Latin and Indian scripts.
-- Player start-up: the stage stays hidden until fonts and gate art are ready (6 s fallback-font switch); scene time is real elapsed time.
+- Player start-up: the stage stays hidden until the real font faces (not next/font "Fallback" faces) and gate art are ready (6 s fallback-font switch); scene time is real elapsed time.
 
 ## Commands
 

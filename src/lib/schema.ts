@@ -27,8 +27,8 @@ const base = {
 };
 
 export const storyArt = z.enum(["chai", "mountains", "ring", "boat", "plane", "cradle", "booties", "heartbeat"]);
-export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle", "toast", "bonfire", "phulkari", "lamp", "dandiya", "rings"]);
-export const blessingArt = z.enum(["diyas", "stars", "kalash", "lotus", "toran", "bells", "lamp"]);
+export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle", "toast", "bonfire", "phulkari", "lamp", "dandiya", "rings", "lantern", "crescent", "arch", "garland"]);
+export const blessingArt = z.enum(["diyas", "stars", "kalash", "lotus", "toran", "bells", "lamp", "crescent"]);
 /** "none" leaves the template's own artwork as the backdrop (reel-styles). */
 export const backdrop = z.enum(["palace", "lake-palace", "clouds", "none"]);
 /** Line icons for story badges (the Instagram Reel set). */

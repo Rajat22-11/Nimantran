@@ -237,7 +237,8 @@
                   "lotus",
                   "toran",
                   "bells",
-                  "lamp"
+                  "lamp",
+                  "crescent"
                 ]
               }
             },
@@ -605,7 +606,11 @@
                   "phulkari",
                   "lamp",
                   "dandiya",
-                  "rings"
+                  "rings",
+                  "lantern",
+                  "crescent",
+                  "arch",
+                  "garland"
                 ]
               }
             },
