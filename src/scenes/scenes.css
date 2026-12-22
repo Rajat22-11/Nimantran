@@ -127,7 +127,7 @@
 /* events */
 .invite .sc-event .inner{gap:8px}
 .invite .evbox{display:grid;gap:4px;justify-items:center}
-.invite .sc-event .when{font:700 20px var(--f-body);letter-spacing:.04em}
+.invite .sc-event .when{font:700 clamp(16px,5vw,20px) var(--f-body);letter-spacing:.04em}
 .invite .sc-event .where{font-size:17px;opacity:.9}
 .invite .sc-event h1{font-size:clamp(54px,15vw,92px)}
 .invite .sc-event[data-art=marigold]{background:radial-gradient(circle at 50% 35%,#ffd23f,#f08a00 70%,#b34a00);color:#4a1600}
@@ -244,3 +244,42 @@
   .invite[data-template] .sc-rsvp .row[style]{margin-top:4px!important}
   .invite[data-template] .sc-rsvp .small{font-size:12px;margin-top:2px!important}
 }
+
+/* reply on every screen (spec: Reply fits after answering): the yes/no buttons and the thank-you take turns in the
+   same place and only the one on screen takes height; after an answer the question line has done its job */
+.invite[data-template] .sc-rsvp .swap{min-height:0}
+.invite[data-template] .sc-rsvp:not([data-said]) .thanks{display:none}
+.invite[data-template] .sc-rsvp[data-said] .ask{display:none}
+.invite[data-template] .sc-rsvp[data-said] .thanks{animation:fade .6s cubic-bezier(.45,0,.55,1) both}
+.invite[data-template] .sc-rsvp[data-said]>.inner>.txt{display:none}
+.invite[data-template] .sc-rsvp .names{font-size:clamp(34px,min(11.5vw,8.6vh),68px);min-height:0;max-width:15ch;line-height:1.08}
+.invite[data-template] .sc-rsvp .thx{font-size:clamp(30px,min(10vw,7vh),56px);line-height:1.1}
+.invite[data-template] .sc-rsvp .row[style]{margin-top:clamp(4px,1.4vh,14px)!important}
+.invite[data-template] .sc-rsvp .small{margin-top:clamp(2px,.8vh,8px)!important}
+@media (max-height:760px){
+  .invite[data-template] .sc-rsvp .cap.dear{font-size:clamp(16px,2.8vh,22px)}
+  .invite[data-template] .sc-rsvp .inner{gap:clamp(4px,1vh,10px)}
+  .invite[data-template] .sc-rsvp .txt{font-size:clamp(15px,2.6vh,20px)}
+}
+@media (max-height:760px) and (orientation:portrait){.invite[data-template] .sc-rsvp .small{font-size:12px}}
+.invite[data-template] .sc-rsvp[data-said] .thanks{margin-top:clamp(2px,1vh,10px)}
+
+/* blessing and event art added in round 2 (toast, bonfire, phulkari, lamp, dandiya, rings; kalash, lotus, toran, bells) */
+.invite .art.bless{margin-top:14px}
+.invite .kalash .leaf{transform-box:view-box;transform-origin:120px 78px}
+.invite .swing{transform-box:view-box}
+.invite :is(.on,.out) .swing{animation:sway 2.8s ease-in-out infinite alternate;animation-delay:var(--d)}
+.invite .bub{opacity:0;transform-box:fill-box}
+.invite :is(.on,.out) .bub{animation:bub 2.6s ease-in-out infinite;animation-delay:calc(var(--d) * 1.5)}
+@keyframes bub{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(-46px)}}
+.invite .spark{opacity:0;transform-box:fill-box}
+.invite :is(.on,.out) .spark{animation:spark 2.4s ease-out infinite;animation-delay:var(--d)}
+@keyframes spark{0%{opacity:0;transform:translate(0,40px)}20%{opacity:1}100%{opacity:0;transform:translate(12px,-50px)}}
+.invite .stickl,.invite .stickr{transform-box:view-box;transform-origin:130px 230px}
+.invite :is(.on,.out) .stickl{animation:clackl 1.6s 1.4s ease-in-out infinite alternate}
+.invite :is(.on,.out) .stickr{animation:clackr 1.6s 1.4s ease-in-out infinite alternate}
+@keyframes clackl{from{transform:rotate(-8deg)}to{transform:rotate(0)}}
+@keyframes clackr{from{transform:rotate(8deg)}to{transform:rotate(0)}}
+.invite .phulkari .spinslow{transform-box:view-box}
+.invite .toast .cupl,.invite .toast .cupr{transform-box:view-box}
+.invite[data-template] .sc-rsvp .small{opacity:1}

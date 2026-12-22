@@ -67,7 +67,7 @@ content/invites/{slug}.json, public/music/{slug}.mp3, public/og/{slug}*.jpg.
 
     inv_line = f' with "{bless["invocation"]}"' if bless.get("invocation") else ""
     story_lines = "; ".join(f'{s.get("year", "")} "{s["title"]}" ({s.get("icon") or s.get("art")}): "{s["text"]}"'.strip() for s in stories)
-    ev_lines = "; ".join(f'{e["name"]} ({e["when"]}, {e["where"]})' for e in events)
+    ev_lines = "; ".join(f'{e["name"]} ("{e["eyebrow"]}", {e["art"]} art; {e["when"]}, {e["where"]})' for e in events)
     spec = f"""## Purpose
 
 Sample {occasion.lower()} invite for {pair} (made-up), {city}, in the {inv["palette"]} Reel style.
@@ -75,7 +75,7 @@ Sample {occasion.lower()} invite for {pair} (made-up), {city}, in the {inv["pale
 ## ADDED Requirements
 
 ### Requirement: Opening and blessing
-The invite SHALL open on the gate with {q(pair)} above the {gate["monogram"]} seal, then play the names scene first, followed by the blessing{inv_line} and the line {q(bless["lines"][0])}.
+The invite SHALL open on the gate with {q(pair)} above the {gate["monogram"]} seal, then play the names scene first, followed by the blessing{inv_line}, the line {q(bless["lines"][0])} and the {bless.get("art", "diyas")} art.
 
 #### Scenario: Open
 - **WHEN** the guest taps the {gate["monogram"]} seal

@@ -2,8 +2,10 @@
 /**
  * Makes the share images for every invite from the built site:
  *   public/og/<slug>.jpg       1200x630 link preview (WhatsApp, Instagram, Facebook)
- *   public/og/<slug>-card.jpg  540x840 card for the home page gallery
- * Usage: npm run build && npm run capture   (then build again so the pages pick the images up)
+ *   public/og/<slug>-card.jpg  540x840 card for the home page gallery: the closed gate with its seal, no words
+ *                              (the card prints the names itself, so they are never shown twice)
+ * Usage: npm run build && npm run capture [-- <slug>] [-- --cards]   (then build again so the pages pick the images up)
+ *        --cards makes only the gallery cards.
  * Needs Chrome or Edge. Set CHROME_PATH if it is not found.
  */
 import fs from "node:fs";
@@ -38,7 +40,9 @@ await new Promise((r) => server.listen(0, r));
 const base = `http://localhost:${server.address().port}`;
 
 const slugs = fs.readdirSync(path.join(root, "content", "invites")).filter((f) => f.endsWith(".json")).map((f) => f.slice(0, -5));
-const only = process.argv[2];
+const argv = process.argv.slice(2);
+const only = argv.find((a) => !a.startsWith("--"));
+const cardsOnly = argv.includes("--cards");
 fs.mkdirSync(path.join(root, "public", "og"), { recursive: true });
 const args = (process.env.CHROME_ARGS || "").split(" ").filter(Boolean);
 const browser = await puppeteer.launch({ executablePath, headless: true, args });
@@ -46,13 +50,21 @@ const page = await browser.newPage();
 for (const slug of slugs.filter((s) => !only || s === only)) {
   const inv = JSON.parse(fs.readFileSync(path.join(root, "content", "invites", `${slug}.json`), "utf8"));
   const n = Math.max(1, inv.scenes.findIndex((s) => s.type === "names"));
-  for (const [w, h, scale, file] of [[600, 315, 2, `${slug}.jpg`], [360, 560, 1.5, `${slug}-card.jpg`]]) {
-    await page.setViewport({ width: w, height: h, deviceScaleFactor: scale });
+  /* link preview: the names scene, once the slow entrances (Reel v2 pacing) have finished */
+  if (!cardsOnly) {
+    await page.setViewport({ width: 600, height: 315, deviceScaleFactor: 2 });
     await page.goto(`${base}/${slug}/?preview=${n}`, { waitUntil: "networkidle0" });
     await page.addStyleTag({ content: "#bars,#mute,#hint,#fx{display:none!important}" });
-    await new Promise((r) => setTimeout(r, 8000)); // entrances are slow (Reel v2 pacing): wait until the names line is in
-    await page.screenshot({ path: path.join(root, "public", "og", file), type: "jpeg", quality: 84 });
+    await new Promise((r) => setTimeout(r, 8000));
+    await page.screenshot({ path: path.join(root, "public", "og", `${slug}.jpg`), type: "jpeg", quality: 84 });
   }
+  /* gallery card: the closed gate, seal and artwork only; the seal sits high, clear of the card's own label */
+  await page.setViewport({ width: 360, height: 560, deviceScaleFactor: 1.5 });
+  await page.goto(`${base}/${slug}/`, { waitUntil: "networkidle0" });
+  await page.waitForSelector(".invite[data-ready]", { timeout: 20000 });
+  await page.addStyleTag({ content: "#bars,#mute,#hint,#fx,.gatetop,.gatecap,.gatenames{display:none!important}.invite .seal{animation:none!important;top:33%!important}" });
+  await new Promise((r) => setTimeout(r, 1500));
+  await page.screenshot({ path: path.join(root, "public", "og", `${slug}-card.jpg`), type: "jpeg", quality: 84 });
   console.log("captured", slug);
 }
 await browser.close();

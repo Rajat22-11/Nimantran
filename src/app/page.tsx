@@ -38,7 +38,8 @@ export default function Home() {
     return {
       slug: i.slug,
       kind: i.kind,
-      kindLabel: KIND[i.kind],
+      kindLabel: i.occasion ?? KIND[i.kind],
+      kindGroup: KIND[i.kind],
       region: i.region,
       label: names && names.type === "names" ? [names.first, names.second].filter(Boolean).join(" & ") : i.title,
       tagline: i.tagline,

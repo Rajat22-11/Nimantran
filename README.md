@@ -52,12 +52,12 @@ npm run new:invite -- riya-weds-arjun --from vihaan-weds-kavya
 # edit content\invites\riya-weds-arjun.json (VS Code autocompletes fields from content\invite.schema.json)
 npm run validate
 npm run dev       # check http://localhost:3000/riya-weds-arjun/ , add ?preview=3 to hold scene 3
-npm run capture   # after npm run build: share images for WhatsApp previews (needs Chrome or Edge)
+npm run capture   # after npm run build: share images for WhatsApp previews (needs Chrome or Edge); -- --cards for gallery cards only
 npm run build
 npx openspec archive add-invite-riya-weds-arjun -y   # once the client approves
 ```
 
-The home page gallery filters samples by occasion (`kind`) and by `region` (`North`, `West`, `South` or `East`, optional). Share images are captured 8 s into the names scene, once the slower entrances have finished.
+The home page gallery filters samples by occasion (`kind`) and by `region` (`North`, `West`, `South` or `East`, optional); chips that would show nothing are greyed out. Link previews are captured 8 s into the names scene; gallery cards are the closed gate (artwork and seal, no words), so the card prints the names only once.
 
 Client invites: set `"sample": false` and `"listed": false` so they stay off the home page and out of search engines. Each guest gets the link with their name: `/riya-weds-arjun/?g=Mehta+family`.
 
@@ -66,6 +66,10 @@ Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rs
 - `royal-cinematic` (palettes `rajputana`, `lake`)
 - `pastel-lullaby` (palettes `blush`, `mint`)
 - `reel-styles`: one palette per Instagram Reel design style (`royal`, `madhubani`, `kasavu`, `kolam`, `ghats`, `papercut` and the rest, see `src/templates/reel-styles/palettes.json`). Each palette uses the Reel style's own background and ornament artwork, colours and fonts. Story scenes can show an icon badge with `"icon": "ring"` (or `chai`, `book`, `train`, ...), and names scenes use `"backdrop": "none"`.
+
+Event art: `marigold`, `henna`, `equalizer`, `mandap`, `chandelier`, `bangles`, `thali`, `rattle`, `toast`, `bonfire`, `phulkari`, `lamp`, `dandiya`, `rings`. Blessing art: `diyas`, `stars`, `kalash`, `lotus`, `toran`, `bells`, `lamp`. A single-function invite can set `"occasion": "Haldi"` to label its gallery card.
+
+The gate waits until the invite's fonts and gate artwork have loaded (then fades in; after 6 s the invite uses fallback fonts for the whole visit, so text never changes font on screen). Fonts are subset to Latin and the Indian scripts (`python -I tools\fonts\subset.py <file.woff2>` for a new font).
 
 Every invite plays slowly and in layers, like the 24 s Reels: the background drifts, the ornament floats, soft lights drift in front and one light sweep passes per scene. Set `"namesFirst": true` to play the names straight after the gate.
 
@@ -80,7 +84,7 @@ python -I tools\reel-styles\export.py --engine D:\path\to\invites\insta --only k
 npm run build
 ```
 
-It writes `public\styles\<style>\` (portrait and landscape background and ornament images), `src\fonts\reel\`, `src\fonts-reel.ts` and `src\templates\reel-styles\palettes.json`. Text and button colours are chosen for contrast automatically.
+It writes `public\styles\<style>\` (portrait and landscape background and ornament images, without any words baked into the Reel artwork), `src\fonts\reel\` (subset fonts), `src\fonts-reel.ts` and `src\templates\reel-styles\palettes.json` (with each names font's measured letter width, used to fit names on one line). Text and button colours are chosen for contrast automatically (button fills are shaded until their text reads at 4.5:1).
 
 ## A sample invite from a Reel design
 
@@ -96,7 +100,7 @@ python -I tools\reel-styles\music.py --engine D:\path\to\invites\insta --only 27
 npm run build; npm run capture; npm run build
 ```
 
-The importer picks the event art from the function name (Haldi: marigold, Mehendi: henna, Sangeet: stage lights, Nikah and Walima: chandelier, and so on), checks every weekday against its date, and sets `"namesFirst": true`. `music.py` gives every invite a different track from the Reel engine's generator (48 s loop, 96 kbps, -16 LUFS).
+The importer picks the event art and a varied eyebrow from the function name (Haldi: marigold, Mehendi: henna, Sangeet: stage lights, Garba: dandiya, Anand Karaj: phulkari, Roka and engagement: rings, cocktails and dinner: toast, Reception: chandelier, Bonfire: bonfire, and so on), lists each real venue once, checks every weekday against its date, and sets `"namesFirst": true`. `music.py` gives every invite a different track from the Reel engine's generator: a seamless 48 s loop plus a 2 s overlap tail that the player cross-fades, 96 kbps, -16 LUFS (made by `tools/music/loop.py`, which also turns any other track into a loop: `python -I tools\music\loop.py in.mp3 public\music\x.mp3 --trim-end 3`).
 
 ## Deploying (free)
 

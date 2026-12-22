@@ -3,8 +3,9 @@
 
     python -I tools/reel-styles/music.py --engine <path to invites/insta> [--only 27,28] [--jobs 4]
 
-For each design NN-*.json it writes public/music/<invite slug>.mp3: a 48 s loop from the Reel engine's own
-generator (engine/score.py), 96 kbps mp3 with a fade-out, loudness-normalised to -16 LUFS. Needs ffmpeg on PATH.
+For each design NN-*.json it writes public/music/<invite slug>.mp3: a seamless 48 s loop from the Reel engine's own
+generator (engine/score.py), rendered 4 s longer and cross-faded into its own start by tools/music/loop.py, plus the
+2 s overlap tail the player cross-fades at the loop point; 96 kbps mp3 at -16 LUFS. Needs ffmpeg on PATH and numpy.
 Designs 1 to 16 use their own score spec (design 1 the engine's Bollywood generator). Designs 17 to 41 all name
 score:chinar in their files, so each gets its own spec here: a fitting base spec with a new seed, key (sa), tempo
 and lead instrument, so no two invites share a track.
@@ -13,13 +14,15 @@ import argparse
 import copy
 import json
 import pathlib
-import subprocess
 import sys
 import tempfile
 from concurrent.futures import ProcessPoolExecutor
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
-SECONDS = 48.0
+SECONDS = 48.0  # loop body
+XFADE = 4.0  # rendered past the body and cross-faded into its start
+sys.path.insert(0, str(REPO / "tools" / "music"))
+from loop import make_loop  # noqa: E402
 
 # style -> (base score spec, lead instrument) for the designs that share score:chinar in their files
 BASES = {
@@ -64,12 +67,10 @@ def make_one(args):
     with tempfile.TemporaryDirectory() as td:
         wav = pathlib.Path(td) / "a.wav"
         if d.get("music") == "bollywood":
-            bolly.make(str(wav), SECONDS, seed=d.get("music_seed", d.get("seed", 1)))
+            bolly.make(str(wav), SECONDS + XFADE, seed=d.get("music_seed", d.get("seed", 1)))
         else:
-            score.make(str(wav), SECONDS, spec_for(d, score))
-        af = f"afade=t=in:d=0.4,afade=t=out:st={SECONDS - 3.5}:d=3.5,loudnorm=I=-16:TP=-1.5:LRA=11"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(wav), "-af", af, "-ar", "44100", "-ac", "2",
-                        "-c:a", "libmp3lame", "-b:a", "96k", str(out)], check=True)
+            score.make(str(wav), SECONDS + XFADE, spec_for(d, score))
+        make_loop(wav, out, xfade=XFADE)
     return out.name
 
 

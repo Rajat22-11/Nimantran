@@ -189,7 +189,7 @@ function Rsvp({ s, ctx }: { s: SceneOf<"rsvp">; ctx: SceneCtx }) {
   return (
     <div className="inner">
       <div className="cap a dear" style={v({ d: ".3s" })}>{dear}</div>
-      <div className="names a blur" style={v({ d: ".8s" })}>{s.heading}</div>
+      <div className="names a blur" style={v({ d: ".8s", len: s.heading.length })}>{s.heading}</div>
       <div className="txt a" style={v({ d: "1.6s" })}>{s.text}</div>
       <div className="swap a" style={v({ d: "2.2s" })}>
         <div className="row ask">

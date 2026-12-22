@@ -7,7 +7,7 @@ How an invite plays full screen on a phone or laptop: the opening gate, scene ti
 ## Requirements
 
 ### Requirement: Opening gate
-The invite SHALL open on a gate scene showing the guest line, the couple's names (or the honouree's name) from the names scene, a seal with the monogram and a prompt to tap, so the first screen is never empty. Nothing else SHALL play until the guest taps the seal or presses Enter or Space.
+The invite SHALL open on a gate scene showing the guest line, the couple's names (or the honouree's name) from the names scene, a seal with the monogram and a prompt to tap, so the first screen is never empty. Nothing else SHALL play until the guest taps the seal or presses Enter or Space; any other key before opening SHALL do nothing.
 
 #### Scenario: Guest opens the invite
 - **WHEN** the guest taps the seal
@@ -16,6 +16,10 @@ The invite SHALL open on a gate scene showing the guest line, the couple's names
 #### Scenario: Names on the first screen
 - **WHEN** `/vihaan-weds-kavya/` is opened and nothing has been tapped yet
 - **THEN** the gate shows "Vihaan & Kavya" above the seal, and nothing on the gate overlaps at 320x568, 390x844, 740x340 and 1280x720
+
+#### Scenario: Arrow key on the gate
+- **WHEN** the guest presses ArrowRight before opening the invite
+- **THEN** the gate stays on screen, closed, and no music or timer starts
 
 ### Requirement: Timed scenes with progress
 After the gate, each scene SHALL play for its duration (from the invite, or the default for its type) and then move to the next, with one progress bar per scene at the top of the screen. A scene with duration 0 SHALL wait for the guest. Default durations SHALL leave each scene still for at least two seconds after its last entrance animation ends: blessing 9 s, names 11 s, story 9.5 s, date 10 s, event 9 s, venue 9.5 s. Scene changes SHALL cross-fade by default.
@@ -40,11 +44,15 @@ The guest SHALL be able to tap the right part of the screen or swipe left to go 
 - **THEN** the scene timer stops until they let go, and a hold longer than 350 ms does not change the scene
 
 ### Requirement: Music control
-When the invite has music, a mute button SHALL be shown after opening, and music SHALL loop, pause when the tab is hidden and resume when it comes back.
+When the invite has music, a mute button SHALL be shown after opening, and music SHALL pause when the tab is hidden and resume when it comes back. Music SHALL loop without a gap or a dip in volume: each track SHALL be a seamless loop with a 2 second overlap tail, which the player cross-fades into the start of the next pass. Tracks SHALL be normalised to about -16 LUFS.
 
 #### Scenario: Mute
 - **WHEN** the guest taps the mute button
 - **THEN** the music is muted and the button shows that it can be turned back on
+
+#### Scenario: Loop point
+- **WHEN** a track reaches the end of its loop while an invite plays
+- **THEN** the music carries on at the same volume, with no silence or fade
 
 ### Requirement: Guest name from the link
 The invite SHALL greet the guest by the name in the link's `g` parameter (or the part after `#`, with hyphens as spaces) on the gate and the reply scene, and SHALL fall back to the invite's default wording when no name is given. Angle brackets SHALL be removed and the name cut to 60 characters.
@@ -68,11 +76,11 @@ Opening an invite with `?preview=N` SHALL skip the gate and hold scene N (counte
 - **THEN** the names scene plays its animation and stays on screen with no light band across it
 
 ### Requirement: Screens and motion settings
-Every scene SHALL fit without scrolling on portrait phones from 320x568 and on phones held sideways from 740x340, SHALL keep text clear of art on laptop screens, and SHALL shorten animations to near zero when the device asks for reduced motion. With reduced motion the background drift, ornament float, bokeh and light sweep SHALL not move or show.
+Every scene SHALL fit without scrolling on portrait phones from 320x568 and on phones held sideways from 740x340, and SHALL keep text clear of art on laptop screens.
 
 #### Scenario: Laptop
 - **WHEN** an invite is opened at 1280x720
-- **THEN** the names stay above the skyline and no text is cut off
+- **THEN** the names stay above the skyline, no text is cut off, and the reply scene's text stays inside the artwork's frame
 
 #### Scenario: Phone held sideways
 - **WHEN** the reply scene is shown at 750x342
@@ -94,7 +102,7 @@ Entrance animations of scene text SHALL run about 1.5 times slower than before (
 - **THEN** the second name finishes appearing about 6 seconds in and the scene then holds still until it leaves
 
 ### Requirement: Cinematic depth and light
-Every scene SHALL be drawn in layers that move at different speeds: the background drifts like a slow camera move (scale from 1.09 to 1.0 with a slight vertical drift, eased, over the scene), an ornament layer (when the template has one) floats on its own slower curve, the scene content pushes in by 2% over the scene, and a layer of soft out-of-focus light drifts in front of the scene faster than the rest. One slow warm light band SHALL sweep across each scene once, and a soft vignette SHALL darken the screen edges. These layers SHALL not take taps and SHALL stay smooth on mid-range phones (no per-frame scripting, no blur filters on moving layers).
+Every scene SHALL be drawn in layers that move at different speeds: the background drifts like a slow camera move (scale from 1.09 to 1.0 with a slight vertical drift, eased), an ornament layer (when the template has one) floats on its own slower curve, the content pushes in by 2%, and soft out-of-focus light drifts in front faster than the rest. One slow warm light band SHALL sweep across each scene once, and a soft vignette SHALL darken the screen edges.
 
 #### Scenario: A scene plays
 - **WHEN** any timed scene is on screen
@@ -110,3 +118,38 @@ An invite with `namesFirst` set SHALL play its names scene straight after the ga
 #### Scenario: Names-first sample
 - **WHEN** a guest opens an invite with `"namesFirst": true` whose file lists gate, blessing, names
 - **THEN** the names scene plays first after the gate and the blessing second
+
+### Requirement: Fonts and artwork ready before the gate
+The gate SHALL stay hidden behind the invite's background colour until the fonts the invite uses and the gate artwork have loaded, and SHALL then fade in. If the fonts are not loaded within 6 seconds, the invite SHALL use its fallback fonts for the rest of the visit, so no text ever changes font after it appears.
+
+#### Scenario: Slow connection
+- **WHEN** `/rajputana-royal/` is opened on a 1.6 Mbps connection with 300 ms latency
+- **THEN** the gate names, guest line and artwork appear together, in the palette's fonts, and do not change font afterwards
+
+### Requirement: Scene time is real time
+Scene durations SHALL be measured in real elapsed time, so a slow device plays each scene for the same time as a fast one. Only time while the tab is hidden SHALL not count.
+
+#### Scenario: Slow phone
+- **WHEN** an invite plays on a phone that draws only 20 frames a second
+- **THEN** each scene still lasts its duration, within a second, and a full wedding still reaches the reply in about 90 to 120 seconds
+
+### Requirement: Reply fits after answering
+After the guest answers the reply, the thank-you line, the WhatsApp button, "Watch again" and the closing line SHALL be fully on screen at every size from 320x568 portrait and 740x340 sideways up to 1280x720.
+
+#### Scenario: Answer on a small phone
+- **WHEN** a guest taps the yes button on `/tanjore-gold/` at 360x640
+- **THEN** the thank-you line, "Tell us on WhatsApp", "Watch again" and the sample line are all fully on screen
+
+### Requirement: Reduced motion
+When the device asks for reduced motion, animations SHALL shorten to near zero, the background drift, ornament float, bokeh, light sweep and particle effects SHALL not move or show, and text SHALL appear as soon as its scene starts, without its entrance delay.
+
+#### Scenario: Text without delay
+- **WHEN** the device asks for reduced motion and a scene starts
+- **THEN** no particles show and the scene's text is shown at once
+
+### Requirement: Light layers stay smooth
+The depth and light layers SHALL not take taps and SHALL stay smooth on mid-range phones: no per-frame scripting and no blur filters on moving layers, and the soft lights SHALL not animate until they are shown.
+
+#### Scenario: Gate before opening
+- **WHEN** the gate is on screen and nothing has been tapped
+- **THEN** the soft-light layer is hidden and its lights are not animating

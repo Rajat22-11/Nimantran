@@ -8,8 +8,8 @@ const DUR: Record<Scene["type"], number> = { gate: 0, blessing: 9000, names: 110
 /** Per-template default particle effect for each scene type. A scene's own "fx" wins. */
 type FxDefaults = { byType: Partial<Record<Scene["type"], string>>; event: Record<string, string> };
 const FX: Record<string, FxDefaults> = {
-  "royal-cinematic": { byType: { blessing: "sparkle", names: "fireworks", story: "none", date: "petals-rose", venue: "none", rsvp: "lanterns" }, event: { marigold: "petals", henna: "sparkle", equalizer: "confetti", mandap: "petals-rose", chandelier: "sparkle" } },
-  "pastel-lullaby": { byType: { blessing: "stars", names: "stars", story: "bubbles", date: "petals-pastel", venue: "none", rsvp: "bubbles" }, event: { bangles: "petals-pastel", thali: "sparkle", rattle: "bubbles" } },
+  "royal-cinematic": { byType: { blessing: "sparkle", names: "fireworks", story: "none", date: "petals-rose", venue: "none", rsvp: "lanterns" }, event: { marigold: "petals", henna: "sparkle", equalizer: "confetti", mandap: "petals-rose", chandelier: "sparkle", toast: "sparkle", bonfire: "sparkle", phulkari: "petals", lamp: "sparkle", dandiya: "confetti", rings: "sparkle" } },
+  "pastel-lullaby": { byType: { blessing: "stars", names: "stars", story: "bubbles", date: "petals-pastel", venue: "none", rsvp: "bubbles" }, event: { bangles: "petals-pastel", thali: "sparkle", rattle: "bubbles", rings: "petals-pastel", toast: "bubbles" } },
 };
 
 export function sceneDefaults(template: string, s: Scene): D {

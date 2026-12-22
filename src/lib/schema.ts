@@ -27,7 +27,8 @@ const base = {
 };
 
 export const storyArt = z.enum(["chai", "mountains", "ring", "boat", "plane", "cradle", "booties", "heartbeat"]);
-export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle"]);
+export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle", "toast", "bonfire", "phulkari", "lamp", "dandiya", "rings"]);
+export const blessingArt = z.enum(["diyas", "stars", "kalash", "lotus", "toran", "bells", "lamp"]);
 /** "none" leaves the template's own artwork as the backdrop (reel-styles). */
 export const backdrop = z.enum(["palace", "lake-palace", "clouds", "none"]);
 /** Line icons for story badges (the Instagram Reel set). */
@@ -48,7 +49,7 @@ const blessing = z.object({
   ...base,
   invocation: z.string().optional(),
   lines: z.array(z.string()).min(1).max(3),
-  art: z.enum(["diyas", "stars"]).default("diyas"),
+  art: blessingArt.default("diyas"),
 });
 
 const names = z.object({
@@ -143,6 +144,8 @@ export const invite = z
     /** Position on the home page gallery, lowest first. */
     order: z.number().int().default(100),
     kind: z.enum(["wedding", "engagement", "baby-shower", "birthday", "housewarming", "anniversary", "naming", "other"]),
+    /** The function this invite is for when it is one part of a wedding (e.g. "Haldi", "Sangeet"): shown on the gallery card instead of the occasion. */
+    occasion: z.string().max(24).optional(),
     template: z.string(),
     palette: z.string(),
     lang: z.string().default("en"),

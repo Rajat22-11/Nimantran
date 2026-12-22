@@ -30,9 +30,10 @@ export default function Player({ invite }: { invite: Invite }) {
   const guest = useSyncExternalStore(noSubscribe, readGuest, () => null);
   const [answered, setAnswered] = useState<"yes" | "no" | null>(null);
   const [muted, setMuted] = useState(false);
-  const api = useRef<{ show: (i: number, back?: boolean) => void; setFx: (k: FxKind) => void } | null>(null);
+  const api = useRef<{ show: (i: number, back?: boolean) => void; setFx: (k: FxKind) => void; mute: () => boolean; restart: () => void } | null>(null);
   const stageRef = useRef<HTMLDivElement>(null);
   const audioRef = useRef<HTMLAudioElement>(null);
+  const audio2Ref = useRef<HTMLAudioElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
   const scenes = useMemo(
@@ -53,8 +54,60 @@ export default function Player({ invite }: { invite: Invite }) {
   const names = invite.scenes.find((s) => s.type === "names");
   const gateNames = names && names.type === "names" ? { first: names.first, joiner: names.joiner, second: names.second } : null;
 
+  /* Fonts and gate artwork first (spec: Fonts and artwork ready before the gate): the stage stays hidden behind the
+     background colour until every font the invite's text uses is loaded and the gate images are decoded. After 6 s the
+     invite switches to its fallback fonts for the whole visit, so text never changes font once it is on screen. */
   useEffect(() => {
-    const stage = stageRef.current!, music = audioRef.current, cv = canvasRef.current!;
+    const stage = stageRef.current!, root = stage.closest<HTMLElement>(".invite") ?? document.documentElement;
+    let done = false;
+    const ready = () => {
+      if (done) return;
+      done = true;
+      root.dataset.ready = "";
+      /* music downloads only once the gate is ready, so it never competes with the fonts and artwork */
+      const a = audioRef.current;
+      if (a && a.preload === "none") {
+        a.preload = "auto";
+        a.load();
+      }
+    };
+    const want = new Map<string, Set<string>>();
+    stage.querySelectorAll<HTMLElement>("*").forEach((el) => {
+      let txt = "";
+      el.childNodes.forEach((n) => n.nodeType === 3 && (txt += n.textContent));
+      txt = txt.trim();
+      if (!txt) return;
+      const cs = getComputedStyle(el);
+      const key = `${cs.fontStyle} ${cs.fontWeight} 40px ${cs.fontFamily}`;
+      const chars = want.get(key) ?? new Set<string>();
+      for (const ch of txt) chars.add(ch);
+      want.set(key, chars);
+    });
+    const fonts = Promise.all(
+      [...want].map(([font, chars]) => document.fonts.load(font, [...chars].join("")).catch(() => [])),
+    );
+    /* the gate's background and ornament (reel-styles), decoded before they are shown */
+    const rs = getComputedStyle(root);
+    const urls = ["--rs-bg", "--orn"].map((k) => /url\(["']?([^"')]+)/.exec(rs.getPropertyValue(k))?.[1]).filter(Boolean) as string[];
+    const art = Promise.all(
+      urls.map((u) => {
+        const im = new Image();
+        im.src = u;
+        return im.decode().catch(() => {});
+      }),
+    );
+    let fontsIn = false;
+    fonts.then(() => (fontsIn = true));
+    Promise.all([fonts, art]).then(ready);
+    const t = window.setTimeout(() => {
+      if (!fontsIn) root.dataset.fonts = "fallback";
+      ready();
+    }, 6000);
+    return () => clearTimeout(t);
+  }, []);
+
+  useEffect(() => {
+    const stage = stageRef.current!, music = audioRef.current, music2 = audio2Ref.current, cv = canvasRef.current!;
     const els = [...stage.querySelectorAll<HTMLElement>(":scope > .scene")];
     const fills = [...document.querySelectorAll<HTMLElement>("#bars b")];
     const bars = document.getElementById("bars")!, hint = document.getElementById("hint")!, muteBtn = document.getElementById("mute")!;
@@ -86,11 +139,72 @@ export default function Player({ invite }: { invite: Invite }) {
       const p = pos + d;
       if (p >= 1 && p < seq.length) show(seq[p], d < 0);
     };
-    api.current = { show: (p: number) => show(seq[p]), setFx: (k) => fx.set(k) };
+    api.current = {
+      show: (p: number) => show(seq[p]),
+      setFx: (k) => fx.set(k),
+      /* mute or unmute both elements; returns the new muted state */
+      mute: () => {
+        const m = !(act?.muted ?? false);
+        [music, music2].forEach((a) => a && (a.muted = m));
+        return m;
+      },
+      restart: () => {
+        if (!act) return;
+        fadeAt = 0;
+        idle?.pause();
+        try {
+          act.volume = VOL;
+          act.currentTime = 0;
+        } catch {}
+      },
+    };
 
+    /* Seamless music (spec: Music control): each track is a loop body plus a 2 s tail that repeats the body's start.
+       When the playing element reaches the tail, the other element starts at the same point of the body and the two
+       cross-fade over 1 s. Where volume is fixed (iOS) the switch is a cut, on identical audio. */
+    const TAIL = 2, VOL = 0.85;
+    let act = music, idle = music2, fadeAt = 0;
+    const canVol = (() => {
+      if (!music) return false;
+      music.volume = 0.5;
+      const ok = music.volume === 0.5;
+      music.volume = VOL;
+      return ok;
+    })();
+    function tickMusic(now: number) {
+      if (!act || !idle || !started || act.paused) return;
+      const body = act.duration - TAIL;
+      if (!fadeAt && body > 4 && act.currentTime >= body) {
+        idle.currentTime = Math.max(0, act.currentTime - body);
+        idle.muted = act.muted;
+        idle.volume = canVol ? 0 : VOL;
+        idle.play().catch(() => {});
+        fadeAt = now;
+        if (!canVol) {
+          act.pause();
+          [act, idle] = [idle, act];
+          fadeAt = 0;
+        }
+      }
+      if (fadeAt) {
+        const k = Math.min(1, (now - fadeAt) / 1000);
+        act.volume = VOL * Math.cos((k * Math.PI) / 2);
+        idle.volume = VOL * Math.sin((k * Math.PI) / 2);
+        if (k >= 1) {
+          act.pause();
+          act.volume = VOL;
+          [act, idle] = [idle, act];
+          fadeAt = 0;
+        }
+      }
+    }
+
+    /* real elapsed time (spec: Scene time is real time): every frame counts in full, however slow the device;
+       only time with the tab hidden is left out (onVis resets the clock when the tab comes back) */
     function loop(now: number) {
-      const dt = Math.min(64, now - (last || now));
+      const dt = now - (last || now);
       last = now;
+      tickMusic(now);
       if (started && !held) {
         const dur = scenes[cur].dur;
         if (dur) {
@@ -99,7 +213,7 @@ export default function Player({ invite }: { invite: Invite }) {
           if (t >= dur) step(1);
         }
       }
-      fx.draw(dt, started);
+      fx.draw(Math.min(64, dt), started);
       raf = requestAnimationFrame(loop);
     }
 
@@ -112,11 +226,20 @@ export default function Player({ invite }: { invite: Invite }) {
       } catch {}
       if (music) {
         try {
-          music.volume = 0.85;
+          music.volume = VOL;
           music.play()?.catch(() => {});
         } catch {}
       }
       els[0].classList.add("open");
+      /* the second element (for the seamless loop) loads once the first is playing */
+      timers.push(
+        window.setTimeout(() => {
+          if (music2 && music2.preload === "none") {
+            music2.preload = "auto";
+            music2.load();
+          }
+        }, 6000),
+      );
       muteBtn.style.display = music ? "block" : "none";
       bokeh.classList.add("show");
       fx.set("sparkle");
@@ -159,21 +282,41 @@ export default function Player({ invite }: { invite: Invite }) {
       downAt = 0;
     };
     const onKey = (e: KeyboardEvent) => {
-      if (!started && (e.key === "Enter" || e.key === " ")) return open();
+      /* before opening, only Enter and Space do anything: they open the invite */
+      if (!started) {
+        if ((e.key === "Enter" || e.key === " ") && stage.closest("[data-ready]")) {
+          e.preventDefault();
+          open();
+        }
+        return;
+      }
       if (e.key === "ArrowRight") step(1);
       if (e.key === "ArrowLeft") step(-1);
     };
     const onResize = () => fx.size();
-    const onEnded = () => {
-      if (!music) return;
-      music.currentTime = 0;
-      music.play().catch(() => {});
+    /* safety net if a frame was missed at the loop point: carry on in the other element just after the tail */
+    const onEnded = (e: Event) => {
+      if (!act || !idle || e.target !== act) return;
+      fadeAt = 0;
+      idle.currentTime = TAIL;
+      idle.volume = VOL;
+      idle.muted = act.muted;
+      idle.play().catch(() => {});
+      [act, idle] = [idle, act];
     };
     /* pause music when the tab is hidden, resume when it comes back */
     const onVis = () => {
-      if (!music || !started) return;
-      if (document.hidden) music.pause();
-      else if (!music.muted) music.play().catch(() => {});
+      if (!document.hidden) last = 0;
+      if (!act || !started) return;
+      if (document.hidden) {
+        act.pause();
+        idle?.pause();
+        if (fadeAt) {
+          [act, idle] = [idle ?? act, act];
+          act.volume = VOL;
+          fadeAt = 0;
+        }
+      } else if (!act.muted) act.play().catch(() => {});
     };
 
     addEventListener("pointerdown", onDown);
@@ -183,6 +326,7 @@ export default function Player({ invite }: { invite: Invite }) {
     addEventListener("resize", onResize);
     document.addEventListener("visibilitychange", onVis);
     music?.addEventListener("ended", onEnded);
+    music2?.addEventListener("ended", onEnded);
     raf = requestAnimationFrame(loop);
 
     /* ?preview=N opens straight on scene N of the file and holds it there, settled (for reviews, screenshots and share images). */
@@ -210,6 +354,7 @@ export default function Player({ invite }: { invite: Invite }) {
       removeEventListener("resize", onResize);
       document.removeEventListener("visibilitychange", onVis);
       music?.removeEventListener("ended", onEnded);
+      music2?.removeEventListener("ended", onEnded);
     };
   }, [scenes, seq]);
 
@@ -225,11 +370,7 @@ export default function Player({ invite }: { invite: Invite }) {
   const onReplay = useCallback(() => {
     setAnswered(null);
     api.current?.show(1);
-    if (audioRef.current) {
-      try {
-        audioRef.current.currentTime = 0;
-      } catch {}
-    }
+    api.current?.restart();
   }, []);
 
   const ctx: SceneCtx = { guest, onAnswer, onReplay, sample: invite.sample, answered, waHref, names: gateNames };
@@ -275,17 +416,19 @@ export default function Player({ invite }: { invite: Invite }) {
           aria-label={muted ? "Play music" : "Mute music"}
           onClick={(e) => {
             e.stopPropagation();
-            const a = audioRef.current;
-            if (!a) return;
-            a.muted = !a.muted;
-            setMuted(a.muted);
+            setMuted(api.current?.mute() ?? false);
           }}
         >
           {muted ? "✕" : "♪"}
         </button>
       )}
       <div id="hint">Tap to go ahead · hold to pause</div>
-      {invite.music && <audio ref={audioRef} src={invite.music} preload="auto" />}
+      {invite.music && (
+        <>
+          <audio ref={audioRef} src={invite.music} preload="none" />
+          <audio ref={audio2Ref} src={invite.music} preload="none" />
+        </>
+      )}
     </>
   );
 }

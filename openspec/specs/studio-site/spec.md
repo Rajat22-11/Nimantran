@@ -14,7 +14,7 @@ The site root SHALL introduce Nimantran Studio, link to the Instagram account ni
 - **THEN** they see the studio name, the line "Your wedding invite, but a movie", a "Watch a sample" button and a "DM us on Instagram" button
 
 ### Requirement: Sample gallery
-The home page SHALL list every invite that is a sample and listed, in the invites' `order`, each as a card with its occasion, names, place and dates and a picture of its names scene when one has been captured (otherwise the palette's colours and the monogram). Client invites SHALL NOT appear. Above the cards the page SHALL offer filter chips for each occasion and each region that has samples, plus "All"; choosing chips SHALL show only the matching samples and say how many are shown. Card pictures SHALL load only as they come near the screen.
+The home page SHALL list every sample that is listed, in the invites' `order`, each as a card with its occasion (or its `occasion` label), names, place and dates over a picture of its closed gate with no words (or the palette's colours and monogram). Client invites SHALL NOT appear. Filter chips for each occasion and region that has samples, plus "All", SHALL narrow the list and say how many are shown. Card pictures SHALL load only as they come near the screen.
 
 #### Scenario: Hidden client invite
 - **WHEN** a client invite with `"sample": false` is built
@@ -32,6 +32,10 @@ The home page SHALL list every invite that is a sample and listed, in the invite
 - **WHEN** a visitor taps "Watch a sample"
 - **THEN** the sample with the lowest order opens
 
+#### Scenario: Names once
+- **WHEN** the gallery is shown at 390x844
+- **THEN** each card shows the names once, with no text in the picture behind them
+
 ### Requirement: How it works
 The home page SHALL explain the three steps: share your story, we make your film, send one link with each guest's name.
 
@@ -45,3 +49,10 @@ A link to an invite that does not exist SHALL show a page saying the invite coul
 #### Scenario: Wrong slug
 - **WHEN** someone opens `/no-such-couple/`
 - **THEN** they see "This invite could not be found"
+
+### Requirement: No empty filter choice
+A filter chip that would leave no samples with the other row's choice SHALL be greyed out and not selectable, and an empty list SHALL say so and offer to show all samples.
+
+#### Scenario: No empty grid
+- **WHEN** a visitor taps "Engagements"
+- **THEN** every region chip with no engagement sample is greyed out and cannot be picked

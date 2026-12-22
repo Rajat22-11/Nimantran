@@ -45,6 +45,10 @@
         "other"
       ]
     },
+    "occasion": {
+      "type": "string",
+      "maxLength": 24
+    },
     "template": {
       "type": "string"
     },
@@ -228,7 +232,12 @@
                 "type": "string",
                 "enum": [
                   "diyas",
-                  "stars"
+                  "stars",
+                  "kalash",
+                  "lotus",
+                  "toran",
+                  "bells",
+                  "lamp"
                 ]
               }
             },
@@ -590,7 +599,13 @@
                   "chandelier",
                   "bangles",
                   "thali",
-                  "rattle"
+                  "rattle",
+                  "toast",
+                  "bonfire",
+                  "phulkari",
+                  "lamp",
+                  "dandiya",
+                  "rings"
                 ]
               }
             },

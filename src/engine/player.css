@@ -1,7 +1,13 @@
 /* Invite player: layout, chrome, transitions and reveal helpers. Colours and fonts come from the template theme. */
 .invite{color-scheme:dark;position:fixed;inset:0;background:var(--bg-page);color:var(--cream);overflow:hidden;font:17px/1.5 var(--f-body),Georgia,serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none;touch-action:manipulation}
 .invite *{box-sizing:border-box;min-width:0;margin:0}
-.invite #stage{position:fixed;inset:0;overflow:hidden}
+.invite #stage{position:fixed;inset:0;overflow:hidden;transition:opacity .8s cubic-bezier(.45,0,.55,1)}
+/* fonts and gate art first: the stage waits behind the background colour; a small ring shows only if the wait is long */
+.invite:not([data-ready]) #stage{opacity:0;pointer-events:none}
+.invite:not([data-ready]):after{content:"";position:fixed;left:50%;top:50%;width:38px;height:38px;margin:-19px;border-radius:50%;border:2px solid color-mix(in srgb,var(--gold,#f3cf7a) 30%,transparent);border-top-color:var(--gold,#f3cf7a);opacity:0;animation:loadin .5s .7s forwards,spin 1.1s linear infinite;z-index:30}
+@keyframes loadin{to{opacity:.8}}
+/* fonts that took too long: the whole visit uses the fallback fonts, so text never changes font on screen */
+.invite[data-fonts=fallback]{--f-script:Georgia,"Times New Roman",serif!important;--f-display:Georgia,"Times New Roman",serif!important;--f-body:Georgia,"Times New Roman",serif!important;--f-amp:Georgia,serif!important;--f-deva:serif!important}
 .invite .scene{position:absolute;inset:0;display:grid;place-items:center;text-align:center;visibility:hidden;overflow:hidden;padding:max(64px,env(safe-area-inset-top)) 22px max(60px,env(safe-area-inset-bottom))}
 .invite .scene.on,.invite .scene.out{visibility:visible}
 .invite .scene.on{z-index:3}.invite .scene.out{z-index:2}
@@ -19,7 +25,8 @@
 .invite .btn.solid{background:var(--btn-solid);color:var(--btn-solid-ink);border:0}
 .invite .btn:focus-visible,.invite .seal:focus-visible{outline:2px solid #fff;outline-offset:3px}
 .invite .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.invite .small{font-size:14px;opacity:.75}
+.invite .small{font-size:14px;opacity:.9}
+.invite .gatecap .small{opacity:1}
 
 /* chrome */
 #bars{position:fixed;top:max(10px,env(safe-area-inset-top));left:10px;right:10px;display:flex;gap:4px;z-index:20;opacity:0;transition:opacity .6s}
@@ -87,6 +94,7 @@
 #vig{position:fixed;inset:0;z-index:8;pointer-events:none;background:radial-gradient(ellipse 80% 72% at 50% 46%,transparent 52%,var(--vignette,#00000066))}
 #bokeh{position:fixed;inset:0;z-index:9;pointer-events:none;overflow:hidden;opacity:0;transition:opacity 2s ease-in-out}
 #bokeh.show{opacity:1}
+#bokeh:not(.show) i{animation-play-state:paused}
 #bokeh i{position:absolute;border-radius:50%;background:radial-gradient(circle,var(--bokeh,#ffd98a38) 0,transparent 68%);will-change:transform;animation:bokeh 11s ease-in-out infinite alternate}
 #bokeh i:nth-child(1){left:6%;top:70%;width:34vmin;height:34vmin;animation-duration:12s}
 #bokeh i:nth-child(2){left:72%;top:58%;width:24vmin;height:24vmin;animation-duration:9s;animation-delay:-3s}
@@ -103,7 +111,9 @@
 .invite .pv .on .inner{animation:none}
 
 @media (prefers-reduced-motion:reduce){
-  .invite *,.invite *:before,.invite *:after{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}
+  .invite *,.invite *:before,.invite *:after{animation-duration:.01s!important;animation-delay:0s!important;animation-iteration-count:1!important;transition:none!important}
+  .invite:not([data-ready]):after{animation:none!important;opacity:.8}
+  #fx{display:none}
   .invite .sweep,#bokeh{display:none}
   .invite :is(.on,.out) .bgl,.invite :is(.on,.out) .orn,.invite :is(.on,.out) .inner{animation:none!important}
 }

@@ -49,6 +49,7 @@ export default async function InvitePage({ params }: PageProps<"/[slug]">) {
   if (!inv) notFound();
   const t = getTemplate(inv.template)!;
   const reel = inv.template === "reel-styles" ? reelPalette(inv.palette) : undefined;
+  const dir = reel ? `/styles/${reel.key}/` : "";
   return (
     <main
       className={`invite ${t.fonts.map((f) => fontSets[f]).join(" ")}`}
@@ -59,6 +60,16 @@ export default async function InvitePage({ params }: PageProps<"/[slug]">) {
       style={reel ? reelVars(inv.palette) : undefined}
       lang={inv.lang}
     >
+      {/* the gate waits for its artwork (Player.tsx): fetch it alongside the fonts */}
+      {reel &&
+        (["p", "l"] as const).flatMap((o) =>
+          ["bg", "orn"].map((l) => (
+            <link key={l + o} rel="preload" as="image" href={`${dir}${l}-${o}.webp`} media={o === "p" ? "(max-aspect-ratio: 1/1)" : "(min-aspect-ratio: 1/1)"} fetchPriority="high" />
+          )),
+        )}
+      <noscript>
+        <style>{".invite #stage{opacity:1!important}.invite:after{display:none!important}"}</style>
+      </noscript>
       <Player invite={inv} />
     </main>
   );

@@ -19,7 +19,9 @@ Read AGENTS.md for the Next.js version notes before changing framework code.
 - Player depth layers (.bgl, .orn, .sweep, #bokeh, #vig) live in src/engine/player.css; `--sd` is the scene duration.
 - src/app/page.tsx: studio home. src/app/[slug]/page.tsx: invite pages (static, generateStaticParams).
 - scripts/: validate, schema, new-invite, capture (share images; needs Chrome or Edge), import-reel-design (`npm run import:reel`: Reel design JSON to an invite).
-- tools/reel-styles/: export.py (artwork, fonts, palettes), music.py (one original track per Reel sample), propose_invites.py (add-invite change artifacts from a planned invite file).
+- tools/reel-styles/: export.py (artwork, subset fonts, palettes), music.py (one original seamless-loop track per Reel sample), propose_invites.py (add-invite change artifacts from a planned invite file).
+- tools/music/loop.py: any track to a seamless loop with a 2 s overlap tail at -16 LUFS (the player cross-fades two audio elements at the tail). tools/fonts/subset.py: subset a font to Latin and Indian scripts.
+- Player start-up: the stage stays hidden until fonts and gate art are ready (6 s fallback-font switch); scene time is real elapsed time.
 
 ## Commands
 
@@ -27,4 +29,4 @@ npm run dev | npm run build (runs validate first, writes out/) | npm start (serv
 
 ## Checks before calling work done
 
-`npm run lint`, `npm run build`, then look at each changed scene with `/<slug>/?preview=N` at 390x844 and 1280x720.
+`npm run lint`, `npm run build`, then look at each changed scene with `/<slug>/?preview=N` at 390x844, 360x640 and 1280x720, and the reply scene after tapping yes.

@@ -18,7 +18,11 @@ Every invite and every template is its own OpenSpec change. Never edit content o
    - tasks.md: copy from an existing add-invite change.
    - `npx openspec validate add-invite-<slug>` must pass.
 4. Make the content: `npm run new:invite -- <slug> --from <closest existing slug>`, then edit `content/invites/<slug>.json` to match the spec exactly. `npm run validate`.
-   - Scene types and fields: src/lib/schema.ts. Art names: storyArt, eventArt, backdrop in the same file.
+   - Scene types and fields: src/lib/schema.ts. Art names: storyArt, eventArt, blessingArt, backdrop in the same file.
+   - Pick art that fits the function: marigold (haldi), henna (mehendi), equalizer (sangeet), dandiya (garba, raas), mandap (wedding), phulkari (Anand Karaj), lamp (muhurtham, jaago), rings (roka, engagement, ring ceremony), thali (family rituals, lunch), toast (cocktails, dinner), chandelier (reception), bonfire, rattle (baby games). Blessing art: diyas, stars, kalash, lotus, toran, bells, lamp. Write an eyebrow that fits the function and differs from the other samples.
+   - The venue line names each real place once; no notes ("same venue", "wear white") as places.
+   - A single-function invite (only the haldi, only the sangeet) sets `"occasion": "Haldi"` for its gallery card; an engagement sets `"kind": "engagement"`.
+   - Sample names must not repeat any other sample's first names.
    - Real clients: `"sample": false`, `"listed": false` unless the client agrees to be shown on the home page.
    - Samples: made-up names only, `"sample": true`.
 5. Check: `npm run build`, serve `out/` (`npm start`), open every scene with `/<slug>/?preview=N` at phone size (390x844) and once at 1280x720, play it through once with sound, try `/<slug>/?g=Sharma+family`.
@@ -46,11 +50,12 @@ Every invite and every template is its own OpenSpec change. Never edit content o
 
 1. Plan: `npm run import:reel -- <invites/insta/designs/NN-x.json> --out <temp folder>` (prints the slug, writes nothing in the repo).
 2. Propose: `npx openspec new change add-invite-<slug>`, then `python -I tools/reel-styles/propose_invites.py <slug> --from <temp folder> --design-dir <invites/insta/designs>`, then `npx openspec validate add-invite-<slug>`.
-3. Apply: `npm run import:reel -- <design.json>`, `python -I tools/reel-styles/music.py --engine <invites/insta> --only NN` (every invite gets its own track), build, check every scene, capture, tick tasks.
+3. Apply: `npm run import:reel -- <design.json>`, `python -I tools/reel-styles/music.py --engine <invites/insta> --only NN` (every invite gets its own seamless-loop track), build, check every scene, capture, tick tasks.
 4. Sync the delta into openspec/specs/invites/<slug>/spec.md and archive (`npx openspec archive add-invite-<slug> -y`).
 
 ## Rules
 
-- Music must be original or properly licensed. Put mp3s in public/music/.
+- Music must be original or properly licensed. Put mp3s in public/music/, made loop-friendly with `python -I tools/music/loop.py <in> public/music/<slug>.mp3` (seamless loop body plus a 2 s tail, -16 LUFS; add `--trim-end 3` for a track that fades out).
+- Fonts added by hand go through `python -I tools/fonts/subset.py <file.woff2>`.
 - No real person's details in samples. Client details only in their own invite file and spec.
 - Keep every scene readable at 360x640 and 1280x720.
