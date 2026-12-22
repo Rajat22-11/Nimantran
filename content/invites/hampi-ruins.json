@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "hampi-ruins",
+  "sample": true,
+  "order": 44,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "hampi",
+  "namesFirst": true,
+  "title": "Rohan & Ishita · Wedding invite",
+  "description": "Hampi, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Hampi · 4 to 5 Mar 2027",
+  "music": "/music/hampi-ruins.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "R|I"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A wedding among the ruins"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Rohan",
+      "joiner": "&",
+      "second": "Ishita",
+      "line": "invite you to their wedding in Hampi",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Backpacking",
+      "text": "They met on a coracle ride.",
+      "icon": "camera"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Sunsets",
+      "text": "Matanga Hill, every evening.",
+      "icon": "sun"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "She asked among the boulders.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-05T17:00:00+05:30",
+      "line": "Two days of celebration, 4 to 5 March"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Haldi",
+      "when": "Thursday, 4 March · 10 AM",
+      "where": "Riverside Camp"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Friday, 5 March · 5 PM",
+      "where": "Stone Pavilion"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Dinner",
+      "when": "Friday, 5 March · 8 PM",
+      "where": "The Boulder Lawn"
+    },
+    {
+      "type": "venue",
+      "place": "Hampi",
+      "mapUrl": "https://maps.google.com/?q=Hampi",
+      "text": "Riverside Camp, Stone Pavilion and The Boulder Lawn. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Rohan and Ishita's wedding in Hampi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Rohan and Ishita."
+    }
+  ]
+}

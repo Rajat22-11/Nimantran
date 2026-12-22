@@ -1,0 +1,92 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "blush-peony",
+  "sample": true,
+  "order": 31,
+  "kind": "engagement",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "peony",
+  "namesFirst": true,
+  "title": "Reyansh & Tara · Roka invite",
+  "description": "Blush peony watercolour, in the style of our Instagram Reels. A sample roka invite with made-up names.",
+  "tagline": "Mumbai · 6 Nov 2027",
+  "music": "/music/blush-peony.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "R|T"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A roka celebration"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Reyansh",
+      "joiner": "&",
+      "second": "Tara",
+      "line": "invite you to celebrate their roka",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Work friends",
+      "text": "Desks next to each other.",
+      "icon": "laptop"
+    },
+    {
+      "type": "story",
+      "year": "2024",
+      "title": "Marine Drive",
+      "text": "Long walks after work.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Roka",
+      "text": "Both families, one table.",
+      "icon": "home"
+    },
+    {
+      "type": "date",
+      "at": "2027-11-06T19:00:00+05:30",
+      "line": "One day of celebration, 6 November"
+    },
+    {
+      "type": "event",
+      "art": "bangles",
+      "eyebrow": "A promise to begin with",
+      "name": "Roka",
+      "when": "Saturday, 6 November · 7 PM",
+      "where": "The Bay Lounge, Bandra"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Dinner",
+      "when": "Saturday, 6 November · 9 PM",
+      "where": "Rooftop, Bandra"
+    },
+    {
+      "type": "venue",
+      "place": "Mumbai",
+      "mapUrl": "https://maps.google.com/?q=Mumbai",
+      "text": "The Bay Lounge, Bandra and Rooftop, Bandra. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Reyansh and Tara's roka in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Reyansh and Tara."
+    }
+  ]
+}

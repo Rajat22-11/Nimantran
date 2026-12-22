@@ -42,6 +42,13 @@ Every invite and every template is its own OpenSpec change. Never edit content o
 - Palettes are the Instagram Reel style keys in src/templates/reel-styles/palettes.json (e.g. `kolam`, `ghats`, `royal`). Use `"backdrop": "none"` on the names scene and `"icon": "<name>"` on story scenes (icons: src/art/icons.ts).
 - A new or changed Reel style reaches the site only through its own `add-template-*` or `update-*` change that reruns `python -I tools/reel-styles/export.py --engine <invites/insta> --only <key>`.
 
+## A sample from an Instagram Reel design
+
+1. Plan: `npm run import:reel -- <invites/insta/designs/NN-x.json> --out <temp folder>` (prints the slug, writes nothing in the repo).
+2. Propose: `npx openspec new change add-invite-<slug>`, then `python -I tools/reel-styles/propose_invites.py <slug> --from <temp folder> --design-dir <invites/insta/designs>`, then `npx openspec validate add-invite-<slug>`.
+3. Apply: `npm run import:reel -- <design.json>`, `python -I tools/reel-styles/music.py --engine <invites/insta> --only NN` (every invite gets its own track), build, check every scene, capture, tick tasks.
+4. Sync the delta into openspec/specs/invites/<slug>/spec.md and archive (`npx openspec archive add-invite-<slug> -y`).
+
 ## Rules
 
 - Music must be original or properly licensed. Put mp3s in public/music/.

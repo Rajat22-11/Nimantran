@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "ajrakh-kutch",
+  "sample": true,
+  "order": 42,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "ajrakh",
+  "namesFirst": true,
+  "title": "Arjun & Zoya · Wedding invite",
+  "description": "Ajrakh, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Ahmedabad · 11 to 14 Feb 2027",
+  "music": "/music/ajrakh-kutch.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|Z"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "An Ajrakh wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Arjun",
+      "joiner": "&",
+      "second": "Zoya",
+      "line": "invite you to their wedding in Ahmedabad",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "Textile class",
+      "text": "Both failed block printing, together.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Old city walks",
+      "text": "Pols, chai and long evenings.",
+      "icon": "chai"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "He asked at the stepwell.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-13T19:00:00+05:30",
+      "line": "Four days of celebration, 11 to 14 February"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Stories in henna",
+      "name": "Mehendi",
+      "when": "Thursday, 11 February · 4 PM",
+      "where": "The Pol House"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Saturday, 13 February · 7 PM",
+      "where": "Riverfront Lawns"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Sunday, 14 February · 8 PM",
+      "where": "The Courtyard"
+    },
+    {
+      "type": "venue",
+      "place": "Ahmedabad",
+      "mapUrl": "https://maps.google.com/?q=Ahmedabad",
+      "text": "The Pol House, Riverfront Lawns and The Courtyard. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Arjun and Zoya's wedding in Ahmedabad.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Arjun and Zoya."
+    }
+  ]
+}

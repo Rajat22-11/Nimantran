@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "warli-village",
+  "sample": true,
+  "order": 17,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "warli",
+  "namesFirst": true,
+  "title": "Siddharth & Gauri · Wedding invite",
+  "description": "Warli on terracotta, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Nashik · 8 to 9 May 2027",
+  "music": "/music/warli-village.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "S|G"
+    },
+    {
+      "type": "blessing",
+      "invocation": "सिद्धार्थ आणि गौरी",
+      "lines": [
+        "Come dance with us"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Our families invite you",
+      "first": "Siddharth",
+      "joiner": "&",
+      "second": "Gauri",
+      "line": "to the wedding of Siddharth and Gauri",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "Vineyard",
+      "text": "A college trip to a Nashik vineyard. One shared umbrella.",
+      "icon": "umbrella"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "The climb",
+      "text": "Every monsoon they climb Harihar fort together.",
+      "icon": "mountain"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "At the top, with a tiffin of puran poli.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-05-09T12:35:00+05:30",
+      "line": "Two days of celebration, 8 to 9 May"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Halad",
+      "when": "Saturday, 8 May · 11 AM",
+      "where": "Joshi Wada, Gangapur Road"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Lagna",
+      "when": "Sunday, 9 May · 12:35 PM",
+      "where": "Shubham Lawns, Nashik"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Sunday, 9 May · 7:30 PM",
+      "where": "Shubham Lawns, Nashik"
+    },
+    {
+      "type": "venue",
+      "place": "Nashik",
+      "mapUrl": "https://maps.google.com/?q=Nashik",
+      "text": "Joshi Wada, Gangapur Road and Shubham Lawns, Nashik. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Siddharth and Gauri's wedding in Nashik.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Siddharth and Gauri."
+    }
+  ]
+}

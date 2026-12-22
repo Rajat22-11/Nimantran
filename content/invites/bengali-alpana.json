@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "bengali-alpana",
+  "sample": true,
+  "order": 19,
+  "kind": "wedding",
+  "region": "East",
+  "template": "reel-styles",
+  "palette": "alpana",
+  "namesFirst": true,
+  "title": "Arnab & Ishita · Wedding invite",
+  "description": "Bengali alpana, red and white, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Kolkata · 5 to 7 Feb 2027",
+  "music": "/music/bengali-alpana.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|I"
+    },
+    {
+      "type": "blessing",
+      "invocation": "শুভ বিবাহ",
+      "lines": [
+        "A red and white wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Arnab",
+      "joiner": "&",
+      "second": "Ishita",
+      "line": "invite you to their wedding by the Hooghly",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "College Street",
+      "text": "Both reached for the last copy of the same old book.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Puja nights",
+      "text": "Four nights of pandal hopping, one long walk home.",
+      "icon": "star"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "A boat on the river, a question, a happy yes.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-07T20:00:00+05:30",
+      "line": "Three days of celebration, 5 to 7 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "With the families",
+      "name": "Aiburobhaat",
+      "when": "Friday, 5 February · 1 PM",
+      "where": "Bose Bari, Ballygunge"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Gaye Holud",
+      "when": "Sunday, 7 February · 9 AM",
+      "where": "Bose Bari, Ballygunge"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Biye",
+      "when": "Sunday, 7 February · 8 PM",
+      "where": "Riverside Hall, Kolkata"
+    },
+    {
+      "type": "venue",
+      "place": "Kolkata",
+      "mapUrl": "https://maps.google.com/?q=Kolkata",
+      "text": "Bose Bari, Ballygunge and Riverside Hall, Kolkata. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Arnab and Ishita's wedding in Kolkata.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Arnab and Ishita."
+    }
+  ]
+}

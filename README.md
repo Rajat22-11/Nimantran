@@ -82,6 +82,22 @@ npm run build
 
 It writes `public\styles\<style>\` (portrait and landscape background and ornament images), `src\fonts\reel\`, `src\fonts-reel.ts` and `src\templates\reel-styles\palettes.json`. Text and button colours are chosen for contrast automatically.
 
+## A sample invite from a Reel design
+
+Every Reel design (`designs\NN-*.json` in the Reel engine) can become a website sample in the same style, each as its own OpenSpec change `add-invite-<slug>`:
+
+```powershell
+npm run import:reel -- D:\path\to\invites\insta\designs\27-kolam-chettinad.json --out $env:TEMP\plan   # dry run: prints the slug
+npx openspec new change add-invite-kolam-chettinad
+python -I tools\reel-styles\propose_invites.py kolam-chettinad --from $env:TEMP\plan --design-dir D:\path\to\invites\insta\designs
+npx openspec validate add-invite-kolam-chettinad
+npm run import:reel -- D:\path\to\invites\insta\designs\27-kolam-chettinad.json          # apply: content\invites\kolam-chettinad.json
+python -I tools\reel-styles\music.py --engine D:\path\to\invites\insta --only 27         # its own original track (needs ffmpeg)
+npm run build; npm run capture; npm run build
+```
+
+The importer picks the event art from the function name (Haldi: marigold, Mehendi: henna, Sangeet: stage lights, Nikah and Walima: chandelier, and so on), checks every weekday against its date, and sets `"namesFirst": true`. `music.py` gives every invite a different track from the Reel engine's generator (48 s loop, 96 kbps, -16 LUFS).
+
 ## Deploying (free)
 
 The address used in share previews comes from `NEXT_PUBLIC_SITE_URL`. Set it to the final address on the host and redeploy.

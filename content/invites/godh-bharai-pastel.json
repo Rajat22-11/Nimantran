@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "godh-bharai-pastel",
+  "sample": true,
+  "order": 18,
+  "kind": "baby-shower",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "pastel",
+  "namesFirst": true,
+  "title": "Priya & Ankit · Godh bharai invite",
+  "description": "Pastel clouds and balloons, in the style of our Instagram Reels. A sample godh bharai invite with made-up names.",
+  "tagline": "Jaipur · 14 Feb 2027",
+  "music": "/music/godh-bharai-pastel.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "P|A"
+    },
+    {
+      "type": "blessing",
+      "invocation": "गोद भराई",
+      "lines": [
+        "Join us to celebrate"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "A little one is on the way",
+      "first": "Priya",
+      "joiner": "&",
+      "second": "Ankit",
+      "line": "Bless Priya and the baby at our godh bharai",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Hello",
+      "text": "Met at a friend's Diwali party.",
+      "icon": "chat"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Married",
+      "text": "A winter wedding in Jaipur.",
+      "icon": "ring"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Baby on board",
+      "text": "Now waiting for the tiniest guest.",
+      "icon": "baby"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-14T11:00:00+05:30",
+      "line": "One day of celebration, 14 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "With the families",
+      "name": "Godh Bharai",
+      "when": "Sunday, 14 February · 11 AM",
+      "where": "Sharma Residence, Malviya Nagar"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Lunch",
+      "when": "Sunday, 14 February · 1 PM",
+      "where": "Garden, same venue"
+    },
+    {
+      "type": "event",
+      "art": "rattle",
+      "eyebrow": "Games for the little one",
+      "name": "Games & gifts",
+      "when": "Sunday, 14 February · 3 PM",
+      "where": "Bring your best guesses"
+    },
+    {
+      "type": "venue",
+      "place": "Jaipur",
+      "mapUrl": "https://maps.google.com/?q=Jaipur",
+      "text": "Sharma Residence, Malviya Nagar, Garden, same venue and Bring your best guesses. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings mean the world to the little one.",
+      "yesMessage": "Namaste! {guest} will be at Priya and Ankit's godh bharai in Jaipur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Priya and Ankit."
+    }
+  ]
+}

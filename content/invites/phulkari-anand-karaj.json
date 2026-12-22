@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "phulkari-anand-karaj",
+  "sample": true,
+  "order": 20,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "phulkari",
+  "namesFirst": true,
+  "title": "Harman & Simran · Wedding invite",
+  "description": "Punjabi phulkari, wine and marigold, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Amritsar · 11 to 13 Feb 2027",
+  "music": "/music/phulkari-anand-karaj.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "H|S"
+    },
+    {
+      "type": "blessing",
+      "invocation": "ਅਨੰਦ ਕਾਰਜ",
+      "lines": [
+        "A phulkari wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of Waheguru",
+      "first": "Harman",
+      "joiner": "&",
+      "second": "Simran",
+      "line": "invite you to their Anand Karaj and the celebrations after",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2015",
+      "title": "Lohri bonfire",
+      "text": "Two neighbours, one bonfire, too much gajak.",
+      "icon": "sun"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Long drives",
+      "text": "Every Sunday a drive to the same dhaba on the highway.",
+      "icon": "scooter"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Roka",
+      "text": "Both families, one table, and a lot of laddoos.",
+      "icon": "heart"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-13T10:00:00+05:30",
+      "line": "Three days of celebration, 11 to 13 February"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "Jaago",
+      "when": "Thursday, 11 February · 8 PM",
+      "where": "Gill Haveli, Ranjit Avenue"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "Four laavan, one blessing",
+      "name": "Anand Karaj",
+      "when": "Saturday, 13 February · 10 AM",
+      "where": "Gurdwara Sahib, Model Town"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Saturday, 13 February · 7 PM",
+      "where": "Golden Fields, GT Road"
+    },
+    {
+      "type": "venue",
+      "place": "Amritsar",
+      "mapUrl": "https://maps.google.com/?q=Amritsar",
+      "text": "Gill Haveli, Ranjit Avenue, Gurdwara Sahib, Model Town and Golden Fields, GT Road. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Harman and Simran's wedding in Amritsar.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Harman and Simran."
+    }
+  ]
+}

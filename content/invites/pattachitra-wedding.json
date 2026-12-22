@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "pattachitra-wedding",
+  "sample": true,
+  "order": 47,
+  "kind": "wedding",
+  "region": "East",
+  "template": "reel-styles",
+  "palette": "patta",
+  "namesFirst": true,
+  "title": "Soumya & Rituparna · Wedding invite",
+  "description": "Patta, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Puri · 27 Feb to 2 Mar 2027",
+  "music": "/music/pattachitra-wedding.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "S|R"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "An Odia wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Soumya",
+      "joiner": "&",
+      "second": "Rituparna",
+      "line": "invite you to their wedding in Puri",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "Art fair",
+      "text": "A painted scroll, two buyers.",
+      "icon": "flower"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Beach",
+      "text": "Sunrise walks on Puri beach.",
+      "icon": "sun"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "He asked at the art village.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-01T19:00:00+05:30",
+      "line": "Four days of celebration, 27 February to 2 March"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Haldi",
+      "when": "Saturday, 27 February · 10 AM",
+      "where": "Family Home"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Monday, 1 March · 7 PM",
+      "where": "Seaside Lawns"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Tuesday, 2 March · 8 PM",
+      "where": "The Palm Court"
+    },
+    {
+      "type": "venue",
+      "place": "Puri",
+      "mapUrl": "https://maps.google.com/?q=Puri",
+      "text": "Family Home, Seaside Lawns and The Palm Court. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Soumya and Rituparna's wedding in Puri.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Soumya and Rituparna."
+    }
+  ]
+}

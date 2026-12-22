@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "chikankari-wedding",
+  "sample": true,
+  "order": 36,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "chikan",
+  "namesFirst": true,
+  "title": "Ayaan & Noor · Wedding invite",
+  "description": "Chikankari mint and white, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Lucknow · 16 to 19 Dec 2027",
+  "music": "/music/chikankari-wedding.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|N"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Lucknow wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Ayaan",
+      "joiner": "&",
+      "second": "Noor",
+      "line": "invite you to their wedding",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Old city walk",
+      "text": "Kebabs, chikan stalls and a lot of laughing.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "Poetry nights",
+      "text": "Same mehfil, same shayari.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Yes",
+      "text": "At the Bara Imambara gardens.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-12-18T19:00:00+05:30",
+      "line": "Four days of celebration, 16 to 19 December"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Stories in henna",
+      "name": "Mehendi",
+      "when": "Thursday, 16 December · 6 PM",
+      "where": "Family home, Hazratganj"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "The nikah",
+      "name": "Wedding",
+      "when": "Saturday, 18 December · 7 PM",
+      "where": "Awadh Lawns, Gomti Nagar"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Walima",
+      "when": "Sunday, 19 December · 8 PM",
+      "where": "Awadh Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Lucknow",
+      "mapUrl": "https://maps.google.com/?q=Lucknow",
+      "text": "Family home, Hazratganj, Awadh Lawns, Gomti Nagar and Awadh Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Assalamu alaikum! {guest} will be at Ayaan and Noor's wedding in Lucknow.",
+      "noMessage": "Assalamu alaikum! {guest} sends love and blessings to Ayaan and Noor."
+    }
+  ]
+}

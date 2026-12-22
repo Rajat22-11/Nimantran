@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "tanjore-gold",
+  "sample": true,
+  "order": 45,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "tanjore",
+  "namesFirst": true,
+  "title": "Karthik & Lakshmi · Wedding invite",
+  "description": "Tanjore, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Thanjavur · 8 to 10 Feb 2027",
+  "music": "/music/tanjore-gold.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|L"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A Thanjavur wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Karthik",
+      "joiner": "&",
+      "second": "Lakshmi",
+      "line": "invite you to their wedding in Thanjavur",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2015",
+      "title": "Music sabha",
+      "text": "Front row, every December.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Temple town",
+      "text": "A walk around the Big Temple.",
+      "icon": "home"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "He asked at the sabha.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-10T07:00:00+05:30",
+      "line": "Three days of celebration, 8 to 10 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "With the families",
+      "name": "Nichayathartham",
+      "when": "Monday, 8 February · 10 AM",
+      "where": "Family Hall"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Muhurtham",
+      "when": "Wednesday, 10 February · 7 AM",
+      "where": "Palace Mandapam"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Wednesday, 10 February · 7 PM",
+      "where": "Heritage Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Thanjavur",
+      "mapUrl": "https://maps.google.com/?q=Thanjavur",
+      "text": "Family Hall, Palace Mandapam and Heritage Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Karthik and Lakshmi's wedding in Thanjavur.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Karthik and Lakshmi."
+    }
+  ]
+}

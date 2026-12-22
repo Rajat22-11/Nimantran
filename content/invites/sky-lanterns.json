@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "sky-lanterns",
+  "sample": true,
+  "order": 38,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "lanterns",
+  "namesFirst": true,
+  "title": "Kabir & Naina · Wedding invite",
+  "description": "Sky lanterns at dusk, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Lonavala · 19 to 20 Mar 2027",
+  "music": "/music/sky-lanterns.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|N"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "An evening of lanterns"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Kabir",
+      "joiner": "&",
+      "second": "Naina",
+      "line": "invite you to their sangeet and wedding under the lanterns",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "College fest",
+      "text": "Two volunteers, one broken mic.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Road trip",
+      "text": "A monsoon drive to the hills.",
+      "icon": "heart"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Forever",
+      "text": "He asked under a sky full of lanterns.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-20T18:00:00+05:30",
+      "line": "Two days of celebration, 19 to 20 March"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "Sangeet",
+      "when": "Friday, 19 March · 7 PM",
+      "where": "Hilltop Lawns"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Saturday, 20 March · 6 PM",
+      "where": "Lake Pavilion"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "After party",
+      "when": "Saturday, 20 March · 10 PM",
+      "where": "The Courtyard"
+    },
+    {
+      "type": "venue",
+      "place": "Lonavala",
+      "mapUrl": "https://maps.google.com/?q=Lonavala",
+      "text": "Hilltop Lawns, Lake Pavilion and The Courtyard. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Kabir and Naina's wedding in Lonavala.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Naina."
+    }
+  ]
+}

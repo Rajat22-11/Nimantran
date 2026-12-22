@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kanjeevaram-temple",
+  "sample": true,
+  "order": 22,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "kanjeevaram",
+  "namesFirst": true,
+  "title": "Karthik & Meenakshi · Wedding invite",
+  "description": "Kanjeevaram silk, green and magenta, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Madurai · 23 to 24 Feb 2027",
+  "music": "/music/kanjeevaram-temple.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|M"
+    },
+    {
+      "type": "blessing",
+      "invocation": "திருமண அழைப்பிதழ்",
+      "lines": [
+        "A temple town wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our elders",
+      "first": "Karthik",
+      "joiner": "&",
+      "second": "Meenakshi",
+      "line": "invite you to their wedding in the temple city",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2014",
+      "title": "Music class",
+      "text": "Same Carnatic teacher, opposite sides of the room.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Filter coffee",
+      "text": "Every Sunday, two tumblers at the corner mess.",
+      "icon": "coffee"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Nichayathartham",
+      "text": "The families met, and the date was fixed.",
+      "icon": "home"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-24T07:30:00+05:30",
+      "line": "Two days of celebration, 23 to 24 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "With the families",
+      "name": "Nichayathartham",
+      "when": "Tuesday, 23 February · 6 PM",
+      "where": "Sundaram Mahal, Anna Nagar"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Muhurtham",
+      "when": "Wednesday, 24 February · 7:30 AM",
+      "where": "Sri Meenakshi Kalyana Mandapam"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Wednesday, 24 February · 7 PM",
+      "where": "Lakeview Hall, Madurai"
+    },
+    {
+      "type": "venue",
+      "place": "Madurai",
+      "mapUrl": "https://maps.google.com/?q=Madurai",
+      "text": "Sundaram Mahal, Anna Nagar, Sri Meenakshi Kalyana Mandapam and Lakeview Hall, Madurai. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Karthik and Meenakshi's wedding in Madurai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Karthik and Meenakshi."
+    }
+  ]
+}

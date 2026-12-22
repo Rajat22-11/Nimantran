@@ -1,0 +1,40 @@
+## Purpose
+
+Sample winter wedding invite for Aditya & Zoya (made-up), Srinagar, in the chinar Reel style.
+
+## ADDED Requirements
+
+### Requirement: Opening and blessing
+The invite SHALL open on the gate with "Aditya & Zoya" above the A|Z seal, then play the names scene first, followed by the blessing and the line "A winter wedding by the lake".
+
+#### Scenario: Open
+- **WHEN** the guest taps the A|Z seal
+- **THEN** the doors cut from the chinar artwork open and the names scene plays before the blessing
+
+### Requirement: Names
+The names scene SHALL read "Together with their families", "Aditya", "&", "Zoya" and "invite you to their wedding among the chinars" over the chinar artwork.
+
+#### Scenario: Names
+- **WHEN** the names scene plays
+- **THEN** the names appear one after the other in the palette's names colour
+
+### Requirement: Story
+3 chapters SHALL follow in this order: 2018 "Snowed in" (plane): "Stuck at the same airport for a whole day."; 2021 "Kahwa evenings" (chai): "Saffron tea and long talks by the window."; 2026 "On the lake" (ring): "A shikara ride and a very quiet question.".
+
+#### Scenario: Chapters
+- **WHEN** the story plays
+- **THEN** each chapter shows its icon badge above its title
+
+### Requirement: Date and functions
+The date scene SHALL show Sunday 14 November 2027 with "Three days of celebration, 12 to 14 November" and a countdown to 11:00 IST. Functions SHALL be: Mehendi night (Friday, 12 November · 7 PM, Lakeside House, Nishat); Wedding (Sunday, 14 November · 11 AM, Chinar Bagh, Srinagar); Reception (Sunday, 14 November · 7 PM, The Boulevard Hall, Dal Lake).
+
+#### Scenario: Calendar
+- **WHEN** the date scene plays
+- **THEN** the calendar reads November 2027, 14, Sunday
+
+### Requirement: Venue and reply
+The venue scene SHALL show "Srinagar" with "Lakeside House, Nishat, Chinar Bagh, Srinagar and The Boulevard Hall, Dal Lake. Directions and stay details come with your personal invite." and a map link. The reply SHALL ask "Will you join us?" and send on WhatsApp "Namaste! {guest} will be at Aditya and Zoya's winter wedding in Srinagar." for yes or "Namaste! {guest} sends love and blessings to Aditya and Zoya." for no.
+
+#### Scenario: Reply
+- **WHEN** a guest taps "Sending blessings"
+- **THEN** the WhatsApp message reads "Namaste! {guest} sends love and blessings to Aditya and Zoya."

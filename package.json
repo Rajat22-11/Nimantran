@@ -12,7 +12,8 @@
     "schema": "tsx scripts/schema.ts",
     "new:invite": "tsx scripts/new-invite.ts",
     "capture": "node scripts/capture.mjs",
-    "spec": "openspec"
+    "spec": "openspec",
+    "import:reel": "tsx scripts/import-reel-design.ts"
   },
   "dependencies": {
     "next": "16.5.3",

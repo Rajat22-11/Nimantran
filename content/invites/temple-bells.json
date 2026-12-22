@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "temple-bells",
+  "sample": true,
+  "order": 30,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "bells",
+  "namesFirst": true,
+  "title": "Karthik & Ananya · Wedding invite",
+  "description": "Temple bells and banana leaves, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Mysuru · 1 to 3 Feb 2028",
+  "music": "/music/temple-bells.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|A"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A temple wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Karthik",
+      "joiner": "&",
+      "second": "Ananya",
+      "line": "invite you to their wedding at the temple",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "College fest",
+      "text": "Same dance team, wrong steps.",
+      "icon": "dance"
+    },
+    {
+      "type": "story",
+      "year": "2021",
+      "title": "Filter coffee",
+      "text": "Every Sunday, same café.",
+      "icon": "coffee"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "The yes",
+      "text": "Under the banyan tree.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2028-02-03T09:00:00+05:30",
+      "line": "Three days of celebration, 1 to 3 February"
+    },
+    {
+      "type": "event",
+      "art": "thali",
+      "eyebrow": "With the families",
+      "name": "Nischayathartham",
+      "when": "Tuesday, 1 February · 6 PM",
+      "where": "Family home, Mysuru"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Muhurtham",
+      "when": "Thursday, 3 February · 9 AM",
+      "where": "Sri Chamundi Kalyana Mantapa"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Thursday, 3 February · 7 PM",
+      "where": "Lalitha Gardens"
+    },
+    {
+      "type": "venue",
+      "place": "Mysuru",
+      "mapUrl": "https://maps.google.com/?q=Mysuru",
+      "text": "Family home, Mysuru, Sri Chamundi Kalyana Mantapa and Lalitha Gardens. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Karthik and Ananya's wedding in Mysuru.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Karthik and Ananya."
+    }
+  ]
+}

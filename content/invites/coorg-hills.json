@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "coorg-hills",
+  "sample": true,
+  "order": 46,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "coorg",
+  "namesFirst": true,
+  "title": "Nikhil & Tanvi · Wedding invite",
+  "description": "Coorg, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Coorg · 22 to 23 Jan 2027",
+  "music": "/music/coorg-hills.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "N|T"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A wedding in the hills"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Nikhil",
+      "joiner": "&",
+      "second": "Tanvi",
+      "line": "invite you to their wedding in Coorg",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Trek",
+      "text": "Lost on the same trail.",
+      "icon": "mountain"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Coffee",
+      "text": "Their first estate tour.",
+      "icon": "coffee"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "He asked in the mist.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-01-23T11:00:00+05:30",
+      "line": "Two days of celebration, 22 to 23 January"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "Sangeet",
+      "when": "Friday, 22 January · 7 PM",
+      "where": "Estate Bungalow"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Saturday, 23 January · 11 AM",
+      "where": "Hilltop Lawn"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Bonfire",
+      "when": "Saturday, 23 January · 8 PM",
+      "where": "The Coffee Barn"
+    },
+    {
+      "type": "venue",
+      "place": "Coorg",
+      "mapUrl": "https://maps.google.com/?q=Coorg",
+      "text": "Estate Bungalow, Hilltop Lawn and The Coffee Barn. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Nikhil and Tanvi's wedding in Coorg.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Nikhil and Tanvi."
+    }
+  ]
+}

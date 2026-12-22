@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "varanasi-ghats",
+  "sample": true,
+  "order": 39,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "ghats",
+  "namesFirst": true,
+  "title": "Shivam & Radhika · Wedding invite",
+  "description": "Varanasi ghats at dawn, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Varanasi · 13 to 16 Feb 2027",
+  "music": "/music/varanasi-ghats.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "S|R"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A wedding by the Ganga"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of our families",
+      "first": "Shivam",
+      "joiner": "&",
+      "second": "Radhika",
+      "line": "invite you to their wedding on the ghats of Kashi",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2015",
+      "title": "Music class",
+      "text": "Same sitar teacher, different days.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Ganga aarti",
+      "text": "They kept meeting at the aarti.",
+      "icon": "flower"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Yes",
+      "text": "He asked on a boat at sunrise.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-15T19:00:00+05:30",
+      "line": "Four days of celebration, 13 to 16 February"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Haldi",
+      "when": "Saturday, 13 February · 10 AM",
+      "where": "Assi Ghat Haveli"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Monday, 15 February · 7 PM",
+      "where": "Dashashwamedh Ghat"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Tuesday, 16 February · 8 PM",
+      "where": "Nadesar Lawns"
+    },
+    {
+      "type": "venue",
+      "place": "Varanasi",
+      "mapUrl": "https://maps.google.com/?q=Varanasi",
+      "text": "Assi Ghat Haveli, Dashashwamedh Ghat and Nadesar Lawns. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Shivam and Radhika's wedding in Varanasi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Shivam and Radhika."
+    }
+  ]
+}

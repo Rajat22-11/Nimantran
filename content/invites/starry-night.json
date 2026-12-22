@@ -1,0 +1,92 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "starry-night",
+  "sample": true,
+  "order": 32,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "starry",
+  "namesFirst": true,
+  "title": "Neil & Aisha · Reception invite",
+  "description": "Starry night reception, in the style of our Instagram Reels. A sample reception invite with made-up names.",
+  "tagline": "Bengaluru · 22 Jan 2028",
+  "music": "/music/starry-night.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "N|A"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "An evening under the stars"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Neil",
+      "joiner": "&",
+      "second": "Aisha",
+      "line": "invite you to their reception under the stars",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2016",
+      "title": "Stargazing",
+      "text": "A school trip and one telescope.",
+      "icon": "moon"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Road trip",
+      "text": "Coorg, with the sunroof open.",
+      "icon": "star"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Promise",
+      "text": "Asked under a meteor shower.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2028-01-22T19:00:00+05:30",
+      "line": "One day of celebration, 22 January"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "To begin the evening",
+      "name": "Cocktails",
+      "when": "Saturday, 22 January · 7 PM",
+      "where": "Sky Deck, Indiranagar"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Saturday, 22 January · 8:30 PM",
+      "where": "Starlight Lawns, Whitefield"
+    },
+    {
+      "type": "venue",
+      "place": "Bengaluru",
+      "mapUrl": "https://maps.google.com/?q=Bengaluru",
+      "text": "Sky Deck, Indiranagar and Starlight Lawns, Whitefield. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Neil and Aisha's reception in Bengaluru.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Neil and Aisha."
+    }
+  ]
+}

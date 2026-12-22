@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "kerala-kasavu",
+  "sample": true,
+  "order": 13,
+  "kind": "wedding",
+  "region": "South",
+  "template": "reel-styles",
+  "palette": "kasavu",
+  "namesFirst": true,
+  "title": "Arjun & Nila · Wedding invite",
+  "description": "Kerala kasavu, ivory and gold, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Kochi · 2 to 4 Feb 2027",
+  "music": "/music/kerala-kasavu.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|N"
+    },
+    {
+      "type": "blessing",
+      "invocation": "വിവാഹ ക്ഷണം",
+      "lines": [
+        "A quiet, golden wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Arjun",
+      "joiner": "&",
+      "second": "Nila",
+      "line": "invite you to bless their wedding by the backwaters",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2017",
+      "title": "Same bench",
+      "text": "Two engineering students, one bench, many shared notes.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Monsoon walks",
+      "text": "Every rain meant a walk to the old Fort Kochi cafe.",
+      "icon": "umbrella"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Forever",
+      "text": "A boat ride, a ring, and a very loud yes.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-02-04T10:30:00+05:30",
+      "line": "Three days of celebration, 2 to 4 February"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Stories in henna",
+      "name": "Mehendi",
+      "when": "Tuesday, 2 February · 5 PM",
+      "where": "Varkey House, Kakkanad"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Muhurtham",
+      "when": "Thursday, 4 February · 10:30 AM",
+      "where": "Sree Krishna Temple Hall"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Reception",
+      "when": "Thursday, 4 February · 7 PM",
+      "where": "Backwater Lawns, Kochi"
+    },
+    {
+      "type": "venue",
+      "place": "Kochi",
+      "mapUrl": "https://maps.google.com/?q=Kochi",
+      "text": "Varkey House, Kakkanad, Sree Krishna Temple Hall and Backwater Lawns, Kochi. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Arjun and Nila's wedding in Kochi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Arjun and Nila."
+    }
+  ]
+}

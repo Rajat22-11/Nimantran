@@ -1,0 +1,92 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "art-deco-reception",
+  "sample": true,
+  "order": 23,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "deco",
+  "namesFirst": true,
+  "title": "Kabir & Tara · Reception invite",
+  "description": "Art deco, black and gold, in the style of our Instagram Reels. A sample reception invite with made-up names.",
+  "tagline": "Mumbai · 6 Mar 2027",
+  "music": "/music/art-deco-reception.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|T"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "Black tie, gold light"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "An evening in honour of",
+      "first": "Kabir",
+      "joiner": "and",
+      "second": "Tara",
+      "line": "request the pleasure of your company at their wedding reception",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Jazz night",
+      "text": "A crowded club in Colaba and one free seat.",
+      "icon": "music"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Sea face",
+      "text": "Late walks on Marine Drive after long workdays.",
+      "icon": "moon"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "The question",
+      "text": "A rooftop, the city lights and a ring.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-06T19:00:00+05:30",
+      "line": "One day of celebration, 6 March"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "To begin the evening",
+      "name": "Cocktails",
+      "when": "Saturday, 6 March · 7 PM",
+      "where": "The Grand Terrace, Nariman Point"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "Dinner and dancing",
+      "when": "Saturday, 6 March · 9 PM",
+      "where": "The Ballroom, Nariman Point"
+    },
+    {
+      "type": "venue",
+      "place": "Mumbai",
+      "mapUrl": "https://maps.google.com/?q=Mumbai",
+      "text": "The Grand Terrace, Nariman Point and The Ballroom, Nariman Point. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Kabir and Tara's reception in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Tara."
+    }
+  ]
+}

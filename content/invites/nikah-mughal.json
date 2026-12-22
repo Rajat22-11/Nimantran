@@ -1,0 +1,101 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "nikah-mughal",
+  "sample": true,
+  "order": 16,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "nikah",
+  "namesFirst": true,
+  "title": "Aamir & Sana · Nikah invite",
+  "description": "Mughal arch and lanterns, in the style of our Instagram Reels. A sample nikah invite with made-up names.",
+  "tagline": "Lucknow · 10 to 13 Mar 2027",
+  "music": "/music/nikah-mughal.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "A|S"
+    },
+    {
+      "type": "blessing",
+      "invocation": "بسم اللہ الرحمن الرحیم",
+      "lines": [
+        "You are invited"
+      ],
+      "art": "stars"
+    },
+    {
+      "type": "names",
+      "eyebrow": "With the blessings of Allah",
+      "first": "Aamir",
+      "joiner": "&",
+      "second": "Sana",
+      "line": "request the pleasure of your company at their nikah",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2018",
+      "title": "Old city",
+      "text": "Two cousins' friends, one Chowk kebab stall.",
+      "icon": "chat"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Poetry nights",
+      "text": "She read Faiz. He pretended to understand.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Qubool",
+      "text": "The families met over sheer khurma and smiles.",
+      "icon": "heart"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-12T14:00:00+05:30",
+      "line": "Four days of celebration, 10 to 13 March"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Stories in henna",
+      "name": "Mehndi",
+      "when": "Wednesday, 10 March · 6 PM",
+      "where": "Rizvi Manzil, Hazratganj"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "The nikah",
+      "name": "Nikah",
+      "when": "Friday, 12 March · After Jumma",
+      "where": "Imambara Lawns, Lucknow"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Walima",
+      "when": "Saturday, 13 March · 8 PM",
+      "where": "Taj Mahal Hotel, Gomti Nagar"
+    },
+    {
+      "type": "venue",
+      "place": "Lucknow",
+      "mapUrl": "https://maps.google.com/?q=Lucknow",
+      "text": "Rizvi Manzil, Hazratganj, Imambara Lawns, Lucknow and Taj Mahal Hotel, Gomti Nagar. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Assalamu alaikum! {guest} will be at Aamir and Sana's nikah in Lucknow.",
+      "noMessage": "Assalamu alaikum! {guest} sends love and blessings to Aamir and Sana."
+    }
+  ]
+}

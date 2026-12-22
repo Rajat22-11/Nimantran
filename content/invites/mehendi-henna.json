@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "mehendi-henna",
+  "sample": true,
+  "order": 28,
+  "kind": "wedding",
+  "region": "North",
+  "template": "reel-styles",
+  "palette": "mehendi",
+  "namesFirst": true,
+  "title": "Kabir & Saanvi · Mehendi invite",
+  "description": "Henna on cream, in the style of our Instagram Reels. A sample mehendi invite with made-up names.",
+  "tagline": "New Delhi · 19 to 21 Nov 2027",
+  "music": "/music/mehendi-henna.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "K|S"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A mehendi evening"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Kabir",
+      "joiner": "&",
+      "second": "Saanvi",
+      "line": "invite you to their mehendi evening",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Library seats",
+      "text": "Same corner table, every Saturday.",
+      "icon": "book"
+    },
+    {
+      "type": "story",
+      "year": "2023",
+      "title": "First trip",
+      "text": "Got lost in Shimla, on purpose.",
+      "icon": "mountain"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "The question",
+      "text": "Asked over her favourite chai.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2027-11-19T16:00:00+05:30",
+      "line": "Three days of celebration, 19 to 21 November"
+    },
+    {
+      "type": "event",
+      "art": "henna",
+      "eyebrow": "Stories in henna",
+      "name": "Mehendi",
+      "when": "Friday, 19 November · 4 PM",
+      "where": "Sundar Bagh, Chhatarpur"
+    },
+    {
+      "type": "event",
+      "art": "marigold",
+      "eyebrow": "The first colour",
+      "name": "Haldi",
+      "when": "Saturday, 20 November · 10 AM",
+      "where": "Family home, Vasant Kunj"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Sunday, 21 November · 7 PM",
+      "where": "The Grand Lawns, Delhi"
+    },
+    {
+      "type": "venue",
+      "place": "New Delhi",
+      "mapUrl": "https://maps.google.com/?q=New%20Delhi",
+      "text": "Sundar Bagh, Chhatarpur, Family home, Vasant Kunj and The Grand Lawns, Delhi. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Kabir and Saanvi's mehendi in New Delhi.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Kabir and Saanvi."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "filmy-poster",
+  "sample": true,
+  "order": 34,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "poster",
+  "namesFirst": true,
+  "title": "Rohan & Simran · Wedding invite",
+  "description": "Retro Bollywood poster, in the style of our Instagram Reels. A sample wedding invite with made-up names.",
+  "tagline": "Mumbai · 12 to 14 Jan 2028",
+  "music": "/music/filmy-poster.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "R|S"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "A filmy wedding"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Together with their families",
+      "first": "Rohan",
+      "joiner": "&",
+      "second": "Simran",
+      "line": "invite you to the premiere of their wedding",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2015",
+      "title": "First scene",
+      "text": "Bumped into each other at a train station.",
+      "icon": "train"
+    },
+    {
+      "type": "story",
+      "year": "2020",
+      "title": "Interval",
+      "text": "Long distance, many calls.",
+      "icon": "chat"
+    },
+    {
+      "type": "story",
+      "year": "2027",
+      "title": "Climax",
+      "text": "Asked in front of the whole family.",
+      "icon": "ring"
+    },
+    {
+      "type": "date",
+      "at": "2028-01-14T19:00:00+05:30",
+      "line": "Three days of celebration, 12 to 14 January"
+    },
+    {
+      "type": "event",
+      "art": "equalizer",
+      "eyebrow": "Music and dancing",
+      "name": "Sangeet",
+      "when": "Wednesday, 12 January · 8 PM",
+      "where": "Starlight Studio, Andheri"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "The wedding",
+      "name": "Wedding",
+      "when": "Friday, 14 January · 7 PM",
+      "where": "Grand Palace Hall, Juhu"
+    },
+    {
+      "type": "venue",
+      "place": "Mumbai",
+      "mapUrl": "https://maps.google.com/?q=Mumbai",
+      "text": "Starlight Studio, Andheri and Grand Palace Hall, Juhu. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Rohan and Simran's wedding in Mumbai.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Rohan and Simran."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "../invite.schema.json",
+  "slug": "goa-beach-sunset",
+  "sample": true,
+  "order": 24,
+  "kind": "wedding",
+  "region": "West",
+  "template": "reel-styles",
+  "palette": "beach",
+  "namesFirst": true,
+  "title": "Ryan & Anaya · Beach wedding invite",
+  "description": "Goa beach at sunset, in the style of our Instagram Reels. A sample beach wedding invite with made-up names.",
+  "tagline": "South Goa · 19 to 20 Mar 2027",
+  "music": "/music/goa-beach-sunset.mp3",
+  "scenes": [
+    {
+      "type": "gate",
+      "monogram": "R|A"
+    },
+    {
+      "type": "blessing",
+      "lines": [
+        "Vows at sunset"
+      ],
+      "art": "diyas"
+    },
+    {
+      "type": "names",
+      "eyebrow": "Barefoot and in love",
+      "first": "Ryan",
+      "joiner": "&",
+      "second": "Anaya",
+      "line": "invite you to their wedding on the beach, sand between your toes",
+      "backdrop": "none"
+    },
+    {
+      "type": "story",
+      "year": "2019",
+      "title": "Surf lesson",
+      "text": "Both fell off the same board, ten times.",
+      "icon": "beach"
+    },
+    {
+      "type": "story",
+      "year": "2022",
+      "title": "Road trips",
+      "text": "Two scooters, one map, every beach in the state.",
+      "icon": "scooter"
+    },
+    {
+      "type": "story",
+      "year": "2026",
+      "title": "Sunset yes",
+      "text": "A ring hidden in a coconut. She said yes.",
+      "icon": "sun"
+    },
+    {
+      "type": "date",
+      "at": "2027-03-20T17:30:00+05:30",
+      "line": "Two days of celebration, 19 to 20 March"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "To begin the evening",
+      "name": "Welcome drinks",
+      "when": "Friday, 19 March · 6 PM",
+      "where": "Shack 21, Palolem"
+    },
+    {
+      "type": "event",
+      "art": "mandap",
+      "eyebrow": "As the sun goes down",
+      "name": "Vows at sunset",
+      "when": "Saturday, 20 March · 5:30 PM",
+      "where": "Patnem Beach"
+    },
+    {
+      "type": "event",
+      "art": "chandelier",
+      "eyebrow": "One more toast",
+      "name": "Dinner under the stars",
+      "when": "Saturday, 20 March · 8 PM",
+      "where": "Coconut Grove, Patnem"
+    },
+    {
+      "type": "venue",
+      "place": "South Goa",
+      "mapUrl": "https://maps.google.com/?q=South%20Goa",
+      "text": "Shack 21, Palolem, Patnem Beach and Coconut Grove, Patnem. Directions and stay details come with your personal invite."
+    },
+    {
+      "type": "rsvp",
+      "heading": "Will you join us?",
+      "text": "Your blessings would make our day complete.",
+      "yesMessage": "Namaste! {guest} will be at Ryan and Anaya's beach wedding in South Goa.",
+      "noMessage": "Namaste! {guest} sends love and blessings to Ryan and Anaya."
+    }
+  ]
+}
