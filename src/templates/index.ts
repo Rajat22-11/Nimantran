@@ -3,13 +3,15 @@
  * and default scene backgrounds. Scenes and art are shared, so a new template is mostly a theme.css
  * plus an entry here. Each new template is added through its own OpenSpec change (add-template-<id>).
  */
+import reelPalettes from "./reel-styles/palettes.json";
+
 export type TemplateInfo = {
   id: string;
   name: string;
   description: string;
   palettes: string[];
   /** CSS class names from src/fonts.ts that the template needs. */
-  fonts: ("royal" | "pastel")[];
+  fonts: ("royal" | "pastel" | "reel")[];
 };
 
 export const TEMPLATES: TemplateInfo[] = [
@@ -26,6 +28,13 @@ export const TEMPLATES: TemplateInfo[] = [
     description: "Soft clouds, a moon and floating stars for baby showers and naming ceremonies.",
     palettes: ["blush", "mint"],
     fonts: ["pastel"],
+  },
+  {
+    id: "reel-styles",
+    name: "Reel styles",
+    description: "Every Instagram Reel design style as a palette: its own background and ornament artwork, colours, gold and fonts (made with tools/reel-styles/export.py).",
+    palettes: Object.keys(reelPalettes),
+    fonts: ["reel"],
   },
 ];
 

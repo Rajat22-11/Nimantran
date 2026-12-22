@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { ICON_NAMES } from "../art/icons";
 
 /**
  * Content model for one invite. Every invite lives in content/invites/<slug>.json
@@ -27,7 +28,10 @@ const base = {
 
 export const storyArt = z.enum(["chai", "mountains", "ring", "boat", "plane", "cradle", "booties", "heartbeat"]);
 export const eventArt = z.enum(["marigold", "henna", "equalizer", "mandap", "chandelier", "bangles", "thali", "rattle"]);
-export const backdrop = z.enum(["palace", "lake-palace", "clouds"]);
+/** "none" leaves the template's own artwork as the backdrop (reel-styles). */
+export const backdrop = z.enum(["palace", "lake-palace", "clouds", "none"]);
+/** Line icons for story badges (the Instagram Reel set). */
+export const storyIcon = z.enum(ICON_NAMES);
 
 const gate = z.object({
   type: z.literal("gate"),
@@ -64,8 +68,11 @@ const story = z.object({
   year: z.string().max(12).optional(),
   title: z.string(),
   text: z.string().max(220),
-  art: storyArt,
-});
+  /** an illustration, or ... */
+  art: storyArt.optional(),
+  /** ... a round badge with a line icon in the palette's colours */
+  icon: storyIcon.optional(),
+}).refine((s) => s.art || s.icon, { message: "a story needs art or an icon" });
 
 const date = z.object({
   type: z.literal("date"),

@@ -10,6 +10,8 @@ import "@/engine/player.css";
 import "@/scenes/scenes.css";
 import "@/templates/royal-cinematic/theme.css";
 import "@/templates/pastel-lullaby/theme.css";
+import "@/templates/reel-styles/theme.css";
+import { artLow, reelPalette, reelVars } from "@/templates/reel-styles/vars";
 
 export const dynamicParams = false;
 
@@ -21,7 +23,8 @@ const THEME_COLOR: Record<string, string> = { rajputana: "#2a0610", lake: "#0420
 
 export async function generateViewport({ params }: PageProps<"/[slug]">): Promise<Viewport> {
   const inv = getInvite((await params).slug);
-  return { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: THEME_COLOR[inv?.palette ?? ""] ?? "#000000" };
+  const reel = inv?.template === "reel-styles" ? reelPalette(inv.palette) : undefined;
+  return { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: reel?.bg ?? THEME_COLOR[inv?.palette ?? ""] ?? "#000000" };
 }
 
 export async function generateMetadata({ params }: PageProps<"/[slug]">): Promise<Metadata> {
@@ -45,8 +48,17 @@ export default async function InvitePage({ params }: PageProps<"/[slug]">) {
   const inv = getInvite(slug);
   if (!inv) notFound();
   const t = getTemplate(inv.template)!;
+  const reel = inv.template === "reel-styles" ? reelPalette(inv.palette) : undefined;
   return (
-    <main className={`invite ${t.fonts.map((f) => fontSets[f]).join(" ")}`} data-template={inv.template} data-palette={inv.palette} lang={inv.lang}>
+    <main
+      className={`invite ${t.fonts.map((f) => fontSets[f]).join(" ")}`}
+      data-template={inv.template}
+      data-palette={inv.palette}
+      data-tone={reel ? (reel.light ? "light" : "dark") : undefined}
+      data-art-low={reel && artLow(reel) ? "" : undefined}
+      style={reel ? reelVars(inv.palette) : undefined}
+      lang={inv.lang}
+    >
       <Player invite={inv} />
     </main>
   );

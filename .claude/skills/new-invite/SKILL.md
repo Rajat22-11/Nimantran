@@ -37,6 +37,11 @@ Every invite and every template is its own OpenSpec change. Never edit content o
 4. Add at least one sample invite using it, as its own add-invite change.
 5. `npm run schema` to refresh content/invite.schema.json.
 
+## A Reel-style look (template reel-styles)
+
+- Palettes are the Instagram Reel style keys in src/templates/reel-styles/palettes.json (e.g. `kolam`, `ghats`, `royal`). Use `"backdrop": "none"` on the names scene and `"icon": "<name>"` on story scenes (icons: src/art/icons.ts).
+- A new or changed Reel style reaches the site only through its own `add-template-*` or `update-*` change that reruns `python -I tools/reel-styles/export.py --engine <invites/insta> --only <key>`.
+
 ## Rules
 
 - Music must be original or properly licensed. Put mp3s in public/music/.

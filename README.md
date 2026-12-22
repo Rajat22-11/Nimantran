@@ -59,7 +59,26 @@ npx openspec archive add-invite-riya-weds-arjun -y   # once the client approves
 
 Client invites: set `"sample": false` and `"listed": false` so they stay off the home page and out of search engines. Each guest gets the link with their name: `/riya-weds-arjun/?g=Mehta+family`.
 
-Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rsvp` (fields in `src/lib/schema.ts`). Templates: `royal-cinematic` (palettes `rajputana`, `lake`) and `pastel-lullaby` (palettes `blush`, `mint`).
+Scene types: `gate`, `blessing`, `names`, `story`, `date`, `event`, `venue`, `rsvp` (fields in `src/lib/schema.ts`). Templates:
+
+- `royal-cinematic` (palettes `rajputana`, `lake`)
+- `pastel-lullaby` (palettes `blush`, `mint`)
+- `reel-styles`: one palette per Instagram Reel design style (`royal`, `madhubani`, `kasavu`, `kolam`, `ghats`, `papercut` and the rest, see `src/templates/reel-styles/palettes.json`). Each palette uses the Reel style's own background and ornament artwork, colours and fonts. Story scenes can show an icon badge with `"icon": "ring"` (or `chai`, `book`, `train`, ...), and names scenes use `"backdrop": "none"`.
+
+Every invite plays slowly and in layers, like the 24 s Reels: the background drifts, the ornament floats, soft lights drift in front and one light sweep passes per scene. Set `"namesFirst": true` to play the names straight after the gate.
+
+## Reel styles: refreshing the artwork
+
+The `reel-styles` artwork, fonts and palettes are exported from the Instagram Reel engine (the `invites/insta` folder with `engine/`, `designs/` and `fonts/`). After a Reel style is added or changed, from the project folder in PowerShell:
+
+```powershell
+python -m pip install numpy scipy pillow resvg_py fonttools brotli   # once
+python -I tools\reel-styles\export.py --engine D:\path\to\invites\insta              # all styles
+python -I tools\reel-styles\export.py --engine D:\path\to\invites\insta --only kolam  # one style
+npm run build
+```
+
+It writes `public\styles\<style>\` (portrait and landscape background and ornament images), `src\fonts\reel\`, `src\fonts-reel.ts` and `src\templates\reel-styles\palettes.json`. Text and button colours are chosen for contrast automatically.
 
 ## Deploying (free)
 
@@ -83,7 +102,9 @@ openspec/specs/              the specs (player, content, site, hosting, template
 openspec/changes/            open changes waiting for review
 src/engine/                  player, particle effects, defaults
 src/scenes/  src/art/        scene components and SVG art
-src/templates/               template themes (CSS variables per palette)
+src/templates/               template themes (CSS variables per palette); reel-styles/ reads palettes.json
+public/styles/               reel-styles artwork per style (tools/reel-styles/export.py)
+tools/reel-styles/           exporters from the Instagram Reel engine
 src/fonts/  src/fonts.ts     fonts, shipped locally
 public/music/                original generated music
 public/og/                   share images (npm run capture)
@@ -93,5 +114,5 @@ scripts/                     validate, schema, new-invite, capture
 ## Notes
 
 - Music in `public/music` is original, generated for Nimantran Studio. Use only music you own or have a licence for.
-- Fonts are Google Fonts under the SIL Open Font License: Great Vibes, Cinzel Decorative, Cormorant Garamond, Tiro Devanagari Hindi, Allura, Playfair Display, Poppins.
+- Fonts are Google Fonts under the SIL Open Font License: Great Vibes, Cinzel Decorative, Cormorant Garamond, Tiro Devanagari Hindi, Allura, Playfair Display, Poppins, and for reel-styles the Reel fonts in `src/fonts/reel/`.
 - All sample invites use made-up names, families and dates.

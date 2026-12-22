@@ -303,7 +303,8 @@
                 "enum": [
                   "palace",
                   "lake-palace",
-                  "clouds"
+                  "clouds",
+                  "none"
                 ]
               }
             },
@@ -390,13 +391,44 @@
                   "booties",
                   "heartbeat"
                 ]
+              },
+              "icon": {
+                "type": "string",
+                "enum": [
+                  "baby",
+                  "beach",
+                  "book",
+                  "cake",
+                  "camera",
+                  "chai",
+                  "chat",
+                  "coffee",
+                  "dance",
+                  "flower",
+                  "guitar",
+                  "heart",
+                  "home",
+                  "key",
+                  "kite",
+                  "laptop",
+                  "moon",
+                  "mountain",
+                  "music",
+                  "paw",
+                  "plane",
+                  "ring",
+                  "scooter",
+                  "star",
+                  "sun",
+                  "train",
+                  "umbrella"
+                ]
               }
             },
             "required": [
               "type",
               "title",
-              "text",
-              "art"
+              "text"
             ]
           },
           {

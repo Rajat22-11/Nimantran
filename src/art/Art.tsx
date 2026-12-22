@@ -1,4 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
+import { ICONS } from "./icons";
 
 /** CSS custom properties helper: v({ d: ".3s" }) -> { "--d": ".3s" } */
 export const v = (o: Record<string, string | number>): CSSProperties =>
@@ -24,6 +25,7 @@ function towers(color: string, lit: string) {
 }
 
 export function Backdrop({ kind }: { kind: string }) {
+  if (kind === "none") return null;
   if (kind === "clouds")
     return (
       <>
@@ -83,6 +85,22 @@ export function BlessingArt({ kind }: { kind: string }) {
         </div>
       ))}
     </div>
+  );
+}
+
+/* ---------- story icon badge (reel-styles): the Reels' line icons in the palette's colours, drawn stroke by stroke ---------- */
+
+const ICON_SVG: Record<string, string> = Object.fromEntries(
+  Object.entries(ICONS).map(([k, v]) => [k, v.replace(/<(path|circle|rect|ellipse|line|polyline)\b/g, '<$1 pathLength="100"')]),
+);
+
+export function IconBadge({ kind }: { kind: string }) {
+  return (
+    <svg className="art badge" viewBox="0 0 200 200" aria-hidden="true">
+      <circle className="ring1" cx="100" cy="100" r="86" />
+      <circle className="ring2" cx="100" cy="100" r="76" />
+      <g className="ic" transform="translate(52 52) scale(.96)" dangerouslySetInnerHTML={{ __html: ICON_SVG[kind] ?? ICON_SVG.heart }} />
+    </svg>
   );
 }
 

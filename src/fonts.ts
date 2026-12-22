@@ -1,4 +1,5 @@
 import localFont from "next/font/local";
+import { reelFontVars } from "./fonts-reel";
 
 /*
  * Fonts ship with the repo (Google Fonts, SIL Open Font License) so builds need no network.
@@ -41,4 +42,6 @@ const poppins = localFont({
 export const fontSets = {
   royal: [greatVibes, cinzel, cormorant, tiro].map((f) => f.variable).join(" "),
   pastel: [allura, playfair, poppins, tiro].map((f) => f.variable).join(" "),
+  /* reel-styles: every Reel font family plus Tiro as the fallback for Indian scripts */
+  reel: [reelFontVars, tiro.variable].join(" "),
 };

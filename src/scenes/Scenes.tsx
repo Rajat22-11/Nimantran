@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Scene, SceneOf } from "@/lib/schema";
-import { Backdrop, BlessingArt, EventArt, MapArt, StoryArt, v } from "@/art/Art";
+import { Backdrop, BlessingArt, EventArt, IconBadge, MapArt, StoryArt, v } from "@/art/Art";
 
 export type SceneCtx = {
   guest: string | null;
@@ -71,7 +71,7 @@ function Names({ s }: { s: SceneOf<"names"> }) {
   return (
     <>
       <Backdrop kind={s.backdrop} />
-      <div className="inner lifted">
+      <div className={s.backdrop === "none" ? "inner" : "inner lifted"}>
         <div className="cap a" style={v({ d: ".8s" })}>{s.eyebrow}</div>
         <div className="names a blur" style={v({ d: "1.4s" })}>{s.first}</div>
         {s.second && (
@@ -90,7 +90,7 @@ function Story({ s }: { s: SceneOf<"story"> }) {
   return (
     <div className="inner">
       {s.year && <div className="year a fade" style={v({ d: ".2s" })}>{s.year}</div>}
-      <StoryArt kind={s.art} />
+      {s.icon ? <IconBadge kind={s.icon} /> : <StoryArt kind={s.art ?? "ring"} />}
       <div className="big a" style={v({ d: "1s" })}>{s.title}</div>
       <div className="txt a" style={v({ d: "1.6s" })}>{s.text}</div>
     </div>

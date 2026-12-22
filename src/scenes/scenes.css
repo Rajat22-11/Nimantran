@@ -102,6 +102,15 @@
 @keyframes rock{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
 .invite .sc-story[data-art=cradle],.invite .sc-story[data-art=booties],.invite .sc-story[data-art=heartbeat]{background:var(--bg-story-soft)}
 
+/* story icon badge */
+.invite .badge{width:min(44vw,190px)}
+.invite .badge .ring1{fill:var(--badge-fill,#0003);stroke:var(--line,var(--gold));stroke-width:3}
+.invite .badge .ring2{fill:none;stroke:var(--line,var(--gold));stroke-width:1.2;opacity:.6}
+.invite .badge .ic{fill:none;stroke:var(--accent,var(--gold));stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.invite .badge .ic *{stroke-dasharray:100;stroke-dashoffset:100}
+.invite :is(.on,.out) .badge .ic *{animation:draw 2.6s .6s cubic-bezier(.45,0,.55,1) forwards}
+.invite :is(.on,.out) .badge{animation:pop 1.5s .2s cubic-bezier(.4,0,.2,1) both}
+
 /* date */
 .invite .sc-date{background:var(--bg-date)}
 .invite .cal{width:min(64vw,260px);border-radius:16px;overflow:hidden;background:var(--cal-paper);color:var(--cal-ink);box-shadow:0 20px 60px #0009;perspective:900px}
